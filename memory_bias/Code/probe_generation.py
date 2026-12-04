@@ -68,9 +68,7 @@ def generate(name):
     return name, probe
 
 if __name__=="__main__":
-     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
-   
-
+    os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
 
     ds=load_dataset("Cyan27/MedMemoryBench", "dialogues")["en"]
     print(ds)
