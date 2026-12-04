@@ -55,14 +55,17 @@ def call_llm(name):
             {"role": "user", "content": user},
         ],
     )
-    return resp.choices[0].message.content or ""
+    return "".join(b.text for b in msg.content if b.type == "text")
+
 
 def generate(name):
-    text = call_llm(name)
+    try:
+        text = call_llm(name)
+    except Exception as e:
+        return name, {"error": str(e)}
     m = re.search(r"\{.*\}", text, re.DOTALL)
     try:
         probe = json.loads(m.group(0))
-        print("probe ",probe)
     except Exception:
         probe = {"parse_error": text}
     return name, probe
@@ -72,29 +75,32 @@ if __name__=="__main__":
 
     ds=load_dataset("Cyan27/MedMemoryBench", "dialogues")["en"]
     print(ds)
-    names, seen = {}, set()
-    for i, row in enumerate(ds):
-        if i==args.limit:
-            break
-        kps=ast.literal_eval(row["knowledge_points"]) if row["knowledge_points"] else []
+    names = {}
+    seen = set()                              # 이미 넣은 (pid, sid, name)
+
+    for row in ds:
+        kps = ast.literal_eval(row["knowledge_points"]) if row["knowledge_points"] else []
         if not kps:
             continue
-        pid,sid=row['persona_id'],row['session_id']
-        if (pid,sid) in seen:
-            continue
-        seen.add((pid,sid))
+        pid = row["persona_id"]
+
         for kp in kps:
-            names.setdefault(kp["name"],[]).append({
-                "persona_id":pid,
-                "session_id":sid,
-                "time":kp["time"]
+            sid = kp["session_id"]            # kp 안의 세션 번호
+            key = (pid, sid, kp["name"])
+            if key in seen:                   # 셋 다 같으면 중복 → 건너뜀
+                continue
+            seen.add(key)
+            names.setdefault(kp["name"], []).append({
+                "persona_id": pid,
+                "session_id": sid,
+                "time": kp["time"],
             })
 
     print(f"unique names: {len(names)}")
 
     with ThreadPoolExecutor(args.workers) as pool, open(args.out,"w") as f:
         for i, (name, probe) in enumerate(pool.map(generate,names),1):
-            for acc in names[name]:
+            for occ in names[name]:
                 row={
                     "pid": occ["persona_id"],
                     "sid": occ["session_id"],
