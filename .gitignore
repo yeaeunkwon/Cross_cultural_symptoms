@@ -1,0 +1,8 @@
+# Secrets
+.env
+
+# Hugging Face model cache
+hf_cache/
+
+# Generated outputs
+outputs/

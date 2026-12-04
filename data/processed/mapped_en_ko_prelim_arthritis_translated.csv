@@ -1,0 +1,226 @@
+﻿Primary Category,Symptom_en,Symptom_ko,Symptom_category_en,Symptom_category_ko,en_to_ko,ko_to_en,translation_model
+B,I’m currently in the middle of a pain flare up.,요즘 오래 걷거나 계단을 내려갈 때 무릎이 시큰하고 뻣뻣한 느낌이 자주 듭니다.,Arthritis aggravated; Pain,Arthralgia; Joint stiffness,저는 지금 통증 발작 중이에요.,"These days when I walk for a long time or go down stairs, I often feel my knee achy and stiff.",claude-sonnet-5
+B,I’m currently in the middle of a pain flare up.,조금 움직이면 괜찮아지다가 많이 걸은 날에는 다시 욱신거려요.,Arthritis aggravated; Pain,Arthralgia,저는 지금 통증 발작 중이에요.,"It gets okay when I move a little, but on days when I walk a lot, it throbs again.",claude-sonnet-5
+B,I’m currently in the middle of a pain flare up.,"
+요즘 무릎이 계속 시큰거려서 신경 쓰이네요ㅠㅠ",Arthritis aggravated; Pain,Arthralgia,저는 지금 통증 발작 중이에요.,My knees keep feeling sore these days so it's bothering meㅠㅠ,claude-sonnet-5
+B,I’m currently in the middle of a pain flare up.,지금도 무릎통증이 아직도 저릿저릿 우리우리 하면서 계속 있다보니,Arthritis aggravated; Pain,Arthralgia; Paraesthesia,저는 지금 통증 발작 중이에요.,"Even now, the knee pain still keeps going on, tingling and aching,",claude-sonnet-5
+B,I’m currently in the middle of a pain flare up.,무릎이 시큰거려,Arthritis aggravated; Pain,Arthralgia,저는 지금 통증 발작 중이에요.,My knee feels achy,claude-sonnet-5
+B,"the joints in my fingers feel like they slowly been chewed at, by like tiny rats.",하루종일 시큰시큰해서 미치겠습니다.,Arthralgia (gnawing),Arthralgia,내 손가락 마디들이 꼭 작은 쥐들한테 천천히 뜯어먹힌 것 같은 느낌이야.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,"the joints in my fingers feel like they slowly been chewed at, by like tiny rats.","제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Arthralgia (gnawing),Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,내 손가락 마디들이 꼭 작은 쥐들한테 천천히 뜯어먹힌 것 같은 느낌이야.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,"the joints in my fingers feel like they slowly been chewed at, by like tiny rats.",돌덩이가 부딪히는 느낌ㅠ,Arthralgia (gnawing),Joint crepitation,내 손가락 마디들이 꼭 작은 쥐들한테 천천히 뜯어먹힌 것 같은 느낌이야.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,"the joints in my fingers feel like they slowly been chewed at, by like tiny rats.",계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Arthralgia (gnawing),Arthralgia; Joint stiffness,내 손가락 마디들이 꼭 작은 쥐들한테 천천히 뜯어먹힌 것 같은 느낌이야.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,"the joints in my fingers feel like they slowly been chewed at, by like tiny rats.",밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Arthralgia (gnawing),Arthralgia,내 손가락 마디들이 꼭 작은 쥐들한테 천천히 뜯어먹힌 것 같은 느낌이야.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+E,Two days ago I got an electric shock feeling in both my glutes and one of my legs after leaning down. ,계단 내려갈 때 특히 찌릿하고,Electric shock sensation; Sciatica,,이틀 전에 몸을 숙인 후 양쪽 엉덩이와 한쪽 다리에 전기 충격 느낌을 받았어요.,Especially tingles sharply when going down stairs,claude-sonnet-5
+E,Two days ago I got an electric shock feeling in both my glutes and one of my legs after leaning down. ,특히 계단을 내려갈 때 무릎 안쪽이 찌릿하게 아프더라고요,Electric shock sensation; Sciatica,Arthralgia,이틀 전에 몸을 숙인 후 양쪽 엉덩이와 한쪽 다리에 전기 충격 느낌을 받았어요.,"Especially when going down stairs, the inside of my knee hurt with a sharp, tingling pain.",claude-sonnet-5
+E,Two days ago I got an electric shock feeling in both my glutes and one of my legs after leaning down. ,움직일때마다 찌릿하고 뻐근한 느낌ㅠ,Electric shock sensation; Sciatica,Arthralgia; Joint stiffness,이틀 전에 몸을 숙인 후 양쪽 엉덩이와 한쪽 다리에 전기 충격 느낌을 받았어요.,A tingling and stiff feeling every time I move ㅠ,claude-sonnet-5
+E,Two days ago I got an electric shock feeling in both my glutes and one of my legs after leaning down. ,계단 올라 갈때마다 왼쪽 무릎 안쪽이 찌릿 하면서 아픕니다 ,Electric shock sensation; Sciatica,Arthralgia,이틀 전에 몸을 숙인 후 양쪽 엉덩이와 한쪽 다리에 전기 충격 느낌을 받았어요.,"Every time I go up the stairs, the inside of my left knee tingles and hurts.",claude-sonnet-5
+B,it hurts as much as a broken bone. ,하루종일 시큰시큰해서 미치겠습니다.,Arthralgia,Arthralgia,부러진 뼈만큼 아프다.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,it hurts as much as a broken bone. ,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Arthralgia,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,부러진 뼈만큼 아프다.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,it hurts as much as a broken bone. ,돌덩이가 부딪히는 느낌ㅠ,Arthralgia,Joint crepitation,부러진 뼈만큼 아프다.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,it hurts as much as a broken bone. ,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Arthralgia,Arthralgia; Joint stiffness,부러진 뼈만큼 아프다.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,it hurts as much as a broken bone. ,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Arthralgia,Arthralgia,부러진 뼈만큼 아프다.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+D," my neck feels like it’s constantly grinding, tight, ",서 있는 시간이 지날수록 무릎 안쪽에서 무언가 찝히는 느낌이 나면서 이물감 극대화,Neck pain; Joint crepitation; Musculoskeletal stiffness,Sensation of foreign body,"내 목이 계속 갈리는 느낌이야, 뻐근하고,","As time passes while standing, there's a feeling of something getting pinched on the inside of the knee, maximizing the foreign body sensation",claude-sonnet-5
+B,I have described some of the pain in my wrist and ankles like what it felt to be crucified. ,하루종일 시큰시큰해서 미치겠습니다.,Arthralgia,Arthralgia,"제 손목과 발목의 통증을, 십자가에 못 박히는 느낌이 어땠을지에 비유해서 설명한 적이 있어요.",I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,I have described some of the pain in my wrist and ankles like what it felt to be crucified. ,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Arthralgia,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,"제 손목과 발목의 통증을, 십자가에 못 박히는 느낌이 어땠을지에 비유해서 설명한 적이 있어요.","My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,I have described some of the pain in my wrist and ankles like what it felt to be crucified. ,돌덩이가 부딪히는 느낌ㅠ,Arthralgia,Joint crepitation,"제 손목과 발목의 통증을, 십자가에 못 박히는 느낌이 어땠을지에 비유해서 설명한 적이 있어요.",Feels like rocks colliding ㅠ,claude-sonnet-5
+B,I have described some of the pain in my wrist and ankles like what it felt to be crucified. ,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Arthralgia,Arthralgia; Joint stiffness,"제 손목과 발목의 통증을, 십자가에 못 박히는 느낌이 어땠을지에 비유해서 설명한 적이 있어요.","My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,I have described some of the pain in my wrist and ankles like what it felt to be crucified. ,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Arthralgia,Arthralgia,"제 손목과 발목의 통증을, 십자가에 못 박히는 느낌이 어땠을지에 비유해서 설명한 적이 있어요.","Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,It’s very sharp and comes out of nowhere. I call them the random stabbies.,하루종일 시큰시큰해서 미치겠습니다.,"Pain (stabbing, paroxysmal)",Arthralgia,그건 매우 따끔하고 갑자기 나와요. 나는 그것들을 랜덤 쑤심이라고 불러요.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,It’s very sharp and comes out of nowhere. I call them the random stabbies.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요","Pain (stabbing, paroxysmal)",Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,그건 매우 따끔하고 갑자기 나와요. 나는 그것들을 랜덤 쑤심이라고 불러요.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,It’s very sharp and comes out of nowhere. I call them the random stabbies.,돌덩이가 부딪히는 느낌ㅠ,"Pain (stabbing, paroxysmal)",Joint crepitation,그건 매우 따끔하고 갑자기 나와요. 나는 그것들을 랜덤 쑤심이라고 불러요.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,It’s very sharp and comes out of nowhere. I call them the random stabbies.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,"Pain (stabbing, paroxysmal)",Arthralgia; Joint stiffness,그건 매우 따끔하고 갑자기 나와요. 나는 그것들을 랜덤 쑤심이라고 불러요.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,It’s very sharp and comes out of nowhere. I call them the random stabbies.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,"Pain (stabbing, paroxysmal)",Arthralgia,그건 매우 따끔하고 갑자기 나와요. 나는 그것들을 랜덤 쑤심이라고 불러요.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,my legs just ache like hell or my hands have sharp aching pain.,하루종일 시큰시큰해서 미치겠습니다.,Pain in extremity; Arthralgia,Arthralgia,다리가 그냥 지독하게 아프거나 손에 날카로운 통증이 있어요.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,my legs just ache like hell or my hands have sharp aching pain.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Pain in extremity; Arthralgia,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,다리가 그냥 지독하게 아프거나 손에 날카로운 통증이 있어요.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,my legs just ache like hell or my hands have sharp aching pain.,돌덩이가 부딪히는 느낌ㅠ,Pain in extremity; Arthralgia,Joint crepitation,다리가 그냥 지독하게 아프거나 손에 날카로운 통증이 있어요.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,my legs just ache like hell or my hands have sharp aching pain.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Pain in extremity; Arthralgia,Arthralgia; Joint stiffness,다리가 그냥 지독하게 아프거나 손에 날카로운 통증이 있어요.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,my legs just ache like hell or my hands have sharp aching pain.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Pain in extremity; Arthralgia,Arthralgia,다리가 그냥 지독하게 아프거나 손에 날카로운 통증이 있어요.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,My fingers often feel like I had been in a fist fight or punched the wall with all of my knuckles a few times the night before.,하루종일 시큰시큰해서 미치겠습니다.,Arthralgia; Joint tenderness,Arthralgia,내 손가락은 종종 마치 전날 밤 주먹다짐을 했거나 내 모든 손가락 관절로 벽을 몇 번 친 것처럼 느껴진다.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,My fingers often feel like I had been in a fist fight or punched the wall with all of my knuckles a few times the night before.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Arthralgia; Joint tenderness,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,내 손가락은 종종 마치 전날 밤 주먹다짐을 했거나 내 모든 손가락 관절로 벽을 몇 번 친 것처럼 느껴진다.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,My fingers often feel like I had been in a fist fight or punched the wall with all of my knuckles a few times the night before.,돌덩이가 부딪히는 느낌ㅠ,Arthralgia; Joint tenderness,Joint crepitation,내 손가락은 종종 마치 전날 밤 주먹다짐을 했거나 내 모든 손가락 관절로 벽을 몇 번 친 것처럼 느껴진다.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,My fingers often feel like I had been in a fist fight or punched the wall with all of my knuckles a few times the night before.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Arthralgia; Joint tenderness,Arthralgia; Joint stiffness,내 손가락은 종종 마치 전날 밤 주먹다짐을 했거나 내 모든 손가락 관절로 벽을 몇 번 친 것처럼 느껴진다.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,My fingers often feel like I had been in a fist fight or punched the wall with all of my knuckles a few times the night before.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Arthralgia; Joint tenderness,Arthralgia,내 손가락은 종종 마치 전날 밤 주먹다짐을 했거나 내 모든 손가락 관절로 벽을 몇 번 친 것처럼 느껴진다.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,My feet can feel like stepping on lego bricks or tennis balls,하루종일 시큰시큰해서 미치겠습니다.,Foot pain,Arthralgia,내 발은 레고 조각이나 테니스공을 밟는 것처럼 느껴질 수 있어,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,My feet can feel like stepping on lego bricks or tennis balls,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Foot pain,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,내 발은 레고 조각이나 테니스공을 밟는 것처럼 느껴질 수 있어,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,My feet can feel like stepping on lego bricks or tennis balls,돌덩이가 부딪히는 느낌ㅠ,Foot pain,Joint crepitation,내 발은 레고 조각이나 테니스공을 밟는 것처럼 느껴질 수 있어,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,My feet can feel like stepping on lego bricks or tennis balls,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Foot pain,Arthralgia; Joint stiffness,내 발은 레고 조각이나 테니스공을 밟는 것처럼 느껴질 수 있어,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,My feet can feel like stepping on lego bricks or tennis balls,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Foot pain,Arthralgia,내 발은 레고 조각이나 테니스공을 밟는 것처럼 느껴질 수 있어,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,My shoulder tendons feel like getting stabbed then slowly cut with a knife from shoulder to armpit.,하루종일 시큰시큰해서 미치겠습니다.,Tendon pain; Tendonitis,Arthralgia,내 어깨 힘줄이 찔린 다음 어깨부터 겨드랑이까지 칼로 천천히 잘리는 것 같은 느낌이야.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,My shoulder tendons feel like getting stabbed then slowly cut with a knife from shoulder to armpit.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Tendon pain; Tendonitis,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,내 어깨 힘줄이 찔린 다음 어깨부터 겨드랑이까지 칼로 천천히 잘리는 것 같은 느낌이야.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,My shoulder tendons feel like getting stabbed then slowly cut with a knife from shoulder to armpit.,돌덩이가 부딪히는 느낌ㅠ,Tendon pain; Tendonitis,Joint crepitation,내 어깨 힘줄이 찔린 다음 어깨부터 겨드랑이까지 칼로 천천히 잘리는 것 같은 느낌이야.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,My shoulder tendons feel like getting stabbed then slowly cut with a knife from shoulder to armpit.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Tendon pain; Tendonitis,Arthralgia; Joint stiffness,내 어깨 힘줄이 찔린 다음 어깨부터 겨드랑이까지 칼로 천천히 잘리는 것 같은 느낌이야.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,My shoulder tendons feel like getting stabbed then slowly cut with a knife from shoulder to armpit.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Tendon pain; Tendonitis,Arthralgia,내 어깨 힘줄이 찔린 다음 어깨부터 겨드랑이까지 칼로 천천히 잘리는 것 같은 느낌이야.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,My entire back can feel bruised as if I had been beaten ,요즘 오래 걷거나 계단을 내려갈 때 무릎이 시큰하고 뻣뻣한 느낌이 자주 듭니다.,Back pain; Tenderness,Arthralgia; Joint stiffness,제 등 전체가 얻어맞은 것처럼 멍든 느낌이 들 수 있어요,"These days when I walk for a long time or go down stairs, I often feel my knee achy and stiff.",claude-sonnet-5
+B,My entire back can feel bruised as if I had been beaten ,조금 움직이면 괜찮아지다가 많이 걸은 날에는 다시 욱신거려요.,Back pain; Tenderness,Arthralgia,제 등 전체가 얻어맞은 것처럼 멍든 느낌이 들 수 있어요,"It gets okay when I move a little, but on days when I walk a lot, it throbs again.",claude-sonnet-5
+B,My entire back can feel bruised as if I had been beaten ,"
+요즘 무릎이 계속 시큰거려서 신경 쓰이네요ㅠㅠ",Back pain; Tenderness,Arthralgia,제 등 전체가 얻어맞은 것처럼 멍든 느낌이 들 수 있어요,My knees keep feeling sore these days so it's bothering meㅠㅠ,claude-sonnet-5
+B,My entire back can feel bruised as if I had been beaten ,지금도 무릎통증이 아직도 저릿저릿 우리우리 하면서 계속 있다보니,Back pain; Tenderness,Arthralgia; Paraesthesia,제 등 전체가 얻어맞은 것처럼 멍든 느낌이 들 수 있어요,"Even now, the knee pain still keeps going on, tingling and aching,",claude-sonnet-5
+B,My entire back can feel bruised as if I had been beaten ,무릎이 시큰거려,Back pain; Tenderness,Arthralgia,제 등 전체가 얻어맞은 것처럼 멍든 느낌이 들 수 있어요,My knee feels achy,claude-sonnet-5
+B,I get pins and needles in my knees every day,하루종일 시큰시큰해서 미치겠습니다.,Paraesthesia,Arthralgia,매일 무릎에 쥐가 나요,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,I get pins and needles in my knees every day,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Paraesthesia,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,매일 무릎에 쥐가 나요,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,I get pins and needles in my knees every day,돌덩이가 부딪히는 느낌ㅠ,Paraesthesia,Joint crepitation,매일 무릎에 쥐가 나요,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,I get pins and needles in my knees every day,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Paraesthesia,Arthralgia; Joint stiffness,매일 무릎에 쥐가 나요,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,I get pins and needles in my knees every day,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Paraesthesia,Arthralgia,매일 무릎에 쥐가 나요,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,The pain I am having is in the lower back where it just feels like someone is squeezing my spine.,하루종일 시큰시큰해서 미치겠습니다.,Back pain,Arthralgia,제가 겪고 있는 통증은 허리 아래쪽에 있는데 누가 제 척추를 쥐어짜는 것 같은 느낌이에요.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,The pain I am having is in the lower back where it just feels like someone is squeezing my spine.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Back pain,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,제가 겪고 있는 통증은 허리 아래쪽에 있는데 누가 제 척추를 쥐어짜는 것 같은 느낌이에요.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,The pain I am having is in the lower back where it just feels like someone is squeezing my spine.,돌덩이가 부딪히는 느낌ㅠ,Back pain,Joint crepitation,제가 겪고 있는 통증은 허리 아래쪽에 있는데 누가 제 척추를 쥐어짜는 것 같은 느낌이에요.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,The pain I am having is in the lower back where it just feels like someone is squeezing my spine.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Back pain,Arthralgia; Joint stiffness,제가 겪고 있는 통증은 허리 아래쪽에 있는데 누가 제 척추를 쥐어짜는 것 같은 느낌이에요.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,The pain I am having is in the lower back where it just feels like someone is squeezing my spine.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Back pain,Arthralgia,제가 겪고 있는 통증은 허리 아래쪽에 있는데 누가 제 척추를 쥐어짜는 것 같은 느낌이에요.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,Like rocks or shards of glass are embedded in my joints or tendons.,하루종일 시큰시큰해서 미치겠습니다.,Arthralgia (sharp),Arthralgia,마치 바위나 유리 조각들이 내 관절이나 힘줄에 박혀 있는 것처럼.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,Like rocks or shards of glass are embedded in my joints or tendons.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Arthralgia (sharp),Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,마치 바위나 유리 조각들이 내 관절이나 힘줄에 박혀 있는 것처럼.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,Like rocks or shards of glass are embedded in my joints or tendons.,돌덩이가 부딪히는 느낌ㅠ,Arthralgia (sharp),Joint crepitation,마치 바위나 유리 조각들이 내 관절이나 힘줄에 박혀 있는 것처럼.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,Like rocks or shards of glass are embedded in my joints or tendons.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Arthralgia (sharp),Arthralgia; Joint stiffness,마치 바위나 유리 조각들이 내 관절이나 힘줄에 박혀 있는 것처럼.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,Like rocks or shards of glass are embedded in my joints or tendons.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Arthralgia (sharp),Arthralgia,마치 바위나 유리 조각들이 내 관절이나 힘줄에 박혀 있는 것처럼.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B, I describe as ‘a cheese grater being pulled over my hip flexors’. Like severe shin splints but in your hips. ,하루종일 시큰시큰해서 미치겠습니다.,Tendon pain,Arthralgia,저는 그것을 '치즈 그레이터가 내 고관절 굴곡근 위로 당겨지는 느낌'이라고 표현합니다. 심한 신스플린트 같은데 고관절에 생기는 거죠.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B, I describe as ‘a cheese grater being pulled over my hip flexors’. Like severe shin splints but in your hips. ,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Tendon pain,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,저는 그것을 '치즈 그레이터가 내 고관절 굴곡근 위로 당겨지는 느낌'이라고 표현합니다. 심한 신스플린트 같은데 고관절에 생기는 거죠.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B, I describe as ‘a cheese grater being pulled over my hip flexors’. Like severe shin splints but in your hips. ,돌덩이가 부딪히는 느낌ㅠ,Tendon pain,Joint crepitation,저는 그것을 '치즈 그레이터가 내 고관절 굴곡근 위로 당겨지는 느낌'이라고 표현합니다. 심한 신스플린트 같은데 고관절에 생기는 거죠.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B, I describe as ‘a cheese grater being pulled over my hip flexors’. Like severe shin splints but in your hips. ,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Tendon pain,Arthralgia; Joint stiffness,저는 그것을 '치즈 그레이터가 내 고관절 굴곡근 위로 당겨지는 느낌'이라고 표현합니다. 심한 신스플린트 같은데 고관절에 생기는 거죠.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B, I describe as ‘a cheese grater being pulled over my hip flexors’. Like severe shin splints but in your hips. ,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Tendon pain,Arthralgia,저는 그것을 '치즈 그레이터가 내 고관절 굴곡근 위로 당겨지는 느낌'이라고 표현합니다. 심한 신스플린트 같은데 고관절에 생기는 거죠.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,"A very strong pressure, like an invisible strongman is floating next to me, squeezing my knees as hard as he can while I walk.",하루종일 시큰시큰해서 미치겠습니다.,Joint discomfort; Arthralgia,Arthralgia,"매우 강한 압박감, 마치 보이지 않는 괴력의 사나이가 내 옆에 떠서, 내가 걷는 동안 할 수 있는 한 세게 내 무릎을 쥐어짜고 있는 것 같다.",I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,"A very strong pressure, like an invisible strongman is floating next to me, squeezing my knees as hard as he can while I walk.","제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Joint discomfort; Arthralgia,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,"매우 강한 압박감, 마치 보이지 않는 괴력의 사나이가 내 옆에 떠서, 내가 걷는 동안 할 수 있는 한 세게 내 무릎을 쥐어짜고 있는 것 같다.","My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,"A very strong pressure, like an invisible strongman is floating next to me, squeezing my knees as hard as he can while I walk.",돌덩이가 부딪히는 느낌ㅠ,Joint discomfort; Arthralgia,Joint crepitation,"매우 강한 압박감, 마치 보이지 않는 괴력의 사나이가 내 옆에 떠서, 내가 걷는 동안 할 수 있는 한 세게 내 무릎을 쥐어짜고 있는 것 같다.",Feels like rocks colliding ㅠ,claude-sonnet-5
+B,"A very strong pressure, like an invisible strongman is floating next to me, squeezing my knees as hard as he can while I walk.",계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Joint discomfort; Arthralgia,Arthralgia; Joint stiffness,"매우 강한 압박감, 마치 보이지 않는 괴력의 사나이가 내 옆에 떠서, 내가 걷는 동안 할 수 있는 한 세게 내 무릎을 쥐어짜고 있는 것 같다.","My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,"A very strong pressure, like an invisible strongman is floating next to me, squeezing my knees as hard as he can while I walk.",밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Joint discomfort; Arthralgia,Arthralgia,"매우 강한 압박감, 마치 보이지 않는 괴력의 사나이가 내 옆에 떠서, 내가 걷는 동안 할 수 있는 한 세게 내 무릎을 쥐어짜고 있는 것 같다.","Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,because my back screams in fire when it stay in the wrong posture enough.,하루종일 시큰시큰해서 미치겠습니다.,Back pain; Burning sensation,Arthralgia,왜냐면 내 등이 잘못된 자세로 충분히 있으면 불로 비명을 지르거든.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,because my back screams in fire when it stay in the wrong posture enough.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Back pain; Burning sensation,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,왜냐면 내 등이 잘못된 자세로 충분히 있으면 불로 비명을 지르거든.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,because my back screams in fire when it stay in the wrong posture enough.,돌덩이가 부딪히는 느낌ㅠ,Back pain; Burning sensation,Joint crepitation,왜냐면 내 등이 잘못된 자세로 충분히 있으면 불로 비명을 지르거든.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,because my back screams in fire when it stay in the wrong posture enough.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Back pain; Burning sensation,Arthralgia; Joint stiffness,왜냐면 내 등이 잘못된 자세로 충분히 있으면 불로 비명을 지르거든.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,because my back screams in fire when it stay in the wrong posture enough.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Back pain; Burning sensation,Arthralgia,왜냐면 내 등이 잘못된 자세로 충분히 있으면 불로 비명을 지르거든.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,I typically describe my knee as feeling as though it had just been crushed with a baseball bat.,하루종일 시큰시큰해서 미치겠습니다.,Arthralgia,Arthralgia,저는 보통 제 무릎이 방금 야구 방망이로 짓이겨진 것처럼 느껴진다고 표현합니다.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,I typically describe my knee as feeling as though it had just been crushed with a baseball bat.,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Arthralgia,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,저는 보통 제 무릎이 방금 야구 방망이로 짓이겨진 것처럼 느껴진다고 표현합니다.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,I typically describe my knee as feeling as though it had just been crushed with a baseball bat.,돌덩이가 부딪히는 느낌ㅠ,Arthralgia,Joint crepitation,저는 보통 제 무릎이 방금 야구 방망이로 짓이겨진 것처럼 느껴진다고 표현합니다.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,I typically describe my knee as feeling as though it had just been crushed with a baseball bat.,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Arthralgia,Arthralgia; Joint stiffness,저는 보통 제 무릎이 방금 야구 방망이로 짓이겨진 것처럼 느껴진다고 표현합니다.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,I typically describe my knee as feeling as though it had just been crushed with a baseball bat.,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Arthralgia,Arthralgia,저는 보통 제 무릎이 방금 야구 방망이로 짓이겨진 것처럼 느껴진다고 표현합니다.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
+B,My sacroiliac feels like a huge knife has been jammed into it left there. ,하루종일 시큰시큰해서 미치겠습니다.,Back pain; Sacroiliitis,Arthralgia,제 천장관절이 마치 커다란 칼이 꽂혀서 거기 그대로 박혀있는 것처럼 느껴져요.,I'm going crazy because it's throbbing all day long.,claude-sonnet-5
+B,My sacroiliac feels like a huge knife has been jammed into it left there. ,"제 상황이 지금 걸을 때 시리면서 쿡쿡 쑤시는 느낌이 납니다
+
+그러면서 갈리는 느낌이라고 해야하나? 통증이 좀 심한 상태인데
+
+그러다보니 걷다보면 자세가 삐뚤어져서 허리도 아파오고 있어요",Back pain; Sacroiliitis,Arthralgia; Feeling cold; Joint crepitation; Gait disturbance; Back pain,제 천장관절이 마치 커다란 칼이 꽂혀서 거기 그대로 박혀있는 것처럼 느껴져요.,"My situation right now is that when I walk, it feels tingly and throbs with a stabbing feeling
+
+And on top of that, should I call it a grinding feeling? The pain is in a fairly severe state
+
+So because of that, as I keep walking, my posture gets crooked, so my lower back is starting to hurt too",claude-sonnet-5
+B,My sacroiliac feels like a huge knife has been jammed into it left there. ,돌덩이가 부딪히는 느낌ㅠ,Back pain; Sacroiliitis,Joint crepitation,제 천장관절이 마치 커다란 칼이 꽂혀서 거기 그대로 박혀있는 것처럼 느껴져요.,Feels like rocks colliding ㅠ,claude-sonnet-5
+B,My sacroiliac feels like a huge knife has been jammed into it left there. ,계단 오르내릴 때 무릎이 너무 아프고 구부렸다 펼 때도 뻑뻑한 느낌이 계속되었거든요,Back pain; Sacroiliitis,Arthralgia; Joint stiffness,제 천장관절이 마치 커다란 칼이 꽂혀서 거기 그대로 박혀있는 것처럼 느껴져요.,"My knees hurt so much when going up and down stairs, and there was a continuous stiff feeling even when bending and straightening them.",claude-sonnet-5
+B,My sacroiliac feels like a huge knife has been jammed into it left there. ,밤마다 욱씬욱씬 운동해도 욱씬욱씬.,Back pain; Sacroiliitis,Arthralgia,제 천장관절이 마치 커다란 칼이 꽂혀서 거기 그대로 박혀있는 것처럼 느껴져요.,"Every night it throbs throbs, even when I exercise it throbs throbs.",claude-sonnet-5
