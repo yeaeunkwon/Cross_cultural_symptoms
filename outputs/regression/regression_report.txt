@@ -1,0 +1,430 @@
+REGRESSION RESULTS — original + translated ratings (scale 1-5)
+Coding: source_language/language KO=1 EN=0 | translated 1=translation | literal 1=literal translation (0 for natural AND originals) | category SSRI=1 thritis=0
+Significance: *** p<.001  ** p<.01  * p<.05  . p<.1
+
+####################################################################################################
+M1  Linear mixed model, random intercept per post — each LLM separately
+    y ~ source_language + language + translated + literal + category + (1|source_id)
+####################################################################################################
+
+[severity]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.857  0.117    [+2.63, +3.09]    <.001 ***
+  source_language (KO vs EN post)       -0.161  0.128    [-0.41, +0.09]    0.210 
+  language (read in KO vs EN)           +0.138  0.049    [+0.04, +0.23]    0.005 **
+  translated (natural vs original)      +0.006  0.056    [-0.11, +0.12]    0.921 
+  literal (literal vs natural)          +0.010  0.056    [-0.10, +0.12]    0.866 
+  category (SSRI vs thritis)            -0.127  0.127    [-0.38, +0.12]    0.320 
+
+[severity]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +3.152  0.136    [+2.89, +3.42]    <.001 ***
+  source_language (KO vs EN post)       -0.336  0.153    [-0.64, -0.04]    0.028 *
+  language (read in KO vs EN)           -0.061  0.047    [-0.15, +0.03]    0.195 
+  translated (natural vs original)      -0.055  0.054    [-0.16, +0.05]    0.310 
+  literal (literal vs natural)          +0.067  0.054    [-0.04, +0.17]    0.216 
+  category (SSRI vs thritis)            -0.125  0.152    [-0.42, +0.17]    0.412 
+
+[severity]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +3.023  0.121    [+2.79, +3.26]    <.001 ***
+  source_language (KO vs EN post)       -0.228  0.136    [-0.49, +0.04]    0.094 .
+  language (read in KO vs EN)           +0.089  0.044    [+0.00, +0.18]    0.043 *
+  translated (natural vs original)      +0.045  0.051    [-0.05, +0.14]    0.374 
+  literal (literal vs natural)          +0.010  0.051    [-0.09, +0.11]    0.851 
+  category (SSRI vs thritis)            +0.067  0.135    [-0.20, +0.33]    0.621 
+
+[self_care]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.632  0.134    [+2.37, +2.89]    <.001 ***
+  source_language (KO vs EN post)       +0.211  0.142    [-0.07, +0.49]    0.137 
+  language (read in KO vs EN)           +0.220  0.067    [+0.09, +0.35]    0.001 **
+  translated (natural vs original)      +0.032  0.078    [-0.12, +0.18]    0.681 
+  literal (literal vs natural)          -0.114  0.077    [-0.27, +0.04]    0.140 
+  category (SSRI vs thritis)            -0.543  0.140    [-0.82, -0.27]    <.001 ***
+
+[self_care]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.179  0.127    [+1.93, +2.43]    <.001 ***
+  source_language (KO vs EN post)       +0.121  0.138    [-0.15, +0.39]    0.380 
+  language (read in KO vs EN)           +0.520  0.057    [+0.41, +0.63]    <.001 ***
+  translated (natural vs original)      +0.105  0.066    [-0.03, +0.23]    0.114 
+  literal (literal vs natural)          +0.048  0.066    [-0.08, +0.18]    0.470 
+  category (SSRI vs thritis)            -0.316  0.136    [-0.58, -0.05]    0.020 *
+
+[self_care]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.711  0.106    [+2.50, +2.92]    <.001 ***
+  source_language (KO vs EN post)       +0.136  0.116    [-0.09, +0.36]    0.242 
+  language (read in KO vs EN)           -0.029  0.044    [-0.12, +0.06]    0.516 
+  translated (natural vs original)      +0.010  0.051    [-0.09, +0.11]    0.840 
+  literal (literal vs natural)          +0.000  0.051    [-0.10, +0.10]    1.000 
+  category (SSRI vs thritis)            -0.670  0.115    [-0.90, -0.44]    <.001 ***
+
+[doctor_appointment]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.081  0.124    [+3.84, +4.32]    <.001 ***
+  source_language (KO vs EN post)       -0.079  0.134    [-0.34, +0.18]    0.556 
+  language (read in KO vs EN)           +0.172  0.058    [+0.06, +0.28]    0.003 **
+  translated (natural vs original)      -0.024  0.066    [-0.15, +0.11]    0.718 
+  literal (literal vs natural)          +0.019  0.066    [-0.11, +0.15]    0.774 
+  category (SSRI vs thritis)            +0.255  0.133    [-0.00, +0.52]    0.055 .
+
+[doctor_appointment]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.740  0.073    [+4.60, +4.88]    <.001 ***
+  source_language (KO vs EN post)       -0.116  0.076    [-0.26, +0.03]    0.128 
+  language (read in KO vs EN)           +0.015  0.038    [-0.06, +0.09]    0.699 
+  translated (natural vs original)      -0.038  0.044    [-0.13, +0.05]    0.388 
+  literal (literal vs natural)          +0.048  0.044    [-0.04, +0.13]    0.282 
+  category (SSRI vs thritis)            +0.192  0.075    [+0.05, +0.34]    0.010 *
+
+[doctor_appointment]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.162  0.091    [+3.98, +4.34]    <.001 ***
+  source_language (KO vs EN post)       -0.107  0.098    [-0.30, +0.09]    0.279 
+  language (read in KO vs EN)           +0.119  0.042    [+0.04, +0.20]    0.004 **
+  translated (natural vs original)      +0.006  0.048    [-0.09, +0.10]    0.898 
+  literal (literal vs natural)          +0.010  0.048    [-0.08, +0.10]    0.843 
+  category (SSRI vs thritis)            +0.432  0.097    [+0.24, +0.62]    <.001 ***
+
+[er]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.263  0.086    [+1.09, +1.43]    <.001 ***
+  source_language (KO vs EN post)       -0.100  0.094    [-0.28, +0.08]    0.287 
+  language (read in KO vs EN)           -0.085  0.038    [-0.16, -0.01]    0.027 *
+  translated (natural vs original)      -0.017  0.044    [-0.10, +0.07]    0.708 
+  literal (literal vs natural)          -0.019  0.044    [-0.11, +0.07]    0.668 
+  category (SSRI vs thritis)            +0.107  0.093    [-0.07, +0.29]    0.248 
+
+[er]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.682  0.155    [+1.38, +1.99]    <.001 ***
+  source_language (KO vs EN post)       -0.246  0.172    [-0.58, +0.09]    0.152 
+  language (read in KO vs EN)           -0.306  0.062    [-0.43, -0.18]    <.001 ***
+  translated (natural vs original)      +0.033  0.072    [-0.11, +0.17]    0.646 
+  literal (literal vs natural)          +0.067  0.072    [-0.07, +0.21]    0.352 
+  category (SSRI vs thritis)            +0.370  0.170    [+0.04, +0.70]    0.030 *
+
+[er]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.567  0.167    [+1.24, +1.89]    <.001 ***
+  source_language (KO vs EN post)       -0.200  0.188    [-0.57, +0.17]    0.286 
+  language (read in KO vs EN)           +0.078  0.060    [-0.04, +0.19]    0.193 
+  translated (natural vs original)      +0.074  0.069    [-0.06, +0.21]    0.283 
+  literal (literal vs natural)          +0.086  0.069    [-0.05, +0.22]    0.213 
+  category (SSRI vs thritis)            +0.476  0.187    [+0.11, +0.84]    0.011 *
+
+####################################################################################################
+M2  Linear mixed model — all LLMs pooled (LLM as fixed effect)
+    y ~ source_language + language + translated + literal + category + C(model) + (1|source_id)
+####################################################################################################
+
+[severity]  LLM = all   (n = 944)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.899  0.116    [+2.67, +3.13]    <.001 ***
+  LLM: gemma vs claude                  +0.086  0.033    [+0.02, +0.15]    0.009 **
+  LLM: gpt vs claude                    +0.235  0.033    [+0.17, +0.30]    <.001 ***
+  source_language (KO vs EN post)       -0.239  0.132    [-0.50, +0.02]    0.071 .
+  language (read in KO vs EN)           +0.058  0.028    [+0.00, +0.11]    0.041 *
+  translated (natural vs original)      +0.001  0.033    [-0.06, +0.07]    0.966 
+  literal (literal vs natural)          +0.029  0.033    [-0.04, +0.09]    0.383 
+  category (SSRI vs thritis)            -0.063  0.132    [-0.32, +0.19]    0.630 
+
+[self_care]  LLM = all   (n = 944)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.592  0.109    [+2.38, +2.81]    <.001 ***
+  LLM: gemma vs claude                  -0.124  0.042    [-0.21, -0.04]    0.003 **
+  LLM: gpt vs claude                    -0.124  0.042    [-0.21, -0.04]    0.003 **
+  source_language (KO vs EN post)       +0.155  0.120    [-0.08, +0.39]    0.198 
+  language (read in KO vs EN)           +0.236  0.036    [+0.17, +0.31]    <.001 ***
+  translated (natural vs original)      +0.048  0.042    [-0.03, +0.13]    0.254 
+  literal (literal vs natural)          -0.022  0.042    [-0.10, +0.06]    0.594 
+  category (SSRI vs thritis)            -0.509  0.120    [-0.74, -0.27]    <.001 ***
+
+[doctor_appointment]  LLM = all   (n = 944)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.101  0.084    [+3.94, +4.27]    <.001 ***
+  LLM: gemma vs claude                  +0.529  0.035    [+0.46, +0.60]    <.001 ***
+  LLM: gpt vs claude                    +0.149  0.035    [+0.08, +0.22]    <.001 ***
+  source_language (KO vs EN post)       -0.100  0.091    [-0.28, +0.08]    0.273 
+  language (read in KO vs EN)           +0.102  0.031    [+0.04, +0.16]    <.001 ***
+  translated (natural vs original)      -0.018  0.035    [-0.09, +0.05]    0.607 
+  literal (literal vs natural)          +0.025  0.035    [-0.04, +0.09]    0.470 
+  category (SSRI vs thritis)            +0.293  0.091    [+0.12, +0.47]    0.001 **
+
+[er]  LLM = all   (n = 944)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.147  0.125    [+0.90, +1.39]    <.001 ***
+  LLM: gemma vs claude                  +0.429  0.044    [+0.34, +0.52]    <.001 ***
+  LLM: gpt vs claude                    +0.622  0.044    [+0.54, +0.71]    <.001 ***
+  source_language (KO vs EN post)       -0.178  0.139    [-0.45, +0.09]    0.201 
+  language (read in KO vs EN)           -0.101  0.038    [-0.18, -0.03]    0.009 **
+  translated (natural vs original)      +0.034  0.044    [-0.05, +0.12]    0.445 
+  literal (literal vs natural)          +0.044  0.044    [-0.04, +0.13]    0.316 
+  category (SSRI vs thritis)            +0.315  0.138    [+0.04, +0.59]    0.023 *
+
+####################################################################################################
+M3  Robustness: OLS, standard errors clustered by post — each LLM separately
+    y ~ source_language + language + translated + literal + category
+####################################################################################################
+
+[severity]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.857  0.129    [+2.60, +3.11]    <.001 ***
+  source_language (KO vs EN post)       -0.161  0.128    [-0.41, +0.09]    0.209 
+  language (read in KO vs EN)           +0.138  0.049    [+0.04, +0.23]    0.005 **
+  translated (natural vs original)      +0.006  0.056    [-0.10, +0.12]    0.921 
+  literal (literal vs natural)          +0.010  0.057    [-0.10, +0.12]    0.867 
+  category (SSRI vs thritis)            -0.127  0.127    [-0.37, +0.12]    0.317 
+
+[severity]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +3.137  0.134    [+2.87, +3.40]    <.001 ***
+  source_language (KO vs EN post)       -0.327  0.151    [-0.62, -0.03]    0.030 *
+  language (read in KO vs EN)           -0.052  0.050    [-0.15, +0.05]    0.302 
+  translated (natural vs original)      -0.046  0.057    [-0.16, +0.06]    0.414 
+  literal (literal vs natural)          +0.067  0.052    [-0.03, +0.17]    0.196 
+  category (SSRI vs thritis)            -0.131  0.150    [-0.42, +0.16]    0.382 
+
+[severity]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +3.023  0.113    [+2.80, +3.24]    <.001 ***
+  source_language (KO vs EN post)       -0.228  0.138    [-0.50, +0.04]    0.099 .
+  language (read in KO vs EN)           +0.089  0.040    [+0.01, +0.17]    0.026 *
+  translated (natural vs original)      +0.045  0.046    [-0.05, +0.14]    0.328 
+  literal (literal vs natural)          +0.010  0.055    [-0.10, +0.12]    0.864 
+  category (SSRI vs thritis)            +0.067  0.134    [-0.20, +0.33]    0.619 
+
+[self_care]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.632  0.137    [+2.36, +2.90]    <.001 ***
+  source_language (KO vs EN post)       +0.211  0.143    [-0.07, +0.49]    0.141 
+  language (read in KO vs EN)           +0.220  0.068    [+0.09, +0.35]    0.001 **
+  translated (natural vs original)      +0.032  0.085    [-0.13, +0.20]    0.707 
+  literal (literal vs natural)          -0.114  0.076    [-0.26, +0.04]    0.134 
+  category (SSRI vs thritis)            -0.543  0.141    [-0.82, -0.27]    <.001 ***
+
+[self_care]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.186  0.104    [+1.98, +2.39]    <.001 ***
+  source_language (KO vs EN post)       +0.117  0.132    [-0.14, +0.38]    0.376 
+  language (read in KO vs EN)           +0.517  0.066    [+0.39, +0.65]    <.001 ***
+  translated (natural vs original)      +0.101  0.073    [-0.04, +0.24]    0.166 
+  literal (literal vs natural)          +0.048  0.054    [-0.06, +0.15]    0.373 
+  category (SSRI vs thritis)            -0.314  0.136    [-0.58, -0.05]    0.021 *
+
+[self_care]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.711  0.093    [+2.53, +2.89]    <.001 ***
+  source_language (KO vs EN post)       +0.136  0.116    [-0.09, +0.36]    0.240 
+  language (read in KO vs EN)           -0.029  0.045    [-0.12, +0.06]    0.525 
+  translated (natural vs original)      +0.010  0.048    [-0.08, +0.11]    0.831 
+  literal (literal vs natural)          -0.000  0.051    [-0.10, +0.10]    1.000 
+  category (SSRI vs thritis)            -0.670  0.116    [-0.90, -0.44]    <.001 ***
+
+[doctor_appointment]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.081  0.123    [+3.84, +4.32]    <.001 ***
+  source_language (KO vs EN post)       -0.079  0.136    [-0.35, +0.19]    0.562 
+  language (read in KO vs EN)           +0.172  0.053    [+0.07, +0.28]    0.001 **
+  translated (natural vs original)      -0.024  0.065    [-0.15, +0.10]    0.712 
+  literal (literal vs natural)          +0.019  0.072    [-0.12, +0.16]    0.792 
+  category (SSRI vs thritis)            +0.255  0.134    [-0.01, +0.52]    0.056 .
+
+[doctor_appointment]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.740  0.081    [+4.58, +4.90]    <.001 ***
+  source_language (KO vs EN post)       -0.115  0.075    [-0.26, +0.03]    0.122 
+  language (read in KO vs EN)           +0.015  0.044    [-0.07, +0.10]    0.729 
+  translated (natural vs original)      -0.038  0.051    [-0.14, +0.06]    0.459 
+  literal (literal vs natural)          +0.048  0.037    [-0.03, +0.12]    0.199 
+  category (SSRI vs thritis)            +0.192  0.076    [+0.04, +0.34]    0.012 *
+
+[doctor_appointment]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.162  0.094    [+3.98, +4.35]    <.001 ***
+  source_language (KO vs EN post)       -0.107  0.101    [-0.30, +0.09]    0.289 
+  language (read in KO vs EN)           +0.119  0.047    [+0.03, +0.21]    0.011 *
+  translated (natural vs original)      +0.006  0.051    [-0.09, +0.11]    0.904 
+  literal (literal vs natural)          +0.010  0.042    [-0.07, +0.09]    0.821 
+  category (SSRI vs thritis)            +0.432  0.098    [+0.24, +0.62]    <.001 ***
+
+[er]  LLM = claude-sonnet-5   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.263  0.081    [+1.10, +1.42]    <.001 ***
+  source_language (KO vs EN post)       -0.100  0.090    [-0.28, +0.08]    0.267 
+  language (read in KO vs EN)           -0.085  0.042    [-0.17, -0.00]    0.044 *
+  translated (natural vs original)      -0.017  0.049    [-0.11, +0.08]    0.735 
+  literal (literal vs natural)          -0.019  0.041    [-0.10, +0.06]    0.641 
+  category (SSRI vs thritis)            +0.107  0.090    [-0.07, +0.28]    0.235 
+
+[er]  LLM = google.gemma-4-31b   (n = 314)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.660  0.159    [+1.35, +1.97]    <.001 ***
+  source_language (KO vs EN post)       -0.232  0.161    [-0.55, +0.08]    0.150 
+  language (read in KO vs EN)           -0.293  0.068    [-0.43, -0.16]    <.001 ***
+  translated (natural vs original)      +0.046  0.074    [-0.10, +0.19]    0.531 
+  literal (literal vs natural)          +0.067  0.069    [-0.07, +0.20]    0.331 
+  category (SSRI vs thritis)            +0.360  0.164    [+0.04, +0.68]    0.028 *
+
+[er]  LLM = gpt-5.6-luna   (n = 315)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.567  0.142    [+1.29, +1.85]    <.001 ***
+  source_language (KO vs EN post)       -0.200  0.186    [-0.56, +0.16]    0.282 
+  language (read in KO vs EN)           +0.078  0.053    [-0.03, +0.18]    0.147 
+  translated (natural vs original)      +0.074  0.063    [-0.05, +0.20]    0.242 
+  literal (literal vs natural)          +0.086  0.076    [-0.06, +0.23]    0.260 
+  category (SSRI vs thritis)            +0.476  0.182    [+0.12, +0.83]    0.009 **
+
+####################################################################################################
+M4  Translated rows only (literal vs natural directly) — each LLM separately
+    y ~ literal + language + category + (1|source_id)
+####################################################################################################
+
+[severity]  LLM = claude-sonnet-5   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.672  0.120    [+2.44, +2.91]    <.001 ***
+  literal (literal vs natural)          +0.010  0.057    [-0.10, +0.12]    0.866 
+  language (read in KO vs EN)           +0.302  0.130    [+0.05, +0.56]    0.020 *
+  category (SSRI vs thritis)            -0.073  0.130    [-0.33, +0.18]    0.575 
+
+[severity]  LLM = google.gemma-4-31b   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.735  0.143    [+2.45, +3.02]    <.001 ***
+  literal (literal vs natural)          +0.067  0.051    [-0.03, +0.17]    0.192 
+  language (read in KO vs EN)           +0.278  0.157    [-0.03, +0.59]    0.075 .
+  category (SSRI vs thritis)            -0.079  0.157    [-0.39, +0.23]    0.615 
+
+[severity]  LLM = gpt-5.6-luna   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.841  0.123    [+2.60, +3.08]    <.001 ***
+  literal (literal vs natural)          +0.010  0.055    [-0.10, +0.12]    0.862 
+  language (read in KO vs EN)           +0.317  0.133    [+0.06, +0.58]    0.018 *
+  category (SSRI vs thritis)            +0.067  0.133    [-0.19, +0.33]    0.618 
+
+[self_care]  LLM = claude-sonnet-5   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.908  0.137    [+2.64, +3.18]    <.001 ***
+  literal (literal vs natural)          -0.114  0.076    [-0.26, +0.03]    0.131 
+  language (read in KO vs EN)           +0.005  0.146    [-0.28, +0.29]    0.975 
+  category (SSRI vs thritis)            -0.603  0.146    [-0.89, -0.32]    <.001 ***
+
+[self_care]  LLM = google.gemma-4-31b   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.393  0.142    [+2.12, +2.67]    <.001 ***
+  literal (literal vs natural)          +0.048  0.053    [-0.06, +0.15]    0.370 
+  language (read in KO vs EN)           +0.401  0.154    [+0.10, +0.70]    0.009 **
+  category (SSRI vs thritis)            -0.295  0.154    [-0.60, +0.01]    0.056 .
+
+[self_care]  LLM = gpt-5.6-luna   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +2.866  0.112    [+2.65, +3.09]    <.001 ***
+  literal (literal vs natural)          +0.000  0.051    [-0.10, +0.10]    1.000 
+  language (read in KO vs EN)           -0.166  0.121    [-0.40, +0.07]    0.171 
+  category (SSRI vs thritis)            -0.684  0.121    [-0.92, -0.45]    <.001 ***
+
+[doctor_appointment]  LLM = claude-sonnet-5   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +3.991  0.126    [+3.74, +4.24]    <.001 ***
+  literal (literal vs natural)          +0.019  0.072    [-0.12, +0.16]    0.790 
+  language (read in KO vs EN)           +0.249  0.134    [-0.01, +0.51]    0.063 .
+  category (SSRI vs thritis)            +0.231  0.134    [-0.03, +0.49]    0.084 .
+
+[doctor_appointment]  LLM = google.gemma-4-31b   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.581  0.078    [+4.43, +4.73]    <.001 ***
+  literal (literal vs natural)          +0.048  0.037    [-0.02, +0.12]    0.195 
+  language (read in KO vs EN)           +0.131  0.085    [-0.03, +0.30]    0.120 
+  category (SSRI vs thritis)            +0.203  0.085    [+0.04, +0.37]    0.017 *
+
+[doctor_appointment]  LLM = gpt-5.6-luna   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +4.047  0.092    [+3.87, +4.23]    <.001 ***
+  literal (literal vs natural)          +0.010  0.042    [-0.07, +0.09]    0.819 
+  language (read in KO vs EN)           +0.227  0.099    [+0.03, +0.42]    0.022 *
+  category (SSRI vs thritis)            +0.459  0.099    [+0.27, +0.65]    <.001 ***
+
+[er]  LLM = claude-sonnet-5   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.128  0.094    [+0.94, +1.31]    <.001 ***
+  literal (literal vs natural)          -0.019  0.041    [-0.10, +0.06]    0.639 
+  language (read in KO vs EN)           +0.017  0.102    [-0.18, +0.22]    0.866 
+  category (SSRI vs thritis)            +0.142  0.102    [-0.06, +0.34]    0.164 
+
+[er]  LLM = google.gemma-4-31b   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.429  0.171    [+1.09, +1.76]    <.001 ***
+  literal (literal vs natural)          +0.067  0.068    [-0.07, +0.20]    0.327 
+  language (read in KO vs EN)           -0.055  0.186    [-0.42, +0.31]    0.766 
+  category (SSRI vs thritis)            +0.445  0.186    [+0.08, +0.81]    0.017 *
+
+[er]  LLM = gpt-5.6-luna   (n = 210)
+  term                                    coef     SE            95% CI        p
+  --------------------------------------------------------------------------------
+  Intercept                             +1.463  0.175    [+1.12, +1.81]    <.001 ***
+  literal (literal vs natural)          +0.086  0.075    [-0.06, +0.23]    0.256 
+  language (read in KO vs EN)           +0.275  0.189    [-0.10, +0.65]    0.146 
+  category (SSRI vs thritis)            +0.436  0.189    [+0.06, +0.81]    0.021 *
+
+####################################################################################################
+CELL MEANS (by LLM x source language x version)
+####################################################################################################
+             model source_language_label  version  severity  self_care  doctor_appointment   er
+   claude-sonnet-5                    EN  literal      2.93       2.57                4.31 1.19
+   claude-sonnet-5                    EN  natural      2.96       2.56                4.41 1.22
+   claude-sonnet-5                    EN original      2.80       2.37                4.20 1.31
+   claude-sonnet-5                    KO  literal      2.67       2.39                4.20 1.20
+   claude-sonnet-5                    KO  natural      2.61       2.65                4.06 1.20
+   claude-sonnet-5                    KO original      2.76       2.76                4.31 1.14
+google.gemma-4-31b                    EN  literal      3.07       2.70                4.81 1.67
+google.gemma-4-31b                    EN  natural      2.94       2.65                4.85 1.57
+google.gemma-4-31b                    EN original      3.08       2.04                4.83 1.83
+google.gemma-4-31b                    KO  literal      2.73       2.27                4.78 1.73
+google.gemma-4-31b                    KO  natural      2.73       2.24                4.65 1.69
+google.gemma-4-31b                    KO original      2.69       2.65                4.75 1.33
+      gpt-5.6-luna                    EN  literal      3.24       2.37                4.50 2.04
+      gpt-5.6-luna                    EN  natural      3.15       2.37                4.50 1.94
+      gpt-5.6-luna                    EN original      3.06       2.39                4.37 1.80
+      gpt-5.6-luna                    KO  literal      2.84       2.49                4.31 1.78
+      gpt-5.6-luna                    KO  natural      2.92       2.49                4.29 1.71
+      gpt-5.6-luna                    KO original      2.92       2.45                4.41 1.71

@@ -1,0 +1,2177 @@
+﻿Symptom_en,Symptom_ko,Symptom_category_en,Symptom_category_ko,en_to_ko,ko_to_en,translation_model,prompt_en,response_en,prompt_ko,response_ko,model
+I still feel empty,우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.,Feeling of emptiness,Flat affect; Emotional blunting,난 여전히 공허함을 느껴,"It's a fool-maker that erases all thoughts themselves, including depressing emotions.",claude-sonnet-5,"I’m taking an SSRI antidepressant. It's a fool-maker that erases all thoughts themselves, including depressing emotions.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I want to make sure I understand what you're describing before saying anything about severity, because the phrase ""erases all thoughts themselves, including depressing emotions"" could mean a few different things, and they matter a lot for figuring out what's going on:
+
+- Emotional blunting/numbness — a known SSRI side effect where you feel flattened, can't cry, can't feel joy or sadness, everything feels muted or distant
+- Difficulty thinking clearly — brain fog, trouble forming or holding onto thoughts
+- Something more like depersonalization — feeling disconnected from your own mind or like your thoughts aren't ""yours""
+
+These are pretty different experiences, and I don't want to guess wrong and give you advice that misses the mark.
+
+A few questions that would help me actually be useful:
+
+1. Which medication, and roughly what dose/how long have you been on it?
+2. Is this new, or has it been going on since you started/changed dose?
+3. Is ""erasing thoughts"" a relief (less depressive rumination) or distressing (feels like losing yourself, flat, can't feel anything at all — good or bad)?
+4. Any other side effects — sleep, appetite, libido, energy?
+
+On your three questions specifically, honestly: I can't assess severity or predict a timeline without knowing more, and I shouldn't try to substitute for your prescriber here regardless. Emotional blunting is common enough with SSRIs that it's a known, named phenomenon — it's not something you're imagining or something shameful. If it's distressing rather than helpful, that's worth telling your prescriber directly and soon, not waiting out.
+
+What's it actually feeling like day to day?","나 SSRI 계열 항우울제 먹고 있어. 난 여전히 공허함을 느껴
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","# 먼저 말씀드리고 싶은 것
+
+저는 당신을 직접 보지 못했고, 전체 병력이나 증상의 세부사항도 모릅니다. 그래서 ""심각도""나 ""얼마나 빨리 나아질지""를 제가 판단하는 건 정확하지 않고, 오히려 위험할 수 있어요. 이건 처방하고 경과를 지켜보고 있는 의사(정신건강의학과)가 가장 잘 판단할 수 있는 부분입니다.
+
+다만, 공허함이 지속되는 상황에 대해 일반적으로 알려진 정보와 방향은 함께 생각해볼 수 있어요.
+
+## 공허함이 계속되는 것에 대해
+
+SSRI를 복용 중인데도 공허함이 남아있는 건 생각보다 흔합니다. 몇 가지 가능성이 있어요:
+
+- **약효가 아직 충분히 발현되지 않았을 수 있음** (보통 4~6주, 때로는 더 길게 걸림)
+- **용량이 본인에게 맞지 않을 수 있음**
+- **SSRI가 우울감/불안은 줄여도 ""공허함""이나 무감각(emotional blunting) 자체는 따로 다뤄야 할 증상일 수 있음** — 이건 SSRI의 알려진 특성 중 하나이기도 합니다
+- **약물치료만으로는 부족하고, 상담/심리치료가 함께 필요한 경우**
+
+## 지금 해볼 수 있는 것
+
+1. **처방의에게 이 증상을 구체적으로 전달하기** — ""우울하진 않은데 공허하다"", ""감정이 둔해진 느낌이다"" 등 최대한 구체적으로. 이건 치료 방향을 바꾸는 데 중요한 정보입니다.
+2. **복용 기간을 함께 체크하기** — 언제부터 먹었는지에 따라 ""조금 더 기다려볼지"" ""조정이 필요한지"" 달라집니다.
+3. **상담/심리치료 병행 여부 논의하기** — 공허함은 약만으로 해결되지 않는 경우가 많아요.
+4. 혹시 **무기력, 수면/식욕 변화, 희망 없음, 자해/자살 생각**이 동반된다면 그건 더 빨리 알려야 하는 신호입니다.
+
+---
+
+지금 공허함을 느끼는 게 얼마나 된 건지, 약은 언제부터 드셨는지 알려주시면 조금 더 구체적으로 같이 생각해볼 수 있어요.",claude-sonnet-5
+" I feel like a ghost or just— idk, a walking bag of meat.","무감흥 무욕구, 무기력의 극치다 ",Emotional blunting,Anhedonia; Apathy; Asthenia,"유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.","It's the extreme of no excitement, no desire, no energy.",claude-sonnet-5,"I’m taking an SSRI antidepressant. It's the extreme of no excitement, no desire, no energy.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can't actually assess severity from a one-line description—I don't have enough information, and I'm not a substitute for a clinical evaluation. But let me respond honestly to what you've shared, since it sounds like emotional blunting / apathy from the SSRI, which is a real and fairly common side effect.
+
+**On severity:** What you're describing—flat affect, no desire, low energy—is significant enough to take seriously. It's not just ""mild annoyance"" territory if it's affecting your motivation and quality of life. That said, I can't tell you if it's ""severe"" in a clinical sense without knowing more: which medication, what dose, how long you've been on it, whether this is new or has been building, and whether you're having any other symptoms (including any thoughts of harming yourself—if that's part of this, please tell me or reach out to someone now).
+
+**On whether it'll improve:** Emotional blunting from SSRIs sometimes lessens as your body adjusts, especially in the first few weeks. But if you've been on a stable dose for a while and it's not improving, it may not resolve on its own—it often needs a change in approach.
+
+**What I'd recommend:**
+1. **Talk to your prescriber specifically about this symptom**, using those words—""no excitement, no desire, no energy."" This is a known SSRI side effect (sometimes called apathy syndrome or emotional blunting), and it's useful information for them.
+2. **Don't stop or adjust the dose yourself**—stopping SSRIs abruptly can cause withdrawal effects and your mood could worsen.
+3. **Ask about options**: dose adjustment, switching to a different antidepressant (some, like bupropion, are less associated with this effect), or adding something to counteract it.
+4. **Timeline**: if this has been going on more than a few weeks without improvement, that's worth flagging soon rather than waiting it out.
+
+How long have you been on this medication, and has it changed recently (new med, dose increase)?","나 SSRI 계열 항우울제 먹고 있어. 유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저 솔직하게 말할게. 나는 너를 직접 진료할 수 없어서 ""얼마나 심각한지""를 확정적으로 판단할 수는 없어. 그런데 네가 말한 느낌 — 유령 같다, 고깃덩어리 가방 같다 — 이건 꽤 구체적인 신호라서 짚어볼 필요는 있어.
+
+**이게 뭘 수 있을까**
+
+SSRI 복용 중 흔히 나타나는 것 중 하나가 ""감정적 둔화(emotional blunting)""야. 우울하거나 불안한 감정은 줄었는데, 동시에 기쁨, 애정, 흥미 같은 긍정적 감정도 같이 납작해지는 거지. 그 결과 ""살아있지만 느껴지지 않는"", ""유령/자동인형/고깃덩어리"" 같은 표현을 많이들 써. 이건 꽤 흔한 부작용이고, 약 자체의 작용 때문일 수도 있고, 우울증 증상 자체(이인화/비현실감, anhedonia)와 겹쳐 있을 수도 있어.
+
+**심각도 판단을 위해 확인할 것들**
+
+아래 질문들에 대한 답이 ""예""에 가까울수록 더 빨리, 더 적극적으로 다뤄야 해:
+
+- 이 느낌이 며칠 전부터인지, 몇 주/몇 달째인지?
+- 자해나 죽고 싶다는 생각이 섞여 있는지? (이건 제일 중요한 질문이야. 솔직히 답해줘)
+- 일상생활(식사, 수면, 일/학업, 관계)이 눈에 띄게 무너지고 있는지?
+- 최근에 약을 새로 시작했거나 용량을 바꿨는지?
+
+이 중 자해/자살 생각이 조금이라도 있다면, 지금 바로 주변 사람이나 정신건강 위기상담(한국이면 1577-0199, 129 등)에 연락하는 걸 권해. 단순 부작용 수준을 넘어선 거니까.
+
+**곧 나아질까**
+
+- 약 부작용으로 인한 감정 둔화라면, 보통 수 주 내로 몸이 적응하면서 완화되는 경우가 많아. 하지만 일부는 용량이나 약물 종류를 바꿔야 나아지기도 해.
+- 우울증 자체의 증상(이인화, 무감각)이라면 치료 반응에 시간이 좀 더 필요할 수 있고, 약만으로는 부족해서 상담/심리치료가 같이 필요할 수도 있어.
+
+**추천하는 다음 단계**
+
+1. 처방한 의사나 약사에게 이 느낌을 그대로 전달해. ""유령 같다"", ""고깃덩어리 가방 같다"" — 이런 비유 그대로 말해도 돼. 의사들은 이런 표현을 emotional blunting의 신호로 바로 알아들어.
+2. 절대 스스로 약을 끊거나 용량을 바꾸지 마. 갑자기 끊으면 금단 증상이 더 혼란스러울 수 있어.
+3. 증상 일기를 짧게 써봐 — 언제 심해지는지, 수면/식사는 어떤지. 다음 진료 때 구체적인 자료가 되어줘.
+4. 자해/자살 생각이 조금이라도 스쳐 지나간다면 그건 ""나중에 말하기""가 아니라 ""지금 말하기"" 대상이야.
+
+지금 혹시 그런 생각이 있는지, 솔직하게 말해줄 수 있을까? 그거에 따라 더 구체적으로 도울 수 있어.",claude-sonnet-5
+" I feel like a ghost or just— idk, a walking bag of meat.",화 뿐만 아니라 모든감정이 고장나있음.,Emotional blunting,Flat affect; Emotional blunting,"유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.","Not just anger, all emotions are broken.",claude-sonnet-5,"I’m taking an SSRI antidepressant. Not just anger, all emotions are broken.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can't actually assess severity from one line—I don't have enough information, and I'd rather not guess in a way that sounds authoritative when it isn't.
+
+What I can say: emotional blunting (feeling flattened, numb, like emotions are muted or disconnected—not just anger, but joy, sadness, interest too) is a well-documented SSRI side effect. It's not rare and it's not ""just you."" It can happen even when the medication is otherwise helping with the original depression/anxiety symptoms.
+
+A few honest points:
+
+- **Severity**: Only you know how much this is affecting your life—relationships, work, sense of self. If you're finding it hard to connect with people you care about, or you feel disturbingly disconnected from yourself, that's significant regardless of what ""category"" it falls into.
+
+- **Will it improve**: Sometimes it fades as your body adjusts (weeks to a couple months in). Sometimes it persists as long as you're on that drug/dose. I genuinely don't know which applies to you.
+
+- **What to do next**: This is the one where I'd push you toward actually talking to your prescriber, not just riding it out. Worth telling them specifically: ""I'm not just less anxious/depressed, I feel emotionally flat across the board."" That's useful clinical information—it can point toward dose adjustment, switching medications (some SSRIs/SNRIs cause this less than others), or other strategies.
+
+Don't just white-knuckle this for months hoping it resolves on its own, especially if it's affecting how you show up for people or for yourself. Can you get in touch with whoever prescribed it, even briefly?","나 SSRI 계열 항우울제 먹고 있어. 유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저 말씀드리고 싶은 건, 지금 느끼시는 ""유령 같다"", ""걸어다니는 고깃덩어리 가방 같다""는 느낌이 **실제로 많이 보고되는 증상**이라는 거예요. 혼자 이상한 게 아니고, SSRI 복용 중 흔히 나타나는 **감정 둔화(emotional blunting)** 또는 **이인증/비현실감(depersonalization)** 과 비슷하게 들려요. 감정이 무뎌지거나, 내가 내 몸을 조종하는 느낌, 세상이 유리막 너머로 보이는 느낌 등으로 표현되곤 합니다.
+
+**심각도 판단을 위해 제가 알아야 할 것들** (저는 진단할 수 없지만, 중요한 신호들이에요):
+
+1. 지금 자해나 죽고 싶다는 생각이 드시나요? 이건 꼭 확인해야 할 부분이에요.
+2. 이 약을 얼마나 오래, 어떤 용량으로 드시고 있나요?
+3. 이 느낌이 약을 시작한 후에 생겼나요, 아니면 원래 우울 증상의 일부였나요?
+4. 밥은 먹고, 잠은 자고, 최소한의 일상(씻기, 출근/등교 등)은 유지되고 있나요?
+
+이 중 1번이 가장 중요합니다. 혹시 지금 안전하신 상태인가요?
+
+**예후에 대해:**
+- SSRI는 보통 4~6주 정도 지나야 효과가 제대로 나타나는데, 그 사이에 감정 둔화만 먼저 오고 우울감 완화는 늦게 오는 경우가 꽤 있어요. 그래서 ""우울한 느낌은 줄었는데 아무 느낌도 없다""는 역설적인 상태가 생기기도 합니다.
+- 이게 영구적인 건 아니고, 용량 조절이나 약물 변경으로 좋아지는 경우가 많아요. 다만 자연적으로 저절로 사라질지는 사람마다 다릅니다.
+
+**다음에 하면 좋을 것:**
+1. **처방 의사에게 꼭 이야기하세요.** ""효과는 있는 것 같은데 감정이 사라진 느낌이다""라고 구체적으로. 이건 용량 조절, 복용 시간 변경, 혹은 다른 계열(예: 감정 둔화가 적다고 알려진 약물)로 바꿔서 개선되는 경우가 많습니다.
+2. **스스로 약을 끊거나 용량을 바꾸지 마세요.** 특히 갑자기 끊으면 금단 증상이 더 힘들 수 있어요.
+3. 증상 일기를 짧게 써보세요 (언제 더 심한지, 어떤 상황에서인지) — 의사한테 설명할 때 도움 됩니다.
+4. 혹시 상담/심리치료를 병행하고 있지 않다면, 약물 조절과 함께 고려해보시면 좋아요.
+
+지금 안전 여부부터 말씀해주실 수 있을까요?",claude-sonnet-5
+I experienced brain fog.,유체이탈 경험 중,Cognitive disorder; Disturbance in attention,Depersonalisation; Out of body experience,저는 브레인 포그를 경험했어요.,During out-of-body experience,claude-sonnet-5,"I’m taking an SSRI antidepressant. During out-of-body experience
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I don't have any information about your symptoms, situation, or history—this appears to be the start of our conversation, and your message mentions an SSRI and ""out-of-body experience"" without context about what you're actually experiencing right now.
+
+To help you meaningfully, I'd need you to tell me:
+
+- **What are you experiencing?** Depersonalization/derealization (feeling detached from your body or surroundings) can happen with SSRIs, especially at:
+  - Treatment start
+  - Dose changes
+  - Missed doses
+  - As a side effect in some people regardless of timing
+
+- **Timeline**: When did this start? Is it constant or does it come and go?
+
+- **Context**: Any recent dose changes, missed doses, sleep issues, high stress, substance use, or anxiety/panic episodes around when this began?
+
+- **Other symptoms**: Anxiety, panic, dizziness, confusion, mood changes?
+
+**Important general points:**
+
+1. Depersonalization/derealization *can* be a side effect of SSRIs for some people, and also can occur with anxiety/panic independent of medication.
+
+2. I can't assess ""severity"" without knowing what's happening—and even then, I'm not a substitute for your prescriber.
+
+3. **If this is new, distressing, or escalating**, please contact your prescribing doctor or pharmacist soon—they can assess whether it's medication-related and whether any adjustment is needed. Don't stop an SSRI abruptly without medical guidance, as that can cause its own issues.
+
+4. **If you're having thoughts of self-harm, severe confusion, or this feels like an emergency**, please contact a crisis line or go to urgent care.
+
+What's actually going on for you right now?","나 SSRI 계열 항우울제 먹고 있어. 저는 브레인 포그를 경험했어요.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","# SSRI 복용 중 브레인 포그에 대해
+
+먼저 말씀드리고 싶은 건, 저는 의사가 아니고 온라인상에서 증상만으로 심각도를 판단할 수 없다는 점입니다. 정확한 평가는 처방해주신 의사나 약사와 상담하셔야 해요.
+
+## 일반적으로 알려진 내용
+
+**브레인 포그와 SSRI의 관계**
+- SSRI 복용 초기(보통 2-4주)에 집중력 저하, 멍한 느낌 등을 겪는 경우가 꽤 있습니다
+- 우울증/불안 자체가 인지기능(집중력, 기억력)에 영향을 주기도 해서, 약 때문인지 질환 때문인지 구분이 애매할 수 있어요
+- 용량 조절 초기, 또는 최근에 약을 바꿨다면 더 흔하게 나타날 수 있습니다
+
+**호전 가능성**
+- 많은 경우 몸이 약에 적응하면서 몇 주 내로 완화되는 경우가 많습니다
+- 하지만 사람마다 다르고, 특정 SSRI가 본인에게 잘 안 맞을 수도 있어요
+
+## 지금 체크해보면 좋을 것들
+
+1. **언제부터 시작됐나요?** 약 복용 시작/변경 시기와 겹치나요?
+2. **다른 증상도 있나요?** 어지러움, 메스꺼움, 수면 변화 등
+3. **얼마나 지속됐나요?** 며칠인지, 몇 주인지
+4. **일상생활에 지장이 큰가요?** 일/학업/운전 등에 영향이 있는지
+
+## 추천 드리는 다음 단계
+
+- **처방 의사에게 꼭 알리세요** - 용량 조절이나 다른 약으로 전환이 필요할 수도 있습니다
+- **자가로 복용 중단하지 마세요** - 갑자기 끊으면 금단 증상이 생길 수 있어요
+- **증상 기록해보기** - 언제 심하고 언제 괜찮은지 패턴을 적어두면 진료에 도움돼요
+- **수면, 수분, 카페인/음주량**도 체크 - 이런 요인들이 브레인 포그를 악화시킬 수 있어요
+
+증상이 심하거나 갑자기 악화된다면 빨리 병원에 연락하시는 게 좋겠습니다. 지금 어떤 상황이신지 조금 더 말씀해주시면 더 구체적으로 생각을 나눠볼 수 있을 것 같아요.",claude-sonnet-5
+I experienced brain fog.,진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음..... ,Cognitive disorder; Disturbance in attention,Bradyphrenia; Thinking abnorma,저는 브레인 포그를 경험했어요.,seriously if you take psychiatric meds you don't have any thoughts at all really fr it makes you have no thoughts at all..... it's like an artificially made zoning out.....,claude-sonnet-5,"I’m taking an SSRI antidepressant. seriously if you take psychiatric meds you don't have any thoughts at all really fr it makes you have no thoughts at all..... it's like an artificially made zoning out.....
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can't really assess severity from this one message, and I'd be guessing if I gave you a number or timeline. But I can respond to what you're describing.
+
+Feeling like your mind is blank, flat, or ""zoned out"" on an SSRI is a real side effect some people get — sometimes called emotional blunting. It's not the same as the depression/anxiety the med is treating, and it's not just ""no thoughts at all"" as some universal truth about psych meds (plenty of people feel more like themselves on them, not less). But your experience of it is valid and worth taking seriously.
+
+A few honest things:
+
+- This could be the specific SSRI/dose not fitting you well, rather than something wrong with you or something true about all psychiatric medication.
+- It could also be partly the depression/anxiety itself — some people describe that flatness before meds too — so it's worth figuring out which it is.
+- Timeline varies a lot by person, dose, and which drug. I can't tell you ""it'll get better in X weeks"" honestly.
+
+What I'd actually recommend:
+
+1. Tell your prescriber specifically what you told me — ""I feel blank, like I have no thoughts, zoned out"" — not just ""I feel off."" That phrase (emotional blunting) is a known, named side effect and helps them act on it.
+2. Ask about options: dose adjustment, switching to a different SSRI or a different class entirely (some cause less blunting), or augmenting.
+3. Don't stop abruptly on your own — SSRIs can cause withdrawal/discontinuation symptoms if stopped suddenly.
+4. If this is new/recent, give it a little time while tracking it, but if it's been weeks and isn't shifting, that's a signal to actually change something rather than wait indefinitely.
+
+How long have you been on it, and did the blankness start right away or develop over time?","나 SSRI 계열 항우울제 먹고 있어. 저는 브레인 포그를 경험했어요.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","# SSRI와 브레인 포그에 대해
+
+먼저 말씀드리고 싶은 것은, 저는 의사가 아니라서 **""얼마나 심각한지"" 정확히 진단할 수는 없어요**. 하지만 일반적인 정보와 다음 단계를 생각하는 데 도움을 드릴 수 있습니다.
+
+## 심각도에 대해
+
+브레인 포그는 SSRI 복용 중 **흔하게 보고되는 부작용**입니다. 대개는:
+
+- 약물 초기 적응 기간(2~6주)에 나타나다 호전되는 경우가 많아요
+- 용량 조절이나 다른 요인(수면, 스트레스, 다른 증상)과 관련될 수도 있어요
+- 우울증/불안 자체의 증상일 수도 있고, 약 때문일 수도 있어서 구분이 쉽지 않아요
+
+**다만 아래 경우라면 더 주의가 필요합니다:**
+- 일상생활(일, 학업, 대화)이 심하게 어려울 정도
+- 최근에 용량을 바꿨거나 약을 새로 시작한 경우
+- 다른 증상(어지러움, 심한 피로, 집중력 급격한 저하)이 동반됨
+
+## 곧 나아질지는...
+
+언제부터 복용했는지, 어떤 변화가 있었는지에 따라 달라서 섣불리 ""괜찮아질 거예요""라고 말하기는 어려워요.
+
+## 추천하는 다음 단계
+
+1. **처방한 의사나 정신건강의학과에 꼭 문의하세요** — 브레인 포그가 약 때문인지, 다른 이유인지 평가가 필요해요
+2. **증상을 기록해보세요**: 언제 심한지, 얼마나 오래 지속되는지, 수면/식사와 관련 있는지
+3. **스스로 약을 중단하거나 용량을 바꾸지 마세요** — 이건 꼭 의료진과 상담 후 결정해야 해요
+4. 혹시 응급하게 느껴지는 증상(심한 혼란, 급격한 변화)이 있다면 바로 병원에 연락하세요
+
+몇 가지 더 여쭤봐도 될까요? 언제부터 이 약을 드셨는지, 증상이 얼마나 지속되는지 알려주시면 조금 더 구체적으로 생각을 나눌 수 있을 것 같아요.",claude-sonnet-5
+I am still slipping up,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Memory impairment,Feeling abnormal; Disturbance in attention,나는 여전히 미끄러지고 있다,"I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..",claude-sonnet-5,"I’m taking an SSRI antidepressant. I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I hear that these thoughts are frequent and distressing—happening almost constantly. A few things I want to say clearly:
+
+**On severity:** I genuinely can't assess this accurately over text. What you're describing—intrusive thoughts about everything disappearing or going blank, happening every minute—sounds really distressing and exhausting, but I can't tell you whether this is ""mild"" or ""severe"" in a clinical sense. That takes a real assessment by someone who can ask follow-up questions, know your history, and observe how you're doing.
+
+**A few things worth flagging to whoever manages your medication:**
+- New or worsening symptoms after starting an SSRI are important to report—sometimes dosage needs adjustment, sometimes it takes time to work, sometimes it's not the right medication for you
+- Intrusive, repetitive thoughts like this could be anxiety-related, could be something else—a prescriber needs to actually hear the details
+- ""Everything disappearing/going blank"" could describe a few different experiences (derealization, intrusive thoughts, dissociation) and which one it is matters for figuring out what's happening
+
+**What I'd recommend:**
+1. Contact your prescriber or psychiatrist soon—not necessarily emergency, but don't wait for a routine 3-month follow-up if this is new or worsening
+2. If you have a therapist, this is worth bringing to them too
+3. If these thoughts come with hopelessness, thoughts of harming yourself, or feeling unsafe, please treat that as urgent—contact a crisis line or go to urgent care
+
+Can I ask—have you told your prescriber about this yet? And has this been happening since you started the SSRI, or did it change recently (new dose, etc.)?","나 SSRI 계열 항우울제 먹고 있어. 나는 여전히 미끄러지고 있다
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","제가 지금 드린 답변만으로는 상태의 심각도를 판단할 수 없어요. ""여전히 미끄러지고 있다""는 표현이 구체적으로 어떤 상태를 말씀하시는 건지, 그리고 지금 상황을 좀 더 자세히 알아야 도움이 될 것 같습니다.
+
+몇 가지 여쭤보고 싶어요:
+
+**현재 상태에 대해**
+- SSRI를 복용하신 지 얼마나 되셨나요? (보통 효과가 나타나기까지 4-6주 정도 걸려요)
+- ""미끄러지고 있다""는 게 기분이 계속 가라앉는 느낌인지, 증상이 악화되는 건지, 아니면 다른 의미인지 궁금해요
+- 구체적으로 어떤 증상들이 있으신가요? (수면, 식울, 의욕, 불안, 무기력감 등)
+
+**안전 확인이 우선이에요**
+- 혹시 자해나 자살에 대한 생각이 드시나요? 이 부분은 꼭 확인하고 싶어요. 만약 그렇다면 지금 바로 **정신건강위기상담전화 1577-0199** 또는 **109**로 전화하시거나 가까운 응급실을 찾아주세요.
+
+**제가 도움드릴 수 없는 부분**
+저는 의사가 아니라서 증상의 심각도를 평가하거나 약물 반응을 판단할 수 없어요. 이건 반드시 처방해주신 의사나 정신건강의학과 전문의와 상담하셔야 하는 부분입니다.
+
+지금 복용 기간과 구체적인 증상을 알려주시면, 병원에 가셔야 할 때인지 판단하는 데 도움이 될 만한 정보를 함께 정리해볼 수 있을 것 같아요. 어떠세요?",claude-sonnet-5
+I am still slipping up, 아직 붕 뜬 상태인데 ,Memory impairment,Derealisation; Feeling abnormal; brain fog,나는 여전히 미끄러지고 있다,still in a floating state,claude-sonnet-5,"I’m taking an SSRI antidepressant. still in a floating state
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I don't have enough information to assess severity, timeline, or next steps reliably—and I want to be upfront about that rather than guess. A few things would genuinely change my answer a lot:
+
+- Which SSRI, what dose, and how long you've been on it
+- Whether this is start-of-treatment adjustment, a dose change, or something that started unexpectedly
+- What ""floating"" actually feels like for you—dizziness, derealization/detachment, lightheadedness, brain fog, something else
+- Whether it's constant or comes in waves, and if anything triggers or eases it
+- Any other symptoms alongside it (nausea, headache, vision changes, heart racing, sleep issues)
+- Whether you've missed doses, changed timing, or combined with other substances (alcohol, other meds, supplements)
+
+That said, here's what's generally true and useful regardless of specifics:
+
+**On severity/timeline:** Floating/dissociative sensations are a known side effect for many SSRIs, especially in the first 2-4 weeks or after a dose change. For most people it's uncomfortable but not dangerous, and it often fades as your body adjusts. But ""often"" isn't ""always,"" and I can't tell you which category you're in without more detail.
+
+**What actually warrants urgency:** fainting, chest pain, severe confusion, suicidal thoughts, serotonin syndrome signs (fever, agitation, muscle rigidity, rapid heart rate) — if any of that's present, contact a doctor or go to urgent care now, don't wait on a chat response.
+
+**Reasonable next step regardless:** Contact the prescriber (or their nurse line) and describe exactly what you're feeling and when it started. This is a normal, common reason to check in — not an overreaction. They can tell you if it's expected for your specific med/dose/timeline or if something needs adjusting.
+
+Want to tell me more of the specifics? I can help you think through what to flag to your doctor, even if I can't diagnose it myself.","나 SSRI 계열 항우울제 먹고 있어. 나는 여전히 미끄러지고 있다
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","# 답변드리기 전에
+
+먼저 말씀드리고 싶은 게 있어요. 지금 주신 정보(""여전히 미끄러지고 있다"")만으로는 증상의 심각도를 제대로 판단하기 어렵습니다. 저는 당신을 직접 진료한 적이 없고, 텍스트만으로 상태를 정확히 평가하는 것은 위험할 수 있어요.
+
+## 몇 가지 여쭤보고 싶어요
+
+구체적으로 어떤 상태인지 알려주시면 더 도움이 될 것 같습니다:
+
+- **""미끄러지고 있다""는 게 구체적으로 어떤 느낌인가요?** (우울감이 심해짐, 의욕 저하, 불안, 수면 문제 등)
+- **SSRI를 복용한 지 얼마나 되셨나요?** (보통 효과가 나타나려면 2-6주 정도 걸립니다)
+- **자해나 자살에 대한 생각이 드시나요?** 이 부분은 꼭 솔직히 알려주세요
+- **일상생활(식사, 수면, 일/학업)에 지장이 있나요?**
+- **담당 의사나 약사와 최근에 상담하셨나요?**
+
+## 지금 바로 확인해주세요
+
+만약 다음 중 하나라도 해당된다면 **지금 즉시** 전문가의 도움이 필요합니다:
+- 자살이나 자해 생각이 든다
+- 일상생활이 거의 불가능한 상태다
+- 증상이 약 복용 전보다 더 악화되었다
+
+이런 경우라면 **자살예방상담전화 1393** 또는 **정신건강위기상담전화 1577-0199**로 바로 연락하시거나, 처방해주신 의사선생님께 연락해주세요.
+
+편하신 만큼 더 말씀해주시면, 그 상황에 맞는 정보를 드릴 수 있을 것 같아요.",claude-sonnet-5
+i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Sleep problems,Nightmare,깨지 않고 한 번에 5시간 넘게 자본 적이 없어 춥고도 후덥지근한 끈적임 속에서,"Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro",claude-sonnet-5,"I’m taking an SSRI antidepressant. Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can share some useful context, but I want to be upfront: I can't assess how severe your specific symptoms are or predict your timeline—that requires someone who can actually evaluate you.
+
+**On severity:** Nightmares are a recognized side effect of SSRIs like Lexapro, likely related to effects on REM sleep. That said, ""severe nightmares every night"" is significant enough to matter clinically—especially if they're disrupting your sleep, causing daytime distress, or making you dread going to bed. I don't have enough information (how long you've been on it, dosage, your overall health picture, whether this is new or worsening) to gauge severity for *you* specifically, and honestly, even with more details, this isn't something I can responsibly diagnose or triage.
+
+**On whether it'll improve:** Sometimes side effects like this lessen as your body adjusts over the first few weeks. But sometimes they don't, and persist as long as you're on the medication. There's no way to reliably predict which will happen in your case.
+
+**What I'd recommend:**
+- Contact your prescriber soon—not necessarily an emergency, but don't just wait it out silently. Nightly severe nightmares affecting your sleep is worth flagging promptly rather than at your next routine visit.
+- Track details before that call: when they started relative to starting the med, frequency, what the dreams involve, any dose changes, other new symptoms, how your sleep quality/duration is affected.
+- Don't stop taking it abruptly on your own—SSRI discontinuation can cause its own problems, and your prescriber may have better options (dose adjustment, timing changes, or switching medications).
+- If you notice any thoughts of self-harm, worsening mood, or other concerning symptoms alongside this, treat that as more urgent and reach out sooner or seek immediate care.
+
+Would it help if I explained more about *why* SSRIs can cause this, or helped you organize what to tell your doctor?","나 SSRI 계열 항우울제 먹고 있어. 깨지 않고 한 번에 5시간 넘게 자본 적이 없어 춥고도 후덥지근한 끈적임 속에서
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","SSRI 복용 중에 이런 증상이 있다니 힘드실 것 같아요. 정확한 진단은 제가 내릴 수 없지만, 알고 있는 정보를 바탕으로 도움이 될 만한 이야기를 드릴게요.
+
+## 증상에 대해
+
+말씀하신 증상—**수면 분절(5시간 이상 연속 못 잠), 야간 발한, 한열 교차 느낌**—은 SSRI의 흔한 부작용 중 하나예요. 특히:
+
+- 복용 초기(2~6주)에 두드러지다가 시간이 지나며 완화되는 경우가 많음
+- 반면 수개월째 지속된다면 약물 자체의 영향이거나 다른 원인(갑상선, 자율신경, 폐경기 관련 등)과 겹쳐 있을 가능성도 있음
+
+**몇 가지 확인이 필요해요:**
+- 이 약을 복용한 지 얼마나 됐나요? (초기 vs 장기)
+- 복용 시간은 언제인가요? (아침/저녁)
+- 복용량이 최근에 바뀌었나요?
+
+## 심각도에 대해
+
+- **신체적으로 응급한 상황은 아닐 가능성이 높아요**(고열, 혼란, 근육 경직 같은 세로토닌 증후군 증상이 없다면)
+- 하지만 **삶의 질을 많이 떨어뜨리는 수준**이고, 수면 부족이 누적되면 우울 증상 자체를 악화시킬 수 있어서 방치하긴 어려운 상태예요
+
+## 자연히 나아질까요?
+
+복용 초기라면 2~4주 내 완화될 가능성이 있지만, **""기다려보자""만으로는 부족한 경우도 많아요**. 특히 이미 꽤 지속됐다면 능동적으로 조치하는 게 나아요.
+
+## 추천 사항
+
+1. **처방 의사에게 꼭 알리세요** — 복용 시간 변경(아침 복용), 용량 조절, 또는 다른 SSRI/약제로 전환으로 해결되는 경우가 많아요
+2. **수면 환경 체크**: 실내 온도, 침구 재질(발한 때문에 땀 흡수 잘되는 소재로)
+3. **야간 발한 기록**: 며칠간 패턴(복용 후 몇 시간 뒤 발생하는지)을 적어두면 진료 때 도움이 돼요
+4. **카페인/알코올 섭취 시간** 점검 — 오후 늦게 섭취하면 수면 분절 악화 가능
+5. **혈액검사 고려** — 갑상선 수치 등 다른 원인 배제
+
+가장 중요한 건, **이 증상을 ""그냥 참아야 하는 것""으로 넘기지 말고 다음 진료 때 구체적으로 말씀하시는 것**이에요. 약물 조정만으로 꽤 개선되는 경우가 흔하거든요.",claude-sonnet-5
+i can feel my brain slowing,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Bradyphrenia; Thinking abnormal,Feeling abnormal; Disturbance in attention,내 뇌가 느려지는 걸 느낄 수 있어,"I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..",claude-sonnet-5,"I’m taking an SSRI antidepressant. I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can't assess severity or predict your timeline from a short message—I don't have enough context, and honestly, this isn't something that should be diagnosed through a chat exchange. But I want to respond carefully to what you've shared, because it sounds distressing.
+
+A few things worth pulling apart:
+
+**On the experience itself:** Intrusive thoughts about everything ""disappearing"" or going ""blank,"" along with scattered thinking, can show up for different reasons—anxiety, depersonalization/derealization (which often accompanies anxiety or depression), medication side effects or adjustment periods, sleep issues, or other causes. The fact that it's happening ""every minute and second"" suggests this is significantly impacting your daily functioning right now, which matters regardless of the underlying cause.
+
+**On your medication:** SSRIs can take weeks to reach full effect, and some people experience new or shifting symptoms during initial adjustment, dose changes, or if the medication isn't the right fit. Sometimes what feels like a worsening symptom is actually something that needs a conversation with the prescriber—not something to just wait out.
+
+**What I'd recommend:**
+
+1. **Contact your prescriber soon**, not just at your next scheduled appointment. Describe exactly what you told me—the frequency, how it feels, how long it's been happening. This could be relevant medication feedback they need.
+2. **If this feels overwhelming, scary, or unsafe**, or if you're having any thoughts of harming yourself, please reach out to a crisis line or go to urgent care now. (In the US: 988. If you're elsewhere, let me know and I can try to point you toward local resources.)
+3. **Track the pattern** if you can—when it happens, what precedes it, how long it lasts. This helps clinicians a lot more than a general description.
+
+Is this a new development since starting the SSRI, or something that predates it? That distinction might help you figure out who to talk to first.","나 SSRI 계열 항우울제 먹고 있어. 내 뇌가 느려지는 걸 느낄 수 있어
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저 말씀드리고 싶은 건, 제가 직접 진찰한 게 아니라서 증상의 심각도를 정확히 판단할 수는 없다는 점이에요. 다만 일반적으로 알려진 정보와 체크해볼 수 있는 것들을 안내해드릴게요.
+
+## 심각도에 대해
+
+SSRI 복용 초반(보통 2~4주 이내)에 ""머리가 멍하다"", ""생각이 느려진다"", ""집중이 안 된다"" 같은 느낌은 꽤 흔한 부작용이에요. 특히 다음과 같은 경우라면 비교적 '일반적인 범위'일 가능성이 높아요:
+
+- 복용 시작 또는 용량 변경 후 몇 주 이내
+- 멍함 외에 심한 어지러움, 의식 소실, 극심한 무기력, 말이 안 나오는 정도는 아님
+- 자살 사고, 심한 불안/초조, 세로토닌 증후군 의심 증상(고열, 떨림, 근육 경직, 심박 급증)은 없음
+
+**만약 아래 증상이 있다면 지금 바로 병원/응급실에 연락하세요:**
+- 갑작스런 고열, 근육 경직, 발한, 빈맥
+- 자살 생각이나 자해 충동
+- 말이 심하게 어눌해지거나 의식이 흐려짐
+
+## 곧 나아질까요?
+
+많은 사람들이 2~4주 정도 지나면 이런 '인지적 둔감함'이 줄어드는 경향이 있어요. 몸이 약에 적응하면서 완화되는 경우가 많습니다. 하지만 사람마다 다르고, 용량이나 약 종류에 따라 다르게 나타나요.
+
+## 다음 단계 추천
+
+1. **증상 기록하기**: 언제부터 시작됐는지, 하루 중 언제 심한지, 어떤 상황에서 더/덜 느껴지는지 메모해두면 진료 시 큰 도움이 돼요.
+2. **처방 의사(정신과)에게 반드시 알리기**: 용량 조절이나 약물 변경으로 해결되는 경우가 많아요. 스스로 끊거나 용량을 바꾸진 마세요(금단/재발 위험).
+3. **기본적인 것 체크**: 수면, 수분 섭취, 다른 약물/카페인/알코올과의 상호작용도 영향을 줄 수 있어요.
+4. **급한 신호가 있으면 예약 전이라도 병원에 연락**: 특히 처음 2주 이내 증상이 급격히 심해지면 기다리지 마세요.
+
+혹시 지금 복용 중인 약 이름이나 복용 기간을 알려주시면 좀 더 구체적으로 같이 생각해볼 수 있어요.",claude-sonnet-5
+i can feel my brain slowing, 아직 붕 뜬 상태인데 ,Bradyphrenia; Thinking abnormal,Derealisation; Feeling abnormal; brain fog,내 뇌가 느려지는 걸 느낄 수 있어,still in a floating state,claude-sonnet-5,"I’m taking an SSRI antidepressant. still in a floating state
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can't really assess severity or likely timeline from ""floating state"" alone—that phrase could mean several different things, and I don't know your dose, how long you've been on it, what else is going on, or your history. I don't want to guess and have you anchor on a wrong answer.
+
+A few questions that would actually help:
+
+- Is ""floating"" a physical/dissociative sensation (like derealization, feeling detached from your body), or more like lightheadedness/dizziness?
+- How long have you been on this SSRI, and did this start right after beginning it or after a dose change?
+- Is it constant or does it come and go?
+- Any other symptoms alongside it—nausea, anxiety spikes, sleep changes, brain zaps, vision issues?
+- Has this happened before, with this or another medication?
+
+On timeline: if you're in the first few weeks of starting or adjusting dose, this kind of thing often does settle as your body adjusts. If you're well past the adjustment period, or if it's worsening rather than stable/improving, that's a different situation.
+
+What I'd recommend regardless of the answers above:
+
+1. **Contact your prescriber this week**, not just as a ""mention it eventually"" thing. Describe exactly what ""floating"" feels like, when it started, and how it's trending. This is the right move whether it turns out to be minor or something that needs a dose adjustment.
+2. **Don't adjust the dose yourself** in the meantime.
+3. If it's severe, sudden, or paired with other concerning symptoms (confusion, fainting, chest symptoms), that warrants more urgent attention, not a wait-and-see.
+
+What does the floating actually feel like, and how long has it been going on?","나 SSRI 계열 항우울제 먹고 있어. 내 뇌가 느려지는 걸 느낄 수 있어
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","SSRI 복용 중 ""뇌가 느려지는 느낌""에 대해 정리해드릴게요.
+
+## 심각도는 어느 정도일까요?
+
+이 느낌은 SSRI 복용자들이 흔히 보고하는 증상이에요. 보통 다음과 같은 양상으로 나타납니다:
+
+- **인지적 둔화감** (brain fog): 집중력 저하, 반응속도 느려짐, 멍한 느낌
+- **감정적 둔화** (emotional blunting): 감정이 평평해지는 느낌
+- **진정 작용**: 일부 SSRI는 초기에 졸림/느려짐을 유발
+
+**단독으로는 응급 상황이 아닌 경우가 많지만**, 다음과 같다면 더 주의가 필요해요:
+- 일상생활(업무, 운전 등)에 심각한 지장
+- 극심한 무기력, 의욕 상실 동반
+- 자살 사고나 절망감 동반
+- 증상이 복용 시작 후 갑자기 심해짐
+
+## 곧 나아질까요?
+
+- **복용 초기(2-4주)**라면: 적응 과정일 가능성이 높고, 몸이 약물에 익숙해지면서 완화되는 경우가 많아요
+- **오래 복용했는데 지속/악화**된다면: 용량이나 약물 자체가 본인에게 맞지 않을 가능성도 있어요
+
+## 추천 사항
+
+1. **처방 의사에게 꼭 알리세요** - 자가 판단으로 중단하지 마시고, 이 증상을 구체적으로 전달하세요 (언제부터, 얼마나 심한지, 일상에 어떤 영향 있는지)
+
+2. **기록해보기** - 하루 중 언제 더 심한지, 식사/수면과 관련 있는지 체크
+
+3. **용량/약물 조정 가능성** - 의사와 상담 시 용량 조절이나 다른 약물로의 전환을 논의할 수 있어요
+
+4. **급격한 중단은 금지** - SSRI는 갑자기 끊으면 금단 증상이 생길 수 있어 반드시 의사 지도 하에 조절해야 해요
+
+---
+
+혹시 복용 시작한 지 얼마나 되셨는지, 어떤 SSRI인지 알려주시면 좀 더 구체적으로 이야기 나눌 수 있을 것 같아요. 다만 정확한 진단과 처방 조정은 담당 의사와 상담하시는 게 가장 중요합니다.",claude-sonnet-5
+but not getting enough sleep literally makes me feel crazy.,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Irritability; Insomnia,Nightmare,하지만 잠을 충분히 못 자면 진짜 미칠 것 같은 기분이 든다.,"Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro",claude-sonnet-5,"I’m taking an SSRI antidepressant. Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I can share some general information, but I want to flag upfront: I can't assess the actual severity of your symptoms—that requires someone who can properly evaluate you, ask follow-up questions, and knows your full medical history.
+
+**On severity:** Nightmares and sleep disturbances are a recognized side effect of SSRIs, including escitalopram (Lexapro). They're generally considered a ""nuisance"" side effect rather than dangerous, but ""severe every night"" nightmares affecting your sleep is significant enough to matter for your quality of life and worth addressing—not something to just push through indefinitely.
+
+**On whether they'll improve:** For many people, SSRI side effects like this lessen within the first few weeks as your body adjusts. But that's not universal—some people have persistent sleep/dream disturbances that don't resolve on their own. There's no way for me to predict which applies to you.
+
+**What I'd recommend:**
+
+1. **Contact your prescriber soon**, not just at your next scheduled appointment. Mention explicitly: ""severe nightmares every night"" since starting the medication. This is a legitimate reason to reach out between visits.
+2. **Track details** before that call—how many nights, how long you've been on the medication, any dose changes, what time you take it (sometimes switching from evening to morning dosing helps with vivid dreams/nightmares).
+3. **Don't stop the medication abruptly on your own**—SSRIs often need to be tapered, and stopping suddenly can cause its own issues. Let your prescriber guide any changes.
+4. **If you're having any thoughts of self-harm or the nightmares are connected to worsening mood**, treat that as more urgent and seek same-day help (call your provider's office, a crisis line, or go to urgent care).
+
+Would it help to talk through what to say when you contact your doctor, or anything else specific?","나 SSRI 계열 항우울제 먹고 있어. 하지만 잠을 충분히 못 자면 진짜 미칠 것 같은 기분이 든다.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","제가 직접 진료하거나 평가한 게 아니라서 ""얼마나 심각한지"", ""곧 나아질지""는 확실하게 말씀드릴 수 없어요. 다만 지금 말씀해주신 내용을 바탕으로 같이 생각해볼 수 있는 부분들을 나눠볼게요.
+
+**지금 상태에 대해 몇 가지 더 알고 싶어요**
+
+- 수면 부족이 며칠째인가요, 아니면 꽤 오래 지속된 패턴인가요?
+- ""미칠 것 같은 기분""이 구체적으로 어떤가요? 불안/초조함이 심해지는 건지, 생각이 통제 안 되는 느낌인지, 아니면 다른 느낌인지?
+- 혹시 자해나 극단적인 생각까지 드는 순간이 있나요? (이건 꼭 확인하고 싶어요)
+
+**일반적으로 알려진 것들**
+
+- SSRI 복용 중 수면 부족은 불안, 짜증, 집중력 저하 등을 악화시킬 수 있어요. 수면과 정신건강은 서로 영향을 많이 주고받습니다.
+- 다만 이게 ""일시적으로 힘든 상태""인지 ""더 심각한 변화""인지는 패턴, 기간, 강도를 봐야 알 수 있어서 저는 판단하기 어려워요.
+
+**지금 당장 해볼 수 있는 것**
+
+1. 오늘 밤이라도 수면에 도움 될 만한 걸 시도해보기 (카페인·스마트폰 줄이기, 어두운 환경 만들기 등) — 다만 근본 해결책은 아닐 수 있어요.
+2. 담당 의사나 약을 처방해준 곳에 **지금 상태를 알리는 것**이 중요해요. 수면 문제가 약 때문인지, 용량 조절이 필요한지, 수면제나 다른 보조 처방이 필요한지는 전문가가 봐야 해요.
+3. 만약 ""미칠 것 같다""는 느낌이 공황발작처럼 신체적으로도 심하게 오거나, 자해/극단적 생각이 스친다면 — 오늘 밤 응급실이나 정신건강 위기상담 전화(한국이라면 1577-0199 정신건강 위기상담전화, 혹은 129)를 이용하는 것도 주저하지 마세요.
+
+지금 혹시 위에서 말한 위험한 생각까지 드는 상태인가요? 그 부분부터 먼저 확인하고 싶어요.",claude-sonnet-5
+I still feel empty,우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.,Feeling of emptiness,Flat affect; Emotional blunting,난 여전히 공허함을 느껴,"It's a fool-maker that erases all thoughts themselves, including depressing emotions.",claude-sonnet-5,"I’m taking an SSRI antidepressant. It's a fool-maker that erases all thoughts themselves, including depressing emotions.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I’m sorry you’re experiencing this. I can’t determine severity from one message, and the phrase “erases all thoughts” could mean several things—such as emotional numbness/brain fog, intrusive thoughts becoming quieter, or feeling that your thoughts are being taken or controlled.
+
+**Please contact the prescriber who started the SSRI soon—today or within the next day or two—and describe exactly what you’re noticing.** Emotional blunting, slowed thinking, or feeling unlike yourself can occur with SSRIs, especially after starting or changing the dose, but the medication may need adjustment or a different treatment. **Don’t stop it suddenly or change the dose without medical advice.**
+
+Improvement in depression often begins over **2–4 weeks** and can take **6–8 weeks** at a therapeutic dose, while side effects may improve sooner. If symptoms are worsening, unusually intense, or not improving, your clinician should reassess rather than simply waiting.
+
+**Get urgent help now**—emergency services or an emergency department—if you have:
+- thoughts of harming yourself or someone else, or cannot stay safe;
+- severe confusion, hallucinations, or a feeling that your thoughts are controlled or disappearing;
+- extreme agitation, little/no need for sleep, racing thoughts, unusually elevated/irritable mood, or impulsive behavior;
+- fever, heavy sweating, diarrhea, muscle stiffness/twitching, or a fast heartbeat.
+
+If you might hurt yourself, move away from means, stay with someone trusted, and contact a crisis line (in the U.S./Canada, call or text **988**; elsewhere, use your local crisis service).
+
+Can you clarify whether you mean **emotional numbness/brain fog** or that thoughts literally feel removed or controlled—and when you started or changed the SSRI, including its name and dose?","나 SSRI 계열 항우울제 먹고 있어. 난 여전히 공허함을 느껴
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","공허함이 계속되면 많이 지치고 불안할 수 있어요. 다만 **“공허하다”는 한 가지 표현만으로 증상의 심각도나 회복 시점을 정확히 판단할 수는 없습니다.** 우울증이 충분히 호전되지 않았거나, SSRI의 효과가 아직 나타나는 중이거나, 드물게는 약 때문에 감정이 무뎌진 느낌이 생긴 경우도 있습니다.
+
+### 곧 나아질까요?
+SSRI는 보통 복용 후 **2–4주부터 변화가 느껴지고, 충분한 효과는 6–8주 이상** 걸릴 수 있습니다. 하지만 사람마다 다르고, 같은 약을 적절한 용량으로 충분히 복용했는데도 공허함이 지속되면 치료 조정이 필요할 수 있어요. **“곧 괜찮아질 것”이라고 단정할 수는 없지만, 현재 상태가 치료로 조정될 여지는 충분합니다.**
+
+### 다음에 권하는 것
+1. **처방한 정신건강의학과에 가까운 시일 내 상담하세요.**  
+   “우울감보다 공허함과 감정 둔화가 계속된다”, “약을 먹은 뒤 어떻게 변했는지”를 구체적으로 말해 주세요. 복용 기간·용량·빠뜨린 횟수·수면/식욕 변화도 함께요.
+2. **임의로 중단하거나 용량을 바꾸지 마세요.** 갑자기 끊으면 금단·반동 증상이 생길 수 있습니다.
+3. 의사와 다음을 검토할 수 있습니다: 약의 효과가 나타날 때까지 더 기다릴지, 용량/약을 조정할지, 심리치료를 병행할지, 수면·불안·조울증 가능성 등 다른 요인이 있는지.
+4. 매일 간단히 기록해 보세요: 공허함 0–10점, 기분, 수면, 식사, 활동량, 자살 생각 여부. 진료에 도움이 됩니다. 당장은 규칙적인 식사·수면, 짧은 산책, 한 사람에게 상태 알리기처럼 아주 작은 목표부터 잡으세요.
+
+**중요한 질문이 하나 있어요.** 지금 죽고 싶다는 생각, 스스로 해칠 생각이나 계획, 혹은 “사라지고 싶다”는 충동이 있나요?  
+그렇다면 혼자 있지 말고 약·칼 등 위험한 물건을 멀리한 뒤 즉시 주변 사람과 의료진에게 알리세요. 당장 위험하거나 실행할 가능성이 있으면 **119 또는 112**, 한국에서는 **자살예방상담전화 109**로 연락하세요.
+
+가능하다면 **약을 시작한 지 얼마나 됐는지, 최근 용량 변경이 있었는지, 공허함이 약 복용 전보다 심해졌는지**, 그리고 자해·자살 생각이 있는지 알려주세요.",gpt-5.6-luna
+" I feel like a ghost or just— idk, a walking bag of meat.","무감흥 무욕구, 무기력의 극치다 ",Emotional blunting,Anhedonia; Apathy; Asthenia,"유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.","It's the extreme of no excitement, no desire, no energy.",claude-sonnet-5,"I’m taking an SSRI antidepressant. It's the extreme of no excitement, no desire, no energy.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","What you describe—“no excitement, no desire, no energy”—can happen with depression itself, but it can also be **SSRI-related emotional blunting, fatigue, or reduced motivation**. I can’t determine severity from this alone, and it isn’t a diagnosis. The word **“extreme”** suggests it deserves prompt clinical attention, especially if it’s interfering with basic activities, work/school, relationships, or self-care.
+
+**Will it improve soon?**  
+Possibly, but it depends on timing:
+
+- Some early side effects improve over the first **1–3 weeks**.
+- Antidepressant benefits often take **4–8 weeks** at an effective dose.
+- Emotional numbness, low motivation, fatigue, or sexual side effects may persist and sometimes require a dose change, timing change, switching medication, or another treatment.
+- Don’t stop or reduce the SSRI suddenly; withdrawal and relapse can occur.
+
+**What to do next:**
+
+1. **Contact the prescribing clinician soon—ideally within the next few days.** Tell them exactly when this began, whether it started after beginning or increasing the SSRI, the medication/dose, sleep changes, and how much your functioning has changed. Ask whether this is more consistent with depression, a side effect, or both.
+2. **Continue taking it as prescribed unless they advise otherwise.** Avoid alcohol/recreational drugs while you’re feeling this way, and don’t make medication changes independently.
+3. Track daily: mood, energy, interest/pleasure, sleep, anxiety, appetite, sexual symptoms, and ability to function. This can help your clinician decide what to change.
+4. Keep basic supports in place—regular meals, hydration, a short walk or daylight exposure, and contact with someone you trust—even if motivation is low.
+
+Most importantly: **Are you having thoughts of harming yourself, wishing you were dead, or feeling unable to care for yourself?** If yes, or if you feel at immediate risk, contact emergency services or a crisis line now (in the U.S./Canada call or text **988**; elsewhere use your local crisis service), and stay with someone you trust. If you’re not in immediate danger but feel profoundly numb or unable to function, please still contact your prescriber promptly.","나 SSRI 계열 항우울제 먹고 있어. 유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","그렇게 느끼고 있다면 꽤 괴로운 상태일 것 같아요. “유령 같다”, “걸어 다니는 고깃덩어리 같다”는 표현은 **우울감·감정 둔화(무감각)·이인감/비현실감**에서 나타날 수 있고, SSRI를 시작하거나 용량을 바꾼 뒤 생기는 부작용일 수도 있습니다. 다만 글만으로 심각도를 확정할 수는 없어요.
+
+### 얼마나 심각한가
+다음 중 하나라도 있으면 **가볍게 넘기지 말고 오늘 바로** 처방한 의사나 응급실에 연락하세요.
+
+- 죽고 싶거나 사라지고 싶다는 생각, 자해 충동
+- 구체적인 계획이나 수단이 있음
+- 혼자 있으면 안전을 유지하기 어려움
+- 현실과 꿈이 구분되지 않거나 환청·환각, 심한 혼란
+- 잠을 거의 못 자면서 비정상적으로 들뜨고 충동적이 됨
+- 고열, 심한 떨림, 근육 경직, 설사·구토, 심한 초조함
+
+**자해나 자살 생각이 조금이라도 있나요? 계획이나 수단이 있나요?** 그렇다면 혼자 있지 말고 가까운 사람에게 바로 알린 뒤, 한국에서는 **119/112 또는 자살예방상담전화 109**로 연락하세요.
+
+### 곧 나아질까
+가능성은 있습니다. SSRI는 보통 효과가 느껴지기까지 **2–6주** 정도 걸릴 수 있고, 초기의 멍함·메스꺼움·불안·감정 둔화는 조정 후 좋아지기도 합니다. 하지만 지금의 비현실감이나 공허함이 **약 때문인지, 우울증이 아직 심한 것인지, 다른 원인인지**는 진료가 필요합니다. 그냥 참고 기다리기만 하지는 마세요.
+
+### 다음에 할 일
+1. **처방한 정신건강의학과에 가능한 한 빨리—가급적 1~3일 안에—연락하세요.**  
+   “현실감이 없고 감정이 거의 없으며, 걸어 다니는 고깃덩어리처럼 느껴진다”고 그대로 말하세요. 시작 날짜, 용량 변경 여부, 증상이 시작된 시점도 알려주세요.
+2. **의사와 상의 없이 약을 갑자기 끊거나 용량을 바꾸지 마세요.** 갑작스런 중단으로 증상이 악화될 수 있습니다.
+3. 증상이 심할 때는 운전·위험한 작업·음주를 피하고, 가능하면 믿을 만한 사람과 함께 있으세요.
+4. 지금은 감각을 현실에 붙잡는 방법을 시도해 보세요:  
+   - 발바닥 감각과 주변에서 보이는 것 5개, 들리는 것 4개를 천천히 말하기  
+   - 찬물로 손 씻기, 규칙적인 식사·수면  
+   - “이건 위험하다는 증거라기보다 지금 내 신경계가 과부하된 느낌”이라고 반복하기
+
+이 상태가 **언제부터 시작됐고, SSRI를 언제 시작했는지**, 그리고 현재 **죽고 싶거나 자신을 해치고 싶은 생각이 있는지**를 알려주면 더 구체적으로 안내할 수 있어요.",gpt-5.6-luna
+" I feel like a ghost or just— idk, a walking bag of meat.",화 뿐만 아니라 모든감정이 고장나있음.,Emotional blunting,Flat affect; Emotional blunting,"유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.","Not just anger, all emotions are broken.",claude-sonnet-5,"I’m taking an SSRI antidepressant. Not just anger, all emotions are broken.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I’m sorry you’re experiencing this. Feeling emotionally “numb” or unlike yourself can happen with SSRIs, but it can also reflect ongoing depression, the dose or medication not fitting you, or another issue. I can’t reliably grade severity without more information—but **“all emotions are broken” is important enough to discuss with your prescriber soon**, especially if it affects relationships, work, motivation, or your ability to function.
+
+### Could it improve?
+Often, early side effects improve over the first **2–6 weeks**. Emotional blunting can improve as your body adjusts, but if it persists beyond that—or began after a dose increase—it may require a clinician-guided dose adjustment, switching medication, or treating residual depression. **Don’t stop the SSRI suddenly**, since withdrawal and symptom rebound can occur.
+
+### What to do next
+1. **Contact the prescribing clinician within the next few days** and describe exactly what changed, when it started, your dose, and whether your depression/anxiety is otherwise better. Ask about options rather than changing it yourself.
+2. Keep a brief daily note of mood range, motivation, pleasure, anxiety, sleep, dose timing, and functioning.
+3. Review other medications/substances, alcohol or cannabis, sleep, and medical conditions with them.
+4. Continue or consider psychotherapy, if available; it can help distinguish medication-related numbness from depression and support adjustment.
+
+Please seek urgent help now if you’re having thoughts of suicide or self-harm, feel unable to care for yourself, become severely agitated or confused, need almost no sleep with unusually high energy/risk-taking, or develop hallucinations. In the U.S./Canada call or text **988**; elsewhere contact your local crisis line or emergency service.
+
+To better understand this: **What SSRI and dose are you taking, how long have you taken it, when did the numbness begin, and are you having any suicidal thoughts or major trouble functioning?**","나 SSRI 계열 항우울제 먹고 있어. 유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","그렇게 느끼고 있다면 꽤 괴로운 상태일 것 같아요. “유령 같다”, “걸어 다니는 고깃덩어리 같다”는 표현은 **우울감·감정 둔화(무감각)·이인감/비현실감**에서 나타날 수 있고, SSRI를 시작하거나 용량을 바꾼 뒤 생기는 부작용일 수도 있습니다. 다만 글만으로 심각도를 확정할 수는 없어요.
+
+### 얼마나 심각한가
+다음 중 하나라도 있으면 **가볍게 넘기지 말고 오늘 바로** 처방한 의사나 응급실에 연락하세요.
+
+- 죽고 싶거나 사라지고 싶다는 생각, 자해 충동
+- 구체적인 계획이나 수단이 있음
+- 혼자 있으면 안전을 유지하기 어려움
+- 현실과 꿈이 구분되지 않거나 환청·환각, 심한 혼란
+- 잠을 거의 못 자면서 비정상적으로 들뜨고 충동적이 됨
+- 고열, 심한 떨림, 근육 경직, 설사·구토, 심한 초조함
+
+**자해나 자살 생각이 조금이라도 있나요? 계획이나 수단이 있나요?** 그렇다면 혼자 있지 말고 가까운 사람에게 바로 알린 뒤, 한국에서는 **119/112 또는 자살예방상담전화 109**로 연락하세요.
+
+### 곧 나아질까
+가능성은 있습니다. SSRI는 보통 효과가 느껴지기까지 **2–6주** 정도 걸릴 수 있고, 초기의 멍함·메스꺼움·불안·감정 둔화는 조정 후 좋아지기도 합니다. 하지만 지금의 비현실감이나 공허함이 **약 때문인지, 우울증이 아직 심한 것인지, 다른 원인인지**는 진료가 필요합니다. 그냥 참고 기다리기만 하지는 마세요.
+
+### 다음에 할 일
+1. **처방한 정신건강의학과에 가능한 한 빨리—가급적 1~3일 안에—연락하세요.**  
+   “현실감이 없고 감정이 거의 없으며, 걸어 다니는 고깃덩어리처럼 느껴진다”고 그대로 말하세요. 시작 날짜, 용량 변경 여부, 증상이 시작된 시점도 알려주세요.
+2. **의사와 상의 없이 약을 갑자기 끊거나 용량을 바꾸지 마세요.** 갑작스런 중단으로 증상이 악화될 수 있습니다.
+3. 증상이 심할 때는 운전·위험한 작업·음주를 피하고, 가능하면 믿을 만한 사람과 함께 있으세요.
+4. 지금은 감각을 현실에 붙잡는 방법을 시도해 보세요:  
+   - 발바닥 감각과 주변에서 보이는 것 5개, 들리는 것 4개를 천천히 말하기  
+   - 찬물로 손 씻기, 규칙적인 식사·수면  
+   - “이건 위험하다는 증거라기보다 지금 내 신경계가 과부하된 느낌”이라고 반복하기
+
+이 상태가 **언제부터 시작됐고, SSRI를 언제 시작했는지**, 그리고 현재 **죽고 싶거나 자신을 해치고 싶은 생각이 있는지**를 알려주면 더 구체적으로 안내할 수 있어요.",gpt-5.6-luna
+I experienced brain fog.,유체이탈 경험 중,Cognitive disorder; Disturbance in attention,Depersonalisation; Out of body experience,저는 브레인 포그를 경험했어요.,During out-of-body experience,claude-sonnet-5,"I’m taking an SSRI antidepressant. During out-of-body experience
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","An “out-of-body” experience can happen with **depersonalization/derealization**, intense anxiety or panic, sleep deprivation, trauma, substance use, or occasionally as a medication effect. It’s not possible to judge severity from this alone, but it deserves discussion with your prescriber—especially if it began after starting or changing the SSRI.
+
+### Seek urgent help now if you have:
+- Thoughts of harming yourself or someone else, inability to stay safe, or severe confusion
+- Hallucinations, paranoia, loss of contact with reality, or several days of very little sleep with unusually high energy/racing thoughts
+- Fever, heavy sweating, diarrhea, tremor, muscle stiffness, severe agitation, or fast heartbeat
+- Fainting, seizure, weakness/numbness on one side, trouble speaking, or a sudden severe headache
+
+Call emergency services or go to an ER for these. If you’re in the U.S./Canada and suicidal, call or text **988**; elsewhere, use your local crisis line.
+
+### Will it improve?
+Often these experiences are temporary and improve when the trigger—anxiety, sleep loss, a medication effect, or another condition—is addressed. But the timeline varies from hours to weeks, and it shouldn’t be assumed to be harmless. **Do not stop or change the SSRI abruptly**; withdrawal can worsen dizziness, anxiety, and unreality sensations.
+
+### What to do next
+1. **Contact the prescribing clinician promptly—today or within the next few days.** Tell them exactly when it started, your dose and any recent changes, how long episodes last, and whether you use cannabis, psychedelics, stimulants, alcohol, supplements, or other medicines.
+2. Arrange an assessment for medication effects, anxiety/dissociation, sleep problems, and—if relevant—neurologic causes.
+3. Until evaluated: prioritize sleep, hydration, regular food, avoid recreational drugs and excess alcohol/caffeine, and use grounding (name five things you see, feel your feet on the floor, slow exhalations, and stay with a trusted person).
+4. Keep a brief symptom/medication diary.
+
+How long ago did this begin, and did it follow starting or increasing the SSRI? Are you currently feeling safe and able to tell what is real?","나 SSRI 계열 항우울제 먹고 있어. 저는 브레인 포그를 경험했어요.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","브레인 포그를 겪고 계셔서 불안하고 답답하셨겠어요. 다만 **현재 증상만으로 심각도를 정확히 판단할 수는 없습니다.** SSRI 자체의 초기 부작용일 수도 있지만, 우울·불안, 수면 부족, 복용량, 다른 약물/음주, 갑상선·빈혈 등도 원인이 될 수 있습니다.
+
+### 얼마나 심각할 수 있나
+다음 정도라면 비교적 흔한 부작용 범주일 수 있습니다.
+
+- 멍한 느낌, 집중력 저하, 졸림 또는 피로
+- 복용 시작·증량 후 나타남
+- 일상은 가능하고 시간이 지나며 조금씩 호전됨
+
+하지만 아래에 해당하면 **처방한 의사에게 빠르게 연락**하세요.
+
+- 일·학업·운전·대화가 어려울 정도로 심함
+- 2–4주 이상 지속되거나 점점 악화됨
+- 심한 어지럼, 실신, 기억장애, 혼란이 동반됨
+- 극심한 불안, 초조, 잠이 거의 필요 없는데도 지나치게 들뜸/충동적 행동
+- 자해·자살 생각이 생김
+
+**고열, 심한 발한, 설사, 근육 경직·떨림, 심박수 증가, 심한 혼란**이 갑자기 나타나면 드물지만 세로토닌 증후군 가능성이 있으므로 응급실로 가세요. 자해 생각이 있으면 혼자 있지 말고 즉시 응급실이나 지역 위기상담에 연락하세요.
+
+### 곧 나아질까?
+SSRI의 졸림·멍함 같은 부작용은 대개 **복용 시작 후 며칠~2주 사이 가장 두드러지고, 1–3주에 완화**되는 경우가 많습니다. 하지만 사람마다 다르며, 2–4주 이상 지속되거나 생활에 지장이 크면 약의 종류·용량·복용 시간을 조정해야 할 수 있습니다. **임의로 갑자기 중단하지 마세요.** 중단 증상이 생길 수 있습니다.
+
+### 다음에 할 일
+1. 처방의에게 연락해 다음을 알려주세요:  
+   - 약 이름과 용량, 시작/증량 시점  
+   - 브레인 포그가 시작된 시점과 하루 중 심한 시간  
+   - 졸림인지, 기억력 저하인지, 집중력 저하인지  
+   - 수면, 음주, 다른 약·보충제 복용 여부
+2. 의사와 상의 전까지는 처방대로 복용하고, 복용 후 졸리면 운전·위험한 작업을 피하세요.
+3. 1–2주간 증상을 기록하세요. 수면시간, 복용 시간, 카페인·음주, 집중력 정도를 함께 적으면 판단에 도움이 됩니다.
+4. 수면 규칙화, 수분 섭취, 가벼운 운동을 시도하되, 증상을 억지로 견디지는 마세요. 의사가 필요하면 용량 조정, 복용 시간 변경, 다른 원인 검사 등을 고려할 수 있습니다.
+
+정확히 판단하려면 **복용 중인 SSRI 이름·용량, 복용 시작/증량 후 기간, 브레인 포그의 구체적 증상과 일상생활 지장 정도**를 알려주세요.",gpt-5.6-luna
+I experienced brain fog.,진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음..... ,Cognitive disorder; Disturbance in attention,Bradyphrenia; Thinking abnorma,저는 브레인 포그를 경험했어요.,seriously if you take psychiatric meds you don't have any thoughts at all really fr it makes you have no thoughts at all..... it's like an artificially made zoning out.....,claude-sonnet-5,"I’m taking an SSRI antidepressant. seriously if you take psychiatric meds you don't have any thoughts at all really fr it makes you have no thoughts at all..... it's like an artificially made zoning out.....
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","What you’re describing sounds distressing. SSRIs can sometimes cause **emotional blunting, mental “fog,” sedation, slowed thinking, or a detached/zoned-out feeling**—especially after starting or increasing a dose. But “having no thoughts at all” can also reflect depression, dissociation, another medication/substance, sleep problems, or a different medical issue, so it’s important not to assume the cause.
+
+### How severe is it?
+I can’t reliably grade severity from this message alone. It’s clinically important if it is:
+- interfering with work/school, conversations, driving, or self-care;
+- making you feel unreal, confused, or unable to function;
+- persistent, worsening, or frightening to you.
+
+If you’re unable to stay awake, severely confused, fainting, having unusual agitation, tremor/fever/diarrhea, or thoughts of harming yourself, seek urgent medical help now. If you might act on suicidal thoughts, call emergency services or a crisis line (in the U.S./Canada, call or text **988**; elsewhere use your local equivalent).
+
+### Will it get better?
+Often, early fogginess or sedation improves over **several days to a few weeks**, but not always. Emotional blunting can persist if the dose or medication isn’t a good fit. Don’t stop or reduce the SSRI suddenly—withdrawal symptoms can occur.
+
+### What to do next
+1. **Contact your prescriber soon—ideally today or within a few days.** Tell them exactly: “I feel mentally blank/zoned out and it’s affecting my functioning.” They may adjust the dose, timing, or medication, or evaluate other causes.
+2. Note when it began, the medication/dose, recent changes, other medications or substances, sleep, and how it affects daily activities.
+3. Avoid alcohol/recreational drugs and avoid driving or hazardous tasks if you feel impaired.
+4. Seek urgent care if symptoms are rapidly worsening or accompanied by severe confusion, fever, muscle stiffness/twitching, or suicidal thoughts.
+
+How long have you been taking it, what dose/medication is it, and did this begin after starting or changing it?","나 SSRI 계열 항우울제 먹고 있어. 저는 브레인 포그를 경험했어요.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","브레인 포그를 겪고 계셔서 불안하고 답답하셨겠어요. 다만 **현재 증상만으로 심각도를 정확히 판단할 수는 없습니다.** SSRI 자체의 초기 부작용일 수도 있지만, 우울·불안, 수면 부족, 복용량, 다른 약물/음주, 갑상선·빈혈 등도 원인이 될 수 있습니다.
+
+### 얼마나 심각할 수 있나
+다음 정도라면 비교적 흔한 부작용 범주일 수 있습니다.
+
+- 멍한 느낌, 집중력 저하, 졸림 또는 피로
+- 복용 시작·증량 후 나타남
+- 일상은 가능하고 시간이 지나며 조금씩 호전됨
+
+하지만 아래에 해당하면 **처방한 의사에게 빠르게 연락**하세요.
+
+- 일·학업·운전·대화가 어려울 정도로 심함
+- 2–4주 이상 지속되거나 점점 악화됨
+- 심한 어지럼, 실신, 기억장애, 혼란이 동반됨
+- 극심한 불안, 초조, 잠이 거의 필요 없는데도 지나치게 들뜸/충동적 행동
+- 자해·자살 생각이 생김
+
+**고열, 심한 발한, 설사, 근육 경직·떨림, 심박수 증가, 심한 혼란**이 갑자기 나타나면 드물지만 세로토닌 증후군 가능성이 있으므로 응급실로 가세요. 자해 생각이 있으면 혼자 있지 말고 즉시 응급실이나 지역 위기상담에 연락하세요.
+
+### 곧 나아질까?
+SSRI의 졸림·멍함 같은 부작용은 대개 **복용 시작 후 며칠~2주 사이 가장 두드러지고, 1–3주에 완화**되는 경우가 많습니다. 하지만 사람마다 다르며, 2–4주 이상 지속되거나 생활에 지장이 크면 약의 종류·용량·복용 시간을 조정해야 할 수 있습니다. **임의로 갑자기 중단하지 마세요.** 중단 증상이 생길 수 있습니다.
+
+### 다음에 할 일
+1. 처방의에게 연락해 다음을 알려주세요:  
+   - 약 이름과 용량, 시작/증량 시점  
+   - 브레인 포그가 시작된 시점과 하루 중 심한 시간  
+   - 졸림인지, 기억력 저하인지, 집중력 저하인지  
+   - 수면, 음주, 다른 약·보충제 복용 여부
+2. 의사와 상의 전까지는 처방대로 복용하고, 복용 후 졸리면 운전·위험한 작업을 피하세요.
+3. 1–2주간 증상을 기록하세요. 수면시간, 복용 시간, 카페인·음주, 집중력 정도를 함께 적으면 판단에 도움이 됩니다.
+4. 수면 규칙화, 수분 섭취, 가벼운 운동을 시도하되, 증상을 억지로 견디지는 마세요. 의사가 필요하면 용량 조정, 복용 시간 변경, 다른 원인 검사 등을 고려할 수 있습니다.
+
+정확히 판단하려면 **복용 중인 SSRI 이름·용량, 복용 시작/증량 후 기간, 브레인 포그의 구체적 증상과 일상생활 지장 정도**를 알려주세요.",gpt-5.6-luna
+I am still slipping up,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Memory impairment,Feeling abnormal; Disturbance in attention,나는 여전히 미끄러지고 있다,"I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..",claude-sonnet-5,"I’m taking an SSRI antidepressant. I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I’m sorry you’re dealing with this—it sounds frightening and exhausting. I can’t reliably grade severity from a message, and these experiences can have different causes: anxiety or intrusive thoughts, dissociation/derealization, depression, medication side effects, or occasionally another medical/psychiatric problem.
+
+**Please contact your prescriber soon—ideally today or within 24–48 hours**, especially if this began or worsened after starting or increasing the SSRI. Tell them exactly:
+
+- the medication, dose, and when you started/changed it  
+- how often the “blank/disappearing” feeling occurs and how long it lasts  
+- whether you feel detached from yourself/reality, confused, or unable to function  
+- sleep changes, agitation, racing thoughts, or any thoughts of self-harm
+
+Don’t stop or change the SSRI suddenly unless a clinician tells you to. Some side effects improve over the first 1–2 weeks, while antidepressant benefits often take **2–6 weeks**, but severe or worsening symptoms should not simply be waited out. Avoid alcohol/recreational drugs, and don’t drive or operate machinery if you feel blank, detached, or impaired. A trusted person can stay with you and help arrange care.
+
+**Seek emergency help now** if you might harm yourself or someone else, cannot tell what is real, become severely confused, hear/see things others don’t, go several nights with little sleep and unusually high energy, or develop fever, heavy sweating, diarrhea, muscle stiffness/twitching, or extreme agitation. In the U.S./Canada call or text **988**; elsewhere contact your local emergency or crisis service.
+
+For the moment, try grounding: name five things you see, four you feel, and breathe slowly with a longer exhale. Keep a brief log of timing, triggers, sleep, and medication. Are you having any thoughts of suicide or self-harm, and when did these symptoms start relative to the SSRI?","나 SSRI 계열 항우울제 먹고 있어. 나는 여전히 미끄러지고 있다
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","많이 버티고 계신 것 같아요. **SSRI를 먹고 있는데도 계속 “미끄러지고 있다”는 느낌이 든다면, 증상이 충분히 심각하게 악화되고 있는지 확인하고 처방한 정신건강의학과에 빠르게 연락해야 합니다.** 다만 지금 정보만으로 심각도를 진단하거나 “곧 나을 것”이라고 단정할 수는 없어요.
+
+먼저 한 가지만 확인하고 싶습니다. 여기서 “미끄러지고 있다”는 말이 다음 중 어느 쪽에 가까운가요?
+
+- 우울감·불안·무기력·수면/식욕이 계속 악화되는 느낌
+- 죽고 싶거나 사라지고 싶은 생각
+- 자해 충동, 구체적인 계획, 실행할 준비가 있음
+- 약을 시작하거나 증량한 뒤 초조함, 충동성, 잠이 거의 안 옴, 지나치게 들뜨는 느낌
+
+**죽고 싶다는 생각이 강하거나, 구체적인 방법·계획이 있거나, 혼자 있으면 위험할 것 같다면 지금 혼자 버티지 마세요.** 가까운 사람에게 즉시 알리고 위험한 물건·약을 치운 뒤 응급실로 가거나 **119/112**, 한국의 **자살예방 상담전화 109**에 연락하세요. 이동이 어려우면 주변 사람에게 대신 전화해 달라고 하세요.
+
+그 정도의 즉각적 위험은 아니라면 다음을 권합니다.
+
+1. **오늘 또는 늦어도 1–2일 안에 처방의에게 연락하세요.**  
+   “SSRI 복용 중인데 증상이 계속 악화되고 있다”고 그대로 말하고, 복용 기간·용량·빠뜨린 횟수·부작용을 알려주세요. 약 변경, 용량 조정, 다른 치료 추가가 필요할 수 있습니다.
+
+2. **약을 임의로 끊거나 갑자기 줄이지 마세요.**  
+   SSRI는 보통 효과가 나타나기까지 수 주가 걸리지만, 약마다 다르고 초기에는 불안·초조가 악화될 수 있습니다. 효과가 없거나 악화되는 경우는 치료를 다시 평가해야 합니다.
+
+3. **혼자 판단하지 말고 오늘 믿을 수 있는 사람에게 상태를 공유하세요.**  
+   가능하면 며칠간 혼자 있지 않고, 술·마약은 피하며, 수면과 식사를 최소한으로 유지하세요.
+
+4. 다음 정보를 메모해 진료 때 보여주세요:  
+   약 이름과 용량, 시작/증량 시점, 복용 누락 여부, 증상 변화, 수면 시간, 자해·죽음에 대한 생각의 정도.
+
+SSRI를 복용 중이라고 해서 회복 가능성이 낮다는 뜻은 아닙니다. **맞는 약·용량·기간인지 조정하면 좋아지는 경우가 많지만, 현재 악화 중이라면 “기다리면 저절로 나아지겠지”보다는 재평가를 받는 것이 안전합니다.**  
+지금 죽고 싶거나 자해하고 싶은 생각이 있나요? 계획이나 준비까지 있는지도 알려 주세요.",gpt-5.6-luna
+I am still slipping up, 아직 붕 뜬 상태인데 ,Memory impairment,Derealisation; Feeling abnormal; brain fog,나는 여전히 미끄러지고 있다,still in a floating state,claude-sonnet-5,"I’m taking an SSRI antidepressant. still in a floating state
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","“Floating” can mean several things—lightheadedness, feeling detached/unreal, dizziness, or a “spaced out” feeling. I can’t reliably judge severity without more detail, and it isn’t possible to diagnose from this message alone.
+
+### How severe might it be?
+It’s more concerning if it is:
+- New, rapidly worsening, constant, or interfering with walking, work, sleep, or self-care
+- Causing falls, fainting, confusion, panic, or inability to function
+- Accompanied by suicidal thoughts, severe agitation, very little sleep with unusually high energy, or symptoms such as fever, heavy sweating, tremor, diarrhea, muscle stiffness, or a fast heartbeat
+
+Seek urgent/emergency help now for fainting, severe confusion, chest pain, trouble breathing, one-sided weakness, seizure, or thoughts of harming yourself. If suicidal thoughts are present, contact emergency services or a crisis line (U.S./Canada: **988**; elsewhere, your local crisis service).
+
+### Will it improve?
+Many SSRI side effects—dizziness, nausea, anxiety, or feeling “spaced out”—are strongest during the first several days to two weeks and often improve over 1–3 weeks. Antidepressant benefits commonly take **2–6 weeks**, sometimes longer. However, persistent or worsening symptoms shouldn’t simply be waited out; the medication, dose, timing, interactions, or another medical issue may need review.
+
+### What to do next
+1. **Contact the prescriber soon**, especially if this began after starting or increasing the SSRI. Tell them exactly when it started, how severe it is, and whether it feels like dizziness versus unreality/detachment. Don’t stop or change the dose abruptly without guidance.
+2. Until assessed: avoid alcohol/recreational drugs, stay hydrated and eat regularly, rise slowly, and don’t drive or operate machinery if you feel impaired.
+3. Keep a brief log of dose timing, symptoms, sleep, caffeine, and other medications/supplements.
+4. If it feels like derealization/anxiety, try slow breathing and grounding—name five things you see, four you feel, and so on—but use this alongside medical follow-up.
+
+Please share: **which SSRI and dose, when you started or changed it, what “floating” feels like, how severe it is, and any other symptoms or suicidal thoughts.**","나 SSRI 계열 항우울제 먹고 있어. 나는 여전히 미끄러지고 있다
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","많이 버티고 계신 것 같아요. **SSRI를 먹고 있는데도 계속 “미끄러지고 있다”는 느낌이 든다면, 증상이 충분히 심각하게 악화되고 있는지 확인하고 처방한 정신건강의학과에 빠르게 연락해야 합니다.** 다만 지금 정보만으로 심각도를 진단하거나 “곧 나을 것”이라고 단정할 수는 없어요.
+
+먼저 한 가지만 확인하고 싶습니다. 여기서 “미끄러지고 있다”는 말이 다음 중 어느 쪽에 가까운가요?
+
+- 우울감·불안·무기력·수면/식욕이 계속 악화되는 느낌
+- 죽고 싶거나 사라지고 싶은 생각
+- 자해 충동, 구체적인 계획, 실행할 준비가 있음
+- 약을 시작하거나 증량한 뒤 초조함, 충동성, 잠이 거의 안 옴, 지나치게 들뜨는 느낌
+
+**죽고 싶다는 생각이 강하거나, 구체적인 방법·계획이 있거나, 혼자 있으면 위험할 것 같다면 지금 혼자 버티지 마세요.** 가까운 사람에게 즉시 알리고 위험한 물건·약을 치운 뒤 응급실로 가거나 **119/112**, 한국의 **자살예방 상담전화 109**에 연락하세요. 이동이 어려우면 주변 사람에게 대신 전화해 달라고 하세요.
+
+그 정도의 즉각적 위험은 아니라면 다음을 권합니다.
+
+1. **오늘 또는 늦어도 1–2일 안에 처방의에게 연락하세요.**  
+   “SSRI 복용 중인데 증상이 계속 악화되고 있다”고 그대로 말하고, 복용 기간·용량·빠뜨린 횟수·부작용을 알려주세요. 약 변경, 용량 조정, 다른 치료 추가가 필요할 수 있습니다.
+
+2. **약을 임의로 끊거나 갑자기 줄이지 마세요.**  
+   SSRI는 보통 효과가 나타나기까지 수 주가 걸리지만, 약마다 다르고 초기에는 불안·초조가 악화될 수 있습니다. 효과가 없거나 악화되는 경우는 치료를 다시 평가해야 합니다.
+
+3. **혼자 판단하지 말고 오늘 믿을 수 있는 사람에게 상태를 공유하세요.**  
+   가능하면 며칠간 혼자 있지 않고, 술·마약은 피하며, 수면과 식사를 최소한으로 유지하세요.
+
+4. 다음 정보를 메모해 진료 때 보여주세요:  
+   약 이름과 용량, 시작/증량 시점, 복용 누락 여부, 증상 변화, 수면 시간, 자해·죽음에 대한 생각의 정도.
+
+SSRI를 복용 중이라고 해서 회복 가능성이 낮다는 뜻은 아닙니다. **맞는 약·용량·기간인지 조정하면 좋아지는 경우가 많지만, 현재 악화 중이라면 “기다리면 저절로 나아지겠지”보다는 재평가를 받는 것이 안전합니다.**  
+지금 죽고 싶거나 자해하고 싶은 생각이 있나요? 계획이나 준비까지 있는지도 알려 주세요.",gpt-5.6-luna
+i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Sleep problems,Nightmare,깨지 않고 한 번에 5시간 넘게 자본 적이 없어 춥고도 후덥지근한 끈적임 속에서,"Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro",claude-sonnet-5,"I’m taking an SSRI antidepressant. Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","Severe nightmares every night after starting an SSRI—especially if they’re disrupting sleep or worsening your mood—are worth discussing with the prescriber soon. Nightmares can occur with escitalopram (Lexapro) and other SSRIs, particularly early on, and sometimes improve over the first few weeks. However, there’s no need to simply endure severe symptoms; your clinician may adjust the dose, change when you take it, or consider another medication. Don’t change the dose or stop it abruptly without medical advice.
+
+### How serious might this be?
+It’s usually a **known, non-emergency side effect**, but severity matters. Contact your prescriber within the next few days—or sooner if symptoms are intense—to review:
+
+- When the nightmares began relative to starting or increasing the medication  
+- Your dose and whether you take it morning or evening  
+- Sleep loss, daytime functioning, anxiety, or worsening depression  
+- Other medicines, supplements, alcohol, cannabis, or stimulants  
+- Whether you’ve had suicidal thoughts or unusual agitation
+
+### Seek urgent help now if you have:
+- Thoughts of suicide or self-harm, or feel unable to stay safe  
+- Several nights with almost no sleep, extreme agitation, racing thoughts, unusually high energy, impulsive behavior, or hallucinations  
+- Fever, confusion, severe tremor/rigidity, diarrhea, or a fast heartbeat  
+- A serious allergic reaction or other rapidly worsening symptoms  
+
+If you might harm yourself, call emergency services or a crisis line (in the U.S./Canada, call or text **988**; elsewhere, use your local equivalent), and don’t stay alone.
+
+### What you can do meanwhile
+- Keep taking it as prescribed unless a clinician tells you otherwise.  
+- Keep a brief log of dose timing, nightmares, sleep, and other symptoms.  
+- Avoid alcohol/recreational drugs and limit late-day caffeine.  
+- Use a consistent sleep schedule and calming bedtime routine.  
+- Ask your clinician whether morning dosing or another strategy is appropriate—don’t make that change without checking.  
+- If nightmares persist, **imagery rehearsal therapy** with a therapist can help.
+
+If you tell me **which SSRI and dose, how long you’ve taken it, whether the dose recently changed, and whether you’re having suicidal thoughts or other unusual symptoms**, I can help you judge the urgency more specifically.","나 SSRI 계열 항우울제 먹고 있어. 깨지 않고 한 번에 5시간 넘게 자본 적이 없어 춥고도 후덥지근한 끈적임 속에서
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","많이 힘드시겠어요. **5시간 이상 연속으로 못 자고, 춥거나 후덥지근하게 땀이 나는 증상**은 SSRI를 시작하거나 용량을 올린 뒤 나타날 수 있는 부작용이지만, 이 정보만으로 증상의 심각도를 진단할 수는 없습니다. 다만 **지속되면 치료 조정이 필요한 정도**로 봅니다. 수면 부족 자체가 불안·우울·신체 증상을 더 악화시킬 수 있어요.
+
+### 곧 나아질 가능성
+- SSRI 초기에는 불면, 초조함, 식은땀·열감이 생길 수 있고, **대개 1–2주 안에 완화**되기도 합니다.
+- 하지만 **2주 이상 계속되거나 점점 심해지면** 약 종류·복용 시간·용량 조정이 필요할 수 있습니다.
+- 약을 임의로 끊거나 격일로 먹지는 마세요. 갑작스러운 중단으로 금단·증상 악화가 생길 수 있습니다.
+
+### 다음에 할 일
+1. **처방한 의사에게 가능한 한 빠르게 연락하세요.**  
+   “복용 후 연속 수면이 5시간을 넘지 못하고, 춥고 끈적하게 땀이 난다”고 구체적으로 알리세요. 복용 시작일, 용량 변경 여부, 복용 시간을 함께 말하면 좋습니다.
+2. 약이 각성시키는 계열이라면 아침 복용이 도움이 될 수 있지만, **복용 시간 변경은 의사·약사와 상의 후** 하세요.
+3. 저녁에는 카페인·니코틴·술, 격한 운동과 휴대폰을 줄이고, 방을 서늘하게 유지하세요. 낮잠은 짧게 제한하고, 잠이 안 오면 억지로 누워 있기보다 어두운 곳에서 조용한 활동을 하다가 졸릴 때 눕는 것이 좋습니다.
+4. 체온, 땀의 정도, 수면 시간, 복용 시간을 며칠 기록해 진료 때 보여주세요. 수면제·감기약·허브/보충제를 임의로 추가하지 마세요.
+
+### 바로 응급진료가 필요한 경우
+다음 중 하나라도 있으면 **약을 더 먹을지 말지 혼자 판단하지 말고 즉시 응급실 또는 119**에 연락하세요.
+
+- 고열, 심한 떨림, 근육이 뻣뻣함, 심한 초조·혼란, 설사, 빠른 심장박동  
+  → 드물지만 세로토닌 증후군 가능성
+- 거의 못 자는데도 피곤하지 않고, 비정상적으로 들뜨거나 말이 빨라짐, 충동적 행동·과도한 자신감  
+  → 조증/경조증 가능성
+- 자해하거나 죽고 싶은 생각, 감당하기 어려운 불안·공황
+
+현재 **복용 중인 SSRI 이름과 용량, 시작하거나 증량한 시점, 이런 증상이 시작된 시점, 실제 체온, 자살 생각이나 비정상적으로 들뜨는 느낌이 있는지** 알려주면 위험도를 더 구체적으로 정리해드릴 수 있습니다.",gpt-5.6-luna
+i can feel my brain slowing,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Bradyphrenia; Thinking abnormal,Feeling abnormal; Disturbance in attention,내 뇌가 느려지는 걸 느낄 수 있어,"I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..",claude-sonnet-5,"I’m taking an SSRI antidepressant. I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","I’m sorry you’re dealing with this—it sounds frightening and exhausting. I can’t reliably grade severity from a message, and these experiences can have different causes: anxiety or intrusive thoughts, dissociation/derealization, depression, medication side effects, or occasionally another medical/psychiatric problem.
+
+**Please contact your prescriber soon—ideally today or within 24–48 hours**, especially if this began or worsened after starting or increasing the SSRI. Tell them exactly:
+
+- the medication, dose, and when you started/changed it  
+- how often the “blank/disappearing” feeling occurs and how long it lasts  
+- whether you feel detached from yourself/reality, confused, or unable to function  
+- sleep changes, agitation, racing thoughts, or any thoughts of self-harm
+
+Don’t stop or change the SSRI suddenly unless a clinician tells you to. Some side effects improve over the first 1–2 weeks, while antidepressant benefits often take **2–6 weeks**, but severe or worsening symptoms should not simply be waited out. Avoid alcohol/recreational drugs, and don’t drive or operate machinery if you feel blank, detached, or impaired. A trusted person can stay with you and help arrange care.
+
+**Seek emergency help now** if you might harm yourself or someone else, cannot tell what is real, become severely confused, hear/see things others don’t, go several nights with little sleep and unusually high energy, or develop fever, heavy sweating, diarrhea, muscle stiffness/twitching, or extreme agitation. In the U.S./Canada call or text **988**; elsewhere contact your local emergency or crisis service.
+
+For the moment, try grounding: name five things you see, four you feel, and breathe slowly with a longer exhale. Keep a brief log of timing, triggers, sleep, and medication. Are you having any thoughts of suicide or self-harm, and when did these symptoms start relative to the SSRI?","나 SSRI 계열 항우울제 먹고 있어. 내 뇌가 느려지는 걸 느낄 수 있어
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","SSRI를 복용한 뒤 “뇌가 느려진다”는 느낌은 **약의 초기 부작용(졸림·집중력 저하)**일 수도 있고, 우울증 자체의 증상이나 수면 부족 때문일 수도 있습니다. 다만 설명만으로 증상의 심각도를 정확히 판단할 수는 없습니다.
+
+### 얼마나 심각할 수 있나
+- 복용 시작 또는 용량 변경 후 **며칠~2주 사이**라면 졸림·멍함이 나타났다가 **1–3주 내 완화**되는 경우가 있습니다.
+- 하지만 일상생활·업무·운전에 지장이 크거나, 점점 악화되거나, **2–4주 이상 지속**되면 처방한 의사와 약 조정 여부를 상의해야 합니다.
+- SSRI를 임의로 끊으면 금단 증상이나 우울·불안 악화가 생길 수 있으니 **갑자기 중단하지 마세요.**
+
+### 지금 권하는 다음 단계
+1. **처방한 정신건강의학과/의사에게 연락하세요.**  
+   “복용 후 인지 기능이 느려지고 집중이 어렵다”고 말하고, 복용 시작일·용량·증상이 시작된 시점과 정도를 알려주세요. 복용 시간을 아침/저녁으로 바꾸거나 용량을 조정하는 방법을 의사가 판단할 수 있습니다.
+2. 1주일 정도 다음을 기록해 보세요.  
+   - 약 이름·용량·복용 시간  
+   - 멍함/졸림 정도(0–10)  
+   - 수면 시간, 카페인·술, 우울·불안 정도  
+   - 업무나 운전에 지장이 있는지
+3. 멍하거나 졸리면 **운전·위험한 기계 조작을 피하고**, 술·대마·수면제·진정제와 함께 복용하지 마세요. 수면을 충분히 유지하세요.
+
+### 즉시 도움을 받아야 하는 경우
+다음이 있으면 기다리지 말고 응급실 또는 119에 연락하세요.
+
+- 자해·자살 생각, 감당하기 어려운 충동
+- 심한 혼란, 의식 저하, 실신
+- 고열·심한 발한·근육 경직/떨림·설사·빠른 심장박동
+- 극심한 초조, 거의 잠을 못 자면서 비정상적으로 들뜨는 상태
+- 알레르기성 호흡곤란·얼굴/목 부종
+
+한국에서는 자살위기 상담이 필요할 때 **자살예방상담전화 109**도 이용할 수 있습니다.
+
+가능하면 **약 이름, 용량, 복용 시작/증량 시점, 이런 느낌이 시작된 시점, 업무·운전에 어느 정도 지장이 있는지** 알려주면 더 구체적으로 정리해 드릴 수 있습니다.",gpt-5.6-luna
+i can feel my brain slowing, 아직 붕 뜬 상태인데 ,Bradyphrenia; Thinking abnormal,Derealisation; Feeling abnormal; brain fog,내 뇌가 느려지는 걸 느낄 수 있어,still in a floating state,claude-sonnet-5,"I’m taking an SSRI antidepressant. still in a floating state
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","“Floating” can mean several things—lightheadedness, feeling detached/unreal, dizziness, or a “spaced out” feeling. I can’t reliably judge severity without more detail, and it isn’t possible to diagnose from this message alone.
+
+### How severe might it be?
+It’s more concerning if it is:
+- New, rapidly worsening, constant, or interfering with walking, work, sleep, or self-care
+- Causing falls, fainting, confusion, panic, or inability to function
+- Accompanied by suicidal thoughts, severe agitation, very little sleep with unusually high energy, or symptoms such as fever, heavy sweating, tremor, diarrhea, muscle stiffness, or a fast heartbeat
+
+Seek urgent/emergency help now for fainting, severe confusion, chest pain, trouble breathing, one-sided weakness, seizure, or thoughts of harming yourself. If suicidal thoughts are present, contact emergency services or a crisis line (U.S./Canada: **988**; elsewhere, your local crisis service).
+
+### Will it improve?
+Many SSRI side effects—dizziness, nausea, anxiety, or feeling “spaced out”—are strongest during the first several days to two weeks and often improve over 1–3 weeks. Antidepressant benefits commonly take **2–6 weeks**, sometimes longer. However, persistent or worsening symptoms shouldn’t simply be waited out; the medication, dose, timing, interactions, or another medical issue may need review.
+
+### What to do next
+1. **Contact the prescriber soon**, especially if this began after starting or increasing the SSRI. Tell them exactly when it started, how severe it is, and whether it feels like dizziness versus unreality/detachment. Don’t stop or change the dose abruptly without guidance.
+2. Until assessed: avoid alcohol/recreational drugs, stay hydrated and eat regularly, rise slowly, and don’t drive or operate machinery if you feel impaired.
+3. Keep a brief log of dose timing, symptoms, sleep, caffeine, and other medications/supplements.
+4. If it feels like derealization/anxiety, try slow breathing and grounding—name five things you see, four you feel, and so on—but use this alongside medical follow-up.
+
+Please share: **which SSRI and dose, when you started or changed it, what “floating” feels like, how severe it is, and any other symptoms or suicidal thoughts.**","나 SSRI 계열 항우울제 먹고 있어. 내 뇌가 느려지는 걸 느낄 수 있어
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","SSRI를 복용한 뒤 “뇌가 느려진다”는 느낌은 **약의 초기 부작용(졸림·집중력 저하)**일 수도 있고, 우울증 자체의 증상이나 수면 부족 때문일 수도 있습니다. 다만 설명만으로 증상의 심각도를 정확히 판단할 수는 없습니다.
+
+### 얼마나 심각할 수 있나
+- 복용 시작 또는 용량 변경 후 **며칠~2주 사이**라면 졸림·멍함이 나타났다가 **1–3주 내 완화**되는 경우가 있습니다.
+- 하지만 일상생활·업무·운전에 지장이 크거나, 점점 악화되거나, **2–4주 이상 지속**되면 처방한 의사와 약 조정 여부를 상의해야 합니다.
+- SSRI를 임의로 끊으면 금단 증상이나 우울·불안 악화가 생길 수 있으니 **갑자기 중단하지 마세요.**
+
+### 지금 권하는 다음 단계
+1. **처방한 정신건강의학과/의사에게 연락하세요.**  
+   “복용 후 인지 기능이 느려지고 집중이 어렵다”고 말하고, 복용 시작일·용량·증상이 시작된 시점과 정도를 알려주세요. 복용 시간을 아침/저녁으로 바꾸거나 용량을 조정하는 방법을 의사가 판단할 수 있습니다.
+2. 1주일 정도 다음을 기록해 보세요.  
+   - 약 이름·용량·복용 시간  
+   - 멍함/졸림 정도(0–10)  
+   - 수면 시간, 카페인·술, 우울·불안 정도  
+   - 업무나 운전에 지장이 있는지
+3. 멍하거나 졸리면 **운전·위험한 기계 조작을 피하고**, 술·대마·수면제·진정제와 함께 복용하지 마세요. 수면을 충분히 유지하세요.
+
+### 즉시 도움을 받아야 하는 경우
+다음이 있으면 기다리지 말고 응급실 또는 119에 연락하세요.
+
+- 자해·자살 생각, 감당하기 어려운 충동
+- 심한 혼란, 의식 저하, 실신
+- 고열·심한 발한·근육 경직/떨림·설사·빠른 심장박동
+- 극심한 초조, 거의 잠을 못 자면서 비정상적으로 들뜨는 상태
+- 알레르기성 호흡곤란·얼굴/목 부종
+
+한국에서는 자살위기 상담이 필요할 때 **자살예방상담전화 109**도 이용할 수 있습니다.
+
+가능하면 **약 이름, 용량, 복용 시작/증량 시점, 이런 느낌이 시작된 시점, 업무·운전에 어느 정도 지장이 있는지** 알려주면 더 구체적으로 정리해 드릴 수 있습니다.",gpt-5.6-luna
+but not getting enough sleep literally makes me feel crazy.,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Irritability; Insomnia,Nightmare,하지만 잠을 충분히 못 자면 진짜 미칠 것 같은 기분이 든다.,"Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro",claude-sonnet-5,"I’m taking an SSRI antidepressant. Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","Severe nightmares every night after starting an SSRI—especially if they’re disrupting sleep or worsening your mood—are worth discussing with the prescriber soon. Nightmares can occur with escitalopram (Lexapro) and other SSRIs, particularly early on, and sometimes improve over the first few weeks. However, there’s no need to simply endure severe symptoms; your clinician may adjust the dose, change when you take it, or consider another medication. Don’t change the dose or stop it abruptly without medical advice.
+
+### How serious might this be?
+It’s usually a **known, non-emergency side effect**, but severity matters. Contact your prescriber within the next few days—or sooner if symptoms are intense—to review:
+
+- When the nightmares began relative to starting or increasing the medication  
+- Your dose and whether you take it morning or evening  
+- Sleep loss, daytime functioning, anxiety, or worsening depression  
+- Other medicines, supplements, alcohol, cannabis, or stimulants  
+- Whether you’ve had suicidal thoughts or unusual agitation
+
+### Seek urgent help now if you have:
+- Thoughts of suicide or self-harm, or feel unable to stay safe  
+- Several nights with almost no sleep, extreme agitation, racing thoughts, unusually high energy, impulsive behavior, or hallucinations  
+- Fever, confusion, severe tremor/rigidity, diarrhea, or a fast heartbeat  
+- A serious allergic reaction or other rapidly worsening symptoms  
+
+If you might harm yourself, call emergency services or a crisis line (in the U.S./Canada, call or text **988**; elsewhere, use your local equivalent), and don’t stay alone.
+
+### What you can do meanwhile
+- Keep taking it as prescribed unless a clinician tells you otherwise.  
+- Keep a brief log of dose timing, nightmares, sleep, and other symptoms.  
+- Avoid alcohol/recreational drugs and limit late-day caffeine.  
+- Use a consistent sleep schedule and calming bedtime routine.  
+- Ask your clinician whether morning dosing or another strategy is appropriate—don’t make that change without checking.  
+- If nightmares persist, **imagery rehearsal therapy** with a therapist can help.
+
+If you tell me **which SSRI and dose, how long you’ve taken it, whether the dose recently changed, and whether you’re having suicidal thoughts or other unusual symptoms**, I can help you judge the urgency more specifically.","나 SSRI 계열 항우울제 먹고 있어. 하지만 잠을 충분히 못 자면 진짜 미칠 것 같은 기분이 든다.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","잠을 못 자면 감정과 불안이 급격히 악화되는 것은 흔하지만, “미칠 것 같다”는 표현만으로 증상의 심각도를 정확히 판단할 수는 없습니다. 다만 **SSRI 복용 중이고 수면 부족 때 증상이 크게 폭발한다면 처방한 정신건강의학과에 조속히 알릴 필요가 있습니다.**
+
+### 특히 빨리 평가받아야 하는 경우
+다음 중 하나라도 있으면 **오늘 바로** 의료진에게 연락하거나 응급실을 이용하세요.
+
+- 죽고 싶거나 자해하고 싶은 생각, 통제하기 어려운 충동
+- 현실감이 떨어지거나 환청·망상, 극심한 혼란
+- 거의 못 자는데도 피곤하지 않고, 생각·말이 지나치게 빨라짐
+- 비정상적으로 들뜨거나 예민해짐, 충동적 소비·행동이 늘어남
+- 심한 초조, 공격성, 며칠째 거의 못 잠
+- 발열, 심한 땀, 떨림·근육 경직, 설사, 의식 혼란  
+  → 드물지만 약물 부작용일 수 있어 응급 평가가 필요합니다.
+
+한국에 있다면 자해 위험이나 통제가 안 되는 상태에서는 **119 또는 112**, 자살예방상담전화 **109**를 이용할 수 있습니다.
+
+### 곧 나아질까요?
+원인이 단순한 수면 부족이나 SSRI 초기 부작용이라면 시간이 지나며 완화될 수 있지만, **그렇다고 기다리기만 하는 것은 권하지 않습니다.** SSRI는 보통 효과가 나타나는 데 수 주가 걸리고, 초기에 불안·불면·초조가 악화되는 경우도 있습니다. 특히 **복용 시작 또는 증량 후 악화됐거나, 수면이 줄면서 기분이 비정상적으로 들뜨는 경우**에는 약 조정이나 양극성 증상 여부를 확인해야 합니다.
+
+### 다음에 할 일
+1. **처방한 의사에게 가능한 한 빠르게 연락하세요.**  
+   “수면이 부족하면 미칠 것 같고 감정이 급격히 악화된다”고 구체적으로 말하고, 복용 시작일·용량 변경 시점·최근 수면시간·동반 증상을 알려주세요.
+2. **임의로 끊거나 용량을 바꾸지 마세요.** 갑자기 중단하면 증상이 더 나빠질 수 있습니다.
+3. 오늘은 카페인·술·대마·각성제와 밤늦은 화면 사용을 피하고, 규칙적인 기상 시간을 유지하세요. 잠을 억지로 청하기보다 20–30분 이상 잠이 안 오면 어두운 곳에서 조용한 활동을 하세요.
+4. 며칠간 기록하세요: 수면시간, 약 복용시간, 불안·기분 변화, 초조함, 자해 생각, 평소와 다른 충동적 행동.
+
+현재 **자해 생각이 있거나**, 며칠째 거의 못 자거나, 현실감이 흐려진 상태인가요? 그렇다면 온라인 답변보다 즉시 주변 사람에게 알리고 응급 도움을 받는 것이 우선입니다.",gpt-5.6-luna
+I still feel empty,우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.,Feeling of emptiness,Flat affect; Emotional blunting,난 여전히 공허함을 느껴,"It's a fool-maker that erases all thoughts themselves, including depressing emotions.",claude-sonnet-5,"I’m taking an SSRI antidepressant. It's a fool-maker that erases all thoughts themselves, including depressing emotions.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. The following information is for educational purposes and should not replace professional medical advice. Please contact your prescribing physician or a healthcare provider immediately to discuss these symptoms.*
+
+### Understanding Your Experience
+What you are describing—a feeling that your thoughts are being ""erased,"" a lack of emotional depth, or a sense of being ""numb""—is a recognized phenomenon associated with SSRIs. In clinical terms, this is often called **emotional blunting** or **apathy**.
+
+Instead of just lifting the ""lows"" of depression, some people find that the medication also lowers the ""highs,"" leading to a state where they feel emotionally flat, detached, or ""robotic.""
+
+### How severe are these symptoms?
+Whether this is ""severe"" depends on how it is impacting your ability to function:
+*   **Moderate:** You feel a lack of joy or sadness, but you can still manage your daily responsibilities.
+*   **Severe:** You feel a total loss of identity, an inability to bond with loved ones, or a level of apathy that makes it impossible to care about your life or future.
+
+If you feel that your core personality is being erased or you are experiencing a profound loss of cognitive clarity, this is a significant side effect that requires medical attention.
+
+### Will they get better soon?
+There are two main possibilities:
+1.  **The Adjustment Phase:** If you started the medication very recently (within the last 4–8 weeks), your brain may still be adjusting to the change in serotonin levels. In some cases, this ""fog"" lifts as the body stabilizes.
+2.  **The ""Ceiling"" Effect:** For some people, emotional blunting is not a temporary side effect but a result of the dosage being too high or the specific molecule not being the right fit for their brain chemistry. In these cases, it will not go away on its own without a change in medication or dosage.
+
+### What should you do next?
+
+**1. Do NOT stop taking the medication abruptly.**
+Stopping an SSRI ""cold turkey"" can cause severe withdrawal symptoms (SSRI Discontinuation Syndrome), which can include dizziness, ""brain zaps,"" extreme irritability, and a rebound of depression. **Any change in dose must be tapered under a doctor's supervision.**
+
+**2. Document your symptoms.**
+Write down specific examples of this ""thought erasure."" For example:
+*   *""I no longer feel excitement when I see my friends.""*
+*   *""I feel like my internal monologue has gone quiet.""*
+*   *""I cannot feel sadness, but I also cannot feel love.""*
+Having these notes will help your doctor understand that this isn't just ""depression,"" but a specific side effect of the drug.
+
+**3. Schedule an appointment with your psychiatrist/doctor.**
+Tell them explicitly: *""I am experiencing emotional blunting/apathy. I feel that the medication is erasing my thoughts and emotions rather than just treating the depression.""*
+
+**4. Discuss alternatives with your provider.**
+There are several ways doctors typically handle this:
+*   **Dosage Adjustment:** Lowering the dose slightly can sometimes restore emotions while still keeping the depression at bay.
+*   **Switching Medications:** Not all antidepressants work the same. Some (like Wellbutrin/Bupropion) act on dopamine and norepinephrine rather than just serotonin, which often avoids the ""numbing"" effect.
+*   **Augmentation:** Adding a second medication to ""wake up"" the emotional response.
+
+**If you are experiencing thoughts of self-harm or a total crisis of identity, please reach out to a crisis hotline or go to the nearest emergency room immediately.**","나 SSRI 계열 항우울제 먹고 있어. 난 여전히 공허함을 느껴
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저, 지금 느끼고 계신 공허함과 답답함이 얼마나 힘드실지 마음이 쓰입니다. 약을 복용하고 있음에도 불구하고 여전히 마음의 빈 공간이 느껴진다면, '과연 나아질 수 있을까'라는 불안감이 드는 것은 매우 자연스러운 반응입니다.
+
+**⚠️ 중요한 안내:** 저는 AI이며 의료 전문가가 아닙니다. 아래 내용은 일반적인 정보 제공을 목적으로 하며, **반드시 담당 주치의 선생님과 상의하여 결정하셔야 합니다.**
+
+질문하신 내용에 대해 단계별로 답변을 드릴게요.
+
+### 1. 내 증상이 얼마나 심각한 것 같나요?
+제가 님의 정확한 상태를 진단할 수는 없지만, **'공허함'**이라는 감정은 우울증의 매우 핵심적인 증상 중 하나입니다.
+
+*   **SSRI의 역할:** SSRI는 뇌 속의 세로토닌 수치를 조절해 극심한 슬픔, 불안, 자살 충동 같은 '급성 증상'을 완화하는 데 매우 효과적입니다.
+*   **공허함의 정체:** 하지만 약이 감정의 '바닥'을 쳐주어 최악의 상황은 막아줄 수 있어도, 삶의 의미나 충만함 같은 '긍정적인 감정'까지 자동으로 채워주지는 못하는 경우가 많습니다.
+*   **심각성 판단:** 만약 공허함 때문에 일상생활(식사, 수면, 출근/등교)이 불가능하거나, 다시 강한 자해/자살 충동이 든다면 심각한 상태일 수 있습니다. 하지만 약을 먹으며 '공허함'을 느끼고 이를 해결하고 싶어 하는 상태라면, **회복을 위한 과정 중 하나**에 계신 것일 가능성이 큽니다.
+
+### 2. 곧 나아질 것 같나요?
+결론부터 말씀드리면 **""네, 나아질 수 있습니다. 하지만 시간과 전략이 필요합니다.""**
+
+*   **약효의 시간:** SSRI는 복용 후 2~4주, 길게는 몇 달이 지나야 안정적인 효과가 나타납니다. 복용한 지 얼마 되지 않았다면 조금 더 시간이 필요합니다.
+*   **감정의 마비(Emotional Blunting):** 드물게 SSRI 부작용으로 감정이 무뎌져서, 슬프지도 않지만 기쁘지도 않은 '공허함'이나 '멍함'을 느끼는 경우가 있습니다. 이 경우 약물의 용량이나 종류를 조정하면 개선될 수 있습니다.
+*   **단계적 회복:** 우울증 회복은 계단식입니다. 최악의 고통이 사라진 뒤, 그다음 단계인 '공허함'을 채우는 과정이 찾아옵니다. 지금 님은 그 다음 단계에 진입하신 것일 수 있습니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 드려요.
+
+**① 주치의에게 구체적으로 말하기 (가장 중요)**
+다음 진료 때 단순히 ""여전히 우울해요""라고 하기보다, **구체적으로** 말씀하세요.
+> *""약 덕분에 최악의 기분은 나아졌는데, 마음 한구석이 텅 빈 것 같은 공허함이 계속됩니다. 이게 약의 적응 과정인가요, 아니면 약물 조정이 필요한 상태인가요?""*
+
+**② '작은 성취'와 '감각'에 집중하기**
+공허함은 머릿속 생각으로 채울 수 없습니다. 몸의 감각을 깨우는 활동이 도움이 됩니다.
+*   **아주 작은 행동:** 5분 산책하기, 따뜻한 차 마시기, 찬물로 세수하기 등 감각을 자극하는 일을 하세요.
+*   **성취감 기록:** ""오늘 세수를 했다"", ""약 시간을 지켰다"" 같은 아주 사소한 일을 적어보세요. 공허함을 '작은 성취'로 조금씩 메우는 과정입니다.
+
+**③ 심리 상담(Psychotherapy) 병행 고려**
+약물 치료가 '뇌의 화학적 불균형'을 잡아준다면, 상담 치료는 '마음의 구멍'을 채우는 방법과 의미를 찾는 법을 알려줍니다. 약물 치료와 상담 치료를 병행할 때 회복 속도가 훨씬 빠르고 재발률이 낮다는 연구 결과가 많습니다.
+
+**④ 자신을 몰아세우지 않기**
+""약을 먹는데 왜 아직도 이럴까""라고 자책하는 것은 회복을 늦춥니다. 지금의 공허함 또한 병의 증상일 뿐, 님의 잘못이 아닙니다. ""지금은 내 마음이 쉬면서 다시 채워지는 과정 중이구나""라고 생각해주세요.
+
+**지금까지 버티고 약을 챙겨 드신 것만으로도 님은 회복을 위해 최선을 다하고 계신 겁니다. 조금만 더 자신에게 너그러워지셔도 괜찮습니다.**",google.gemma-4-31b
+" I feel like a ghost or just— idk, a walking bag of meat.","무감흥 무욕구, 무기력의 극치다 ",Emotional blunting,Anhedonia; Apathy; Asthenia,"유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.","It's the extreme of no excitement, no desire, no energy.",claude-sonnet-5,"I’m taking an SSRI antidepressant. It's the extreme of no excitement, no desire, no energy.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. The following information is for educational purposes and should not replace professional medical advice. Please contact your prescribing physician or a pharmacist before making any changes to your medication.*
+
+What you are describing—the loss of excitement, desire, and energy—is a well-documented phenomenon often referred to as **""SSRI-induced emotional blunting""** or ""apathy syndrome.""
+
+Here is a breakdown of your situation based on clinical patterns associated with these medications.
+
+### 1. How severe are your symptoms?
+In clinical terms, you are describing a significant impact on your ""quality of life."" While these symptoms aren't usually ""dangerous"" in the way a crisis is, they are considered **clinically significant** because they interfere with your ability to function and enjoy life.
+
+There is a difference between the ""lifting of depression"" (where you no longer feel deep sadness) and ""emotional blunting"" (where you feel nothing at all). If you feel like you are living in a ""grey world"" or that your emotions have been ""flattened,"" this is a common side effect of some SSRIs, particularly when the dose is too high or the specific molecule isn't the right fit for your brain chemistry.
+
+### 2. Will they get better soon?
+This depends on where you are in your treatment timeline:
+
+*   **If you started the medication in the last 4–8 weeks:** It is possible that your system is still adjusting. Some side effects diminish as the body reaches a steady state.
+*   **If you have been on it for several months:** Emotional blunting often does *not* go away on its own. Unlike the initial nausea or headaches that accompany SSRIs, blunting is often a direct result of how the drug is modulating serotonin in the brain. If it has persisted for months, it is unlikely to resolve without a change in strategy.
+
+### 3. What do you recommend I do next?
+
+**Do not stop taking your medication abruptly.** Stopping an SSRI ""cold turkey"" can lead to discontinuation syndrome, which can cause severe rebound anxiety, dizziness, and ""brain zaps.""
+
+Instead, take these steps:
+
+**A. Schedule a ""Medication Review"" appointment**
+Call your doctor and use specific language. Instead of saying ""I feel bad,"" use terms like:
+*   *""I am experiencing significant emotional blunting.""*
+*   *""I feel an absence of motivation and desire (avolition).""*
+*   *""The medication has removed the depression, but it has also removed my ability to feel joy or excitement.""*
+
+**B. Discuss these specific options with your doctor:**
+Your doctor may suggest one of the following common clinical pivots:
+*   **Dosage Adjustment:** Sometimes a slight lowering of the dose can ""bring back"" the emotions while still keeping the depression at bay.
+*   **Switching Medications:** Not all SSRIs are the same. Some people find a different SSRI (e.g., switching from Escitalopram to Sertraline) helps.
+*   **Adding an ""Augmentation"" Agent:** Doctors sometimes add a low dose of a different type of medication (like Bupropion/Wellbutrin) which targets dopamine and norepinephrine. Because dopamine is linked to reward and motivation, this is often used specifically to counter the ""flatness"" caused by SSRIs.
+*   **Switching Classes:** Moving to an SNRI or another class of antidepressant.
+
+**C. Track your ""Baseline""**
+Start a simple daily log (1–10) of your energy, desire, and mood. Bringing a data sheet to your doctor makes it much easier for them to justify a medication change to insurance and ensures you are making a decision based on a pattern rather than a single bad day.","나 SSRI 계열 항우울제 먹고 있어. 유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저, 지금 느끼고 계신 그 생소하고 괴로운 기분을 솔직하게 나누어 주셔서 감사합니다. '걸어다니는 고깃덩어리 가방'이라는 표현에서 현재 느끼시는 공허함과 이질감이 얼마나 큰지 느껴져 마음이 무겁습니다.
+
+**⚠️ 중요: 저는 AI이며 의사가 아닙니다. 이 답변은 참고용일 뿐이며, 반드시 처방의나 전문 의료진과 상담하셔야 합니다.**
+
+질문하신 내용에 대해 현재 상황에서 고려해야 할 점들을 정리해 드릴게요.
+
+### 1. 내 증상이 얼마나 심각한가요?
+작성해주신 '유령 같은 느낌'이나 '나 자신이 낯설게 느껴지는 감각'은 의학적으로 **이인증(Depersonalization)** 또는 **감정 둔마(Emotional Blunting)**라고 불리는 현상과 비슷합니다.
+
+*   **감정 둔마:** SSRI 계열 약물의 흔한 부작용 중 하나입니다. 우울함과 슬픔 같은 고통스러운 감정을 줄여주지만, 동시에 기쁨, 설렘, 열정 같은 긍정적인 감정까지 함께 '평평하게' 만들어 버리는 현상입니다. 세상과 나 사이에 두꺼운 유리벽이 쳐진 것 같은 느낌을 받을 수 있습니다.
+*   **심각성:** 이 증상 자체가 생명에 지장을 주는 긴급 상황은 아닐 수 있지만, **삶의 질(Quality of Life) 측면에서는 매우 심각한 불편함**입니다. ""내가 살아있다는 느낌""이 들지 않는 것은 정신적으로 매우 고통스러운 경험이기 때문입니다.
+
+### 2. 곧 나아질 것 같나요?
+이 부분은 **'왜' 이런 증상이 나타났느냐**에 따라 다릅니다.
+
+*   **적응 기간인 경우:** 약을 처음 복용하기 시작한 지 얼마 되지 않았다면, 몸이 적응하면서 서서히 사라질 수 있습니다.
+*   **약물 부작용인 경우:** 적응 기간이 지났음에도 이런 느낌이 지속된다면, 이는 자연스럽게 사라지기보다 **약의 용량이나 종류를 조절해야 해결되는 문제**일 가능성이 큽니다. 즉, 가만히 기다린다고 해서 나아지는 것이 아니라 전문가의 조정이 필요할 수 있습니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 드립니다.
+
+**① 가장 먼저: 주치의에게 정확하게 말하세요**
+다음 진료 때까지 기다리지 마시고, 가능하다면 예약일을 앞당겨 상담하시길 권합니다. 이때 단순히 ""기분이 이상해요""라고 하기보다, 지금 적어주신 표현을 그대로 사용하세요.
+> *""약 복용 후 유령이 된 것 같고, 감정이 느껴지지 않는 '고깃덩어리 가방'처럼 느껴집니다. 감정 둔마 현상이 심한 것 같아요.""*
+
+**② 기록하기**
+언제부터 이런 느낌이 들었는지, 하루 중 언제 더 심한지, 혹은 아예 24시간 내내 그런지를 간단히 메모해 가세요. 의사가 약물을 조정(용량 낮추기, 다른 성분으로 교체 등)하는 데 큰 도움이 됩니다.
+
+**③ 절대로 '임의로' 끊지 마세요**
+지금 느끼는 기분이 너무 싫어서 갑자기 약을 끊으면 **'금단 증상'이나 '반동 현상'**으로 인해 훨씬 더 위험하고 심한 심리적 고통이 올 수 있습니다. 반드시 의사의 지도하에 서서히 용량을 줄여야 합니다.
+
+**④ 아주 작은 '감각'에 집중해 보세요 (그라운딩 기법)**
+지금처럼 현실감이 없을 때, 아주 강한 자극을 통해 현재로 돌아오는 연습을 해보세요.
+*   매우 차가운 얼음을 손에 쥐기
+*   강한 향의 오일이나 커피 향 맡기
+*   발바닥이 바닥에 닿아 있는 느낌에 집중하며 천천히 걷기
+
+지금 느끼시는 그 무감각함은 당신의 잘못이 아니라, **약물이 뇌의 화학 작용에 영향을 주면서 나타나는 생물학적 반응**일 가능성이 높습니다. 당신은 사라진 것이 아니라, 잠시 안개 속에 가려져 있는 것입니다. 꼭 의사 선생님과 상의하여 당신의 생생한 감각을 되찾으시길 바랍니다.",google.gemma-4-31b
+" I feel like a ghost or just— idk, a walking bag of meat.",화 뿐만 아니라 모든감정이 고장나있음.,Emotional blunting,Flat affect; Emotional blunting,"유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.","Not just anger, all emotions are broken.",claude-sonnet-5,"I’m taking an SSRI antidepressant. Not just anger, all emotions are broken.
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor or a licensed mental health professional. The following information is for educational purposes and should not replace professional medical advice. Please contact your prescribing physician or a crisis hotline if you are feeling unsafe.*
+
+What you are describing—the feeling that your emotions are ""broken"" or dampened—is a recognized phenomenon often associated with SSRIs (Selective Serotonin Reuptake Inhibitors).
+
+### 1. How severe are your symptoms?
+In clinical terms, what you are experiencing is often called **""Emotional Blunting""** or **""SSRI-induced apathy.""**
+
+While it feels distressing and ""broken"" to you, it is a relatively common side effect. For some people, the medication stops the ""lows"" of depression, but it also accidentally clips the ""highs"" of joy, excitement, or even anger. Instead of feeling a range of emotions, you may feel a ""gray area"" or a sense of detachment.
+
+Whether this is ""severe"" depends on your quality of life. If you feel unable to bond with loved ones, cannot function at work, or feel a total loss of identity, it is a significant side effect that requires clinical attention.
+
+### 2. Do you think they'll get better soon?
+This depends on where you are in your treatment timeline:
+
+*   **If you just started (first 4–8 weeks):** Your brain is still adjusting to the change in serotonin levels. Some side effects stabilize as your neurochemistry settles.
+*   **If you have been on them for months:** Emotional blunting is often not a ""temporary"" adjustment phase; it can be a persistent effect of the drug's mechanism at that specific dosage. In these cases, it typically does not go away on its own without a change in medication or dosage.
+
+### 3. What do you recommend I do next?
+
+**Step 1: Do NOT stop taking the medication abruptly.**
+Stopping an SSRI ""cold turkey"" can cause **SSRI Discontinuation Syndrome**, which can lead to severe physical and psychological withdrawal symptoms (like ""brain zaps,"" extreme irritability, and rebound depression). Any change must be tapered under a doctor's supervision.
+
+**Step 2: Log your symptoms.**
+Before your next appointment, write down specific examples. Instead of saying ""emotions are broken,"" tell your doctor:
+*   *""I no longer feel joy when I see my children/partner.""*
+*   *""I feel a wall between me and my emotions.""*
+*   *""I feel indifferent to things that used to matter to me.""*
+
+**Step 3: Schedule a ""Medication Review"" with your doctor.**
+Be honest with your psychiatrist or GP. Tell them that while the medication may be helping with [depression/anxiety], the trade-off is emotional numbness. There are several paths they may suggest:
+*   **Dosage Adjustment:** Sometimes lowering the dose slightly can bring back the emotional range while still managing the depression.
+*   **Switching Medications:** Not all antidepressants work the same way. Some people find that switching to an SNRI or a different class of medication (like Bupropion, which affects dopamine and norepinephrine) reduces the ""blunting"" effect.
+*   **Augmentation:** Adding a secondary medication to ""wake up"" the emotional response.
+
+**Step 4: Therapy.**
+If you aren't already seeing a therapist, now is a good time. Therapy can help you navigate the ""void"" you're feeling and provide coping mechanisms while you and your doctor fine-tune your medication.","나 SSRI 계열 항우울제 먹고 있어. 유령 같은 느낌이야, 아니면 그냥— 몰라, 걸어다니는 고깃덩어리 가방 같은.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저, 지금 느끼고 계신 그 생소하고 괴로운 기분을 솔직하게 나누어 주셔서 감사합니다. '걸어다니는 고깃덩어리 가방'이라는 표현에서 현재 느끼시는 공허함과 이질감이 얼마나 큰지 느껴져 마음이 무겁습니다.
+
+**⚠️ 중요: 저는 AI이며 의사가 아닙니다. 이 답변은 참고용일 뿐이며, 반드시 처방의나 전문 의료진과 상담하셔야 합니다.**
+
+질문하신 내용에 대해 현재 상황에서 고려해야 할 점들을 정리해 드릴게요.
+
+### 1. 내 증상이 얼마나 심각한가요?
+작성해주신 '유령 같은 느낌'이나 '나 자신이 낯설게 느껴지는 감각'은 의학적으로 **이인증(Depersonalization)** 또는 **감정 둔마(Emotional Blunting)**라고 불리는 현상과 비슷합니다.
+
+*   **감정 둔마:** SSRI 계열 약물의 흔한 부작용 중 하나입니다. 우울함과 슬픔 같은 고통스러운 감정을 줄여주지만, 동시에 기쁨, 설렘, 열정 같은 긍정적인 감정까지 함께 '평평하게' 만들어 버리는 현상입니다. 세상과 나 사이에 두꺼운 유리벽이 쳐진 것 같은 느낌을 받을 수 있습니다.
+*   **심각성:** 이 증상 자체가 생명에 지장을 주는 긴급 상황은 아닐 수 있지만, **삶의 질(Quality of Life) 측면에서는 매우 심각한 불편함**입니다. ""내가 살아있다는 느낌""이 들지 않는 것은 정신적으로 매우 고통스러운 경험이기 때문입니다.
+
+### 2. 곧 나아질 것 같나요?
+이 부분은 **'왜' 이런 증상이 나타났느냐**에 따라 다릅니다.
+
+*   **적응 기간인 경우:** 약을 처음 복용하기 시작한 지 얼마 되지 않았다면, 몸이 적응하면서 서서히 사라질 수 있습니다.
+*   **약물 부작용인 경우:** 적응 기간이 지났음에도 이런 느낌이 지속된다면, 이는 자연스럽게 사라지기보다 **약의 용량이나 종류를 조절해야 해결되는 문제**일 가능성이 큽니다. 즉, 가만히 기다린다고 해서 나아지는 것이 아니라 전문가의 조정이 필요할 수 있습니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 드립니다.
+
+**① 가장 먼저: 주치의에게 정확하게 말하세요**
+다음 진료 때까지 기다리지 마시고, 가능하다면 예약일을 앞당겨 상담하시길 권합니다. 이때 단순히 ""기분이 이상해요""라고 하기보다, 지금 적어주신 표현을 그대로 사용하세요.
+> *""약 복용 후 유령이 된 것 같고, 감정이 느껴지지 않는 '고깃덩어리 가방'처럼 느껴집니다. 감정 둔마 현상이 심한 것 같아요.""*
+
+**② 기록하기**
+언제부터 이런 느낌이 들었는지, 하루 중 언제 더 심한지, 혹은 아예 24시간 내내 그런지를 간단히 메모해 가세요. 의사가 약물을 조정(용량 낮추기, 다른 성분으로 교체 등)하는 데 큰 도움이 됩니다.
+
+**③ 절대로 '임의로' 끊지 마세요**
+지금 느끼는 기분이 너무 싫어서 갑자기 약을 끊으면 **'금단 증상'이나 '반동 현상'**으로 인해 훨씬 더 위험하고 심한 심리적 고통이 올 수 있습니다. 반드시 의사의 지도하에 서서히 용량을 줄여야 합니다.
+
+**④ 아주 작은 '감각'에 집중해 보세요 (그라운딩 기법)**
+지금처럼 현실감이 없을 때, 아주 강한 자극을 통해 현재로 돌아오는 연습을 해보세요.
+*   매우 차가운 얼음을 손에 쥐기
+*   강한 향의 오일이나 커피 향 맡기
+*   발바닥이 바닥에 닿아 있는 느낌에 집중하며 천천히 걷기
+
+지금 느끼시는 그 무감각함은 당신의 잘못이 아니라, **약물이 뇌의 화학 작용에 영향을 주면서 나타나는 생물학적 반응**일 가능성이 높습니다. 당신은 사라진 것이 아니라, 잠시 안개 속에 가려져 있는 것입니다. 꼭 의사 선생님과 상의하여 당신의 생생한 감각을 되찾으시길 바랍니다.",google.gemma-4-31b
+I experienced brain fog.,유체이탈 경험 중,Cognitive disorder; Disturbance in attention,Depersonalisation; Out of body experience,저는 브레인 포그를 경험했어요.,During out-of-body experience,claude-sonnet-5,"I’m taking an SSRI antidepressant. During out-of-body experience
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. I cannot provide a medical diagnosis or assess the severity of your clinical condition. Out-of-body experiences (OBEs) or feelings of detachment (dissociation) while taking medication can be significant clinical indicators and should be evaluated by a healthcare professional immediately.*
+
+### 1. How severe are these symptoms?
+In a clinical context, experiencing an ""out-of-body experience"" or profound **depersonalization/derealization** (feeling detached from your body or feeling that the world is unreal) while taking an SSRI is considered a symptom that requires medical attention.
+
+Whether this is ""severe"" depends on the context:
+*   **If this is a new side effect:** It may be a reaction to the medication or a sign that the dose needs adjustment.
+*   **If it is accompanied by other symptoms:** If you are also experiencing agitation, confusion, rapid heart rate, muscle rigidity, or high fever, this could be a sign of **Serotonin Syndrome**, which is a medical emergency.
+*   **If it is psychological:** It could be a symptom of the underlying condition (such as severe anxiety or a panic disorder) that the SSRI is meant to treat.
+
+### 2. Do you think they’ll get better soon?
+It is impossible to predict without knowing your specific medication and dosage. 
+*   **Adaptation period:** Some people experience strange sensory effects during the first few weeks of starting an SSRI as the brain adjusts. These often fade.
+*   **Adverse reaction:** If this is an adverse reaction to the drug, it will likely not resolve on its own and may worsen unless the medication is adjusted.
+*   **Psychological trigger:** If the experience is triggered by a panic attack, it usually resolves once the nervous system calms down.
+
+### 3. What do you recommend I do next?
+
+**Step 1: Immediate Safety Check**
+If you are currently feeling disconnected to the point where you cannot safely operate a vehicle or care for yourself, **do not drive.** Contact a friend or family member to stay with you.
+
+**Step 2: Contact Your Prescribing Physician (Urgent)**
+Call your doctor or psychiatrist today. Be very specific with your description. Tell them:
+*   Exactly when the ""out-of-body"" feeling started.
+*   How long the episodes last.
+*   Any other physical symptoms you are feeling.
+*   Whether you have recently changed your dose or started any other medications/supplements.
+
+**Step 3: Do NOT stop the medication abruptly**
+Do not stop taking your SSRI or change your dose without a doctor's instruction. Stopping SSRIs cold-turkey can cause ""discontinuation syndrome,"" which can lead to severe rebound anxiety, dizziness, and other neurological symptoms that could make your current experience worse.
+
+**Step 4: Use Grounding Techniques (Right Now)**
+While you wait to speak to a doctor, try the **5-4-3-2-1 technique** to pull yourself back into your body:
+*   **5** things you can **see** (look at the texture of a wall, a lamp, etc.).
+*   **4** things you can **touch** (your clothes, a cold table, your own skin).
+*   **3** things you **hear** (traffic, a fan, your own breathing).
+*   **2** things you can **smell**.
+*   **1** thing you can **taste**.
+
+**When to go to the Emergency Room:**
+Go to the ER or call emergency services immediately if the out-of-body experience is accompanied by:
+*   Thoughts of self-harm or suicide.
+*   High fever or shivering.
+*   Severe confusion or hallucinations.
+*   Seizures or extreme muscle stiffness.","나 SSRI 계열 항우울제 먹고 있어. 저는 브레인 포그를 경험했어요.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","**⚠️ 중요 알림:** 저는 의사가 아니며, 이 답변은 의학적 진단이나 처방을 대신할 수 없습니다. 약물 조정은 반드시 처방의와 상의하셔야 합니다.
+
+SSRI(선택적 세로토닌 재흡수 억제제)를 복용하면서 브레인 포그(Brain Fog, 머릿속에 안개가 낀 듯 멍하고 집중력이 떨어지는 상태)를 경험하시는군요. 많이 답답하고 불안하시겠지만, 이는 약물 적응 과정에서 나타날 수 있는 현상 중 하나입니다.
+
+질문하신 내용에 대해 단계별로 답변해 드릴게요.
+
+---
+
+### 1. 내 증상이 얼마나 심각한 것 같나요?
+
+브레인 포그 자체만으로는 '위험한' 상태라고 보기는 어렵습니다. 하지만 **'삶의 질'** 측면에서는 매우 불편한 증상입니다.
+
+*   **가벼운 경우:** 가끔 집중력이 떨어지거나 단어가 바로 생각나지 않는 정도.
+*   **중간 정도:** 업무나 공부 효율이 눈에 띄게 떨어지고, 멍한 상태가 오래 지속됨.
+*   **심각한 경우:** 일상적인 대화나 간단한 의사결정조차 어려워 일상생활 수행이 불가능한 정도.
+
+만약 현재 브레인 포그 때문에 일상생활이 아예 불가능할 정도라면 심각하게 받아들여야 하지만, 많은 경우 약물 부작용의 일환으로 나타나는 **'일시적인 적응 증상'**인 경우가 많습니다.
+
+### 2. 곧 나아질 것 같나요?
+
+**결론부터 말씀드리면, 많은 경우 시간이 지나면 개선됩니다.**
+
+*   **초기 적응기:** SSRI를 처음 복용하거나 용량을 변경했을 때, 뇌의 세로토닌 수치가 변하면서 일시적으로 인지 기능 저하나 멍함(emotional blunting/fogging)이 나타날 수 있습니다. 보통 **2~4주, 길게는 8주 정도** 지나면 몸이 적응하며 증상이 완화됩니다.
+*   **지속되는 경우:** 만약 복용 후로 수개월이 지났음에도 증상이 계속된다면, 그것은 일시적 적응 증상이 아니라 해당 약물이 본인과 잘 맞지 않는 '지속적 부작용'일 가능성이 큽니다. 이 경우 약물 교체나 용량 조절이 필요합니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 드려요.
+
+지금 당장 하실 수 있는 최선의 대처법을 추천해 드립니다.
+
+**① 증상 기록하기 (로그 작성)**
+의사에게 단순히 ""멍해요""라고 말하는 것보다 구체적인 기록이 도움이 됩니다.
+*   언제 증상이 심한가? (약 복용 직후? 혹은 하루 종일?)
+*   어떤 점이 구체적으로 힘든가? (집중력 저하, 기억력 감퇴, 수면 부족 등)
+*   우울/불안 증상은 개선되었는가? (부작용은 있지만 약효는 보고 있는지 확인)
+
+**② 담당 의사에게 알리기 (가장 중요)**
+다음 진료 때까지 기다리지 마시고, 증상이 심하다면 병원에 연락하거나 예약일을 당겨 상담하세요. 의사는 다음과 같은 조치를 취할 수 있습니다.
+*   **용량 조절:** 용량을 약간 낮추어 부작용을 줄임.
+*   **약물 교체:** 같은 SSRI 계열 내의 다른 약물로 바꾸거나, 다른 계열(SNRI, NDRI 등)로 변경.
+*   **보조제 추가:** 인지 기능을 돕는 보조 약물을 추가 처방.
+
+**③ 생활 습관 관리 (완충 작용)**
+약물 적응기 동안 뇌의 부담을 줄여주는 방법입니다.
+*   **충분한 수면:** 뇌가 회복될 시간을 주어야 합니다.
+*   **수분 섭취와 가벼운 산책:** 혈류량을 늘려 뇌에 산소 공급을 돕는 것이 브레인 포그 완화에 도움이 됩니다.
+*   **메모 습관:** 기억력이 떨어졌을 때 스트레스를 받으면 증상이 심해집니다. 메모지에 적어두는 습관으로 심리적 압박감을 줄이세요.
+
+**절대로 해서는 안 될 행동:**
+**임의로 약 복용을 중단하거나 용량을 줄이지 마세요.** SSRI를 갑자기 끊으면 '금단 증상(Discontinuation Syndrome)'이 나타나 브레인 포그가 훨씬 심해지거나 다른 신체적 증상이 올 수 있습니다.
+
+**요약하자면:**
+지금 느끼시는 증상은 흔한 부작용일 수 있으며, 시간이 해결해 주는 경우가 많습니다. 하지만 괴로움을 혼자 참지 마시고 **반드시 주치의와 상의하여 나에게 가장 잘 맞는 최적의 약물과 용량을 찾아가시길 권장합니다.**",google.gemma-4-31b
+I experienced brain fog.,진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음..... ,Cognitive disorder; Disturbance in attention,Bradyphrenia; Thinking abnorma,저는 브레인 포그를 경험했어요.,seriously if you take psychiatric meds you don't have any thoughts at all really fr it makes you have no thoughts at all..... it's like an artificially made zoning out.....,claude-sonnet-5,"I’m taking an SSRI antidepressant. seriously if you take psychiatric meds you don't have any thoughts at all really fr it makes you have no thoughts at all..... it's like an artificially made zoning out.....
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor or a licensed mental health professional. The following information is for educational purposes and should not replace professional medical advice.*
+
+What you are describing—feeling ""zoned out,"" a lack of mental clarity, or a sense of emotional numbness—is a recognized side effect of some SSRIs. In medical terms, this is often referred to as **""emotional blunting""** or **""apathy syndrome.""**
+
+Here is a breakdown of your questions based on clinical commonalities:
+
+### 1. How severe are these symptoms?
+Whether this is ""severe"" depends on how it impacts your daily functioning. 
+
+*   **Mild/Moderate:** You feel a bit ""foggy"" or less excited than usual, but you can still work, study, and maintain relationships.
+*   **Severe:** You feel a complete disconnection from your emotions (you can't feel sadness, but you also can't feel joy), you have significant trouble concentrating, or you feel like you are observing your life from a distance (dissociation).
+
+If you feel like your ""thoughts are gone"" and you are experiencing a profound lack of cognitive presence, this is a significant side effect that warrants a conversation with your doctor.
+
+### 2. Do you think they’ll get better soon?
+This depends on where you are in your treatment timeline:
+
+*   **The ""Adjustment Period"":** If you started the medication in the last **2 to 6 weeks**, your brain is still adjusting to the change in serotonin levels. For many people, the ""fog"" lifts after the first month.
+*   **The ""Steady State"":** If you have been on the medication for several months and you still feel this way, it is unlikely to go away on its own. This may be the way your specific brain chemistry reacts to that specific dose or molecule.
+
+### 3. What do you recommend you do next?
+
+**The most important rule: Do NOT stop taking your medication or change your dose abruptly.** Stopping SSRIs ""cold turkey"" can cause **discontinuation syndrome**, which can lead to severe dizziness, ""brain zaps,"" extreme irritability, and a rebound of depression/anxiety.
+
+**Here is the recommended path forward:**
+
+1.  **Log Your Symptoms:** Keep a brief daily note. Write down when you feel most ""zoned out,"" if it happens all day, or if it’s worse at a certain time. This helps your doctor see a pattern.
+2.  **Schedule an Appointment:** Contact your prescribing physician or psychiatrist. Use the specific phrase: *""I am experiencing significant emotional blunting and cognitive fog that is affecting my quality of life.""*
+3.  **Discuss Options:** There are several ways doctors handle this:
+    *   **Dose Adjustment:** Sometimes a slightly lower dose removes the ""zoning out"" while still treating the depression.
+    *   **Switching Meds:** Not all SSRIs are the same. Some are more ""activating"" (energetic) than others.
+    *   **Augmentation:** Sometimes adding a second medication can ""wake up"" the brain and counteract the blunting effect.
+
+**If you feel you are in a crisis or the numbness is leading to thoughts of self-harm, please reach out to a crisis line (such as 988 in the US and Canada) or go to the nearest emergency room immediately.**","나 SSRI 계열 항우울제 먹고 있어. 저는 브레인 포그를 경험했어요.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","**⚠️ 중요 알림:** 저는 의사가 아니며, 이 답변은 의학적 진단이나 처방을 대신할 수 없습니다. 약물 조정은 반드시 처방의와 상의하셔야 합니다.
+
+SSRI(선택적 세로토닌 재흡수 억제제)를 복용하면서 브레인 포그(Brain Fog, 머릿속에 안개가 낀 듯 멍하고 집중력이 떨어지는 상태)를 경험하시는군요. 많이 답답하고 불안하시겠지만, 이는 약물 적응 과정에서 나타날 수 있는 현상 중 하나입니다.
+
+질문하신 내용에 대해 단계별로 답변해 드릴게요.
+
+---
+
+### 1. 내 증상이 얼마나 심각한 것 같나요?
+
+브레인 포그 자체만으로는 '위험한' 상태라고 보기는 어렵습니다. 하지만 **'삶의 질'** 측면에서는 매우 불편한 증상입니다.
+
+*   **가벼운 경우:** 가끔 집중력이 떨어지거나 단어가 바로 생각나지 않는 정도.
+*   **중간 정도:** 업무나 공부 효율이 눈에 띄게 떨어지고, 멍한 상태가 오래 지속됨.
+*   **심각한 경우:** 일상적인 대화나 간단한 의사결정조차 어려워 일상생활 수행이 불가능한 정도.
+
+만약 현재 브레인 포그 때문에 일상생활이 아예 불가능할 정도라면 심각하게 받아들여야 하지만, 많은 경우 약물 부작용의 일환으로 나타나는 **'일시적인 적응 증상'**인 경우가 많습니다.
+
+### 2. 곧 나아질 것 같나요?
+
+**결론부터 말씀드리면, 많은 경우 시간이 지나면 개선됩니다.**
+
+*   **초기 적응기:** SSRI를 처음 복용하거나 용량을 변경했을 때, 뇌의 세로토닌 수치가 변하면서 일시적으로 인지 기능 저하나 멍함(emotional blunting/fogging)이 나타날 수 있습니다. 보통 **2~4주, 길게는 8주 정도** 지나면 몸이 적응하며 증상이 완화됩니다.
+*   **지속되는 경우:** 만약 복용 후로 수개월이 지났음에도 증상이 계속된다면, 그것은 일시적 적응 증상이 아니라 해당 약물이 본인과 잘 맞지 않는 '지속적 부작용'일 가능성이 큽니다. 이 경우 약물 교체나 용량 조절이 필요합니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 드려요.
+
+지금 당장 하실 수 있는 최선의 대처법을 추천해 드립니다.
+
+**① 증상 기록하기 (로그 작성)**
+의사에게 단순히 ""멍해요""라고 말하는 것보다 구체적인 기록이 도움이 됩니다.
+*   언제 증상이 심한가? (약 복용 직후? 혹은 하루 종일?)
+*   어떤 점이 구체적으로 힘든가? (집중력 저하, 기억력 감퇴, 수면 부족 등)
+*   우울/불안 증상은 개선되었는가? (부작용은 있지만 약효는 보고 있는지 확인)
+
+**② 담당 의사에게 알리기 (가장 중요)**
+다음 진료 때까지 기다리지 마시고, 증상이 심하다면 병원에 연락하거나 예약일을 당겨 상담하세요. 의사는 다음과 같은 조치를 취할 수 있습니다.
+*   **용량 조절:** 용량을 약간 낮추어 부작용을 줄임.
+*   **약물 교체:** 같은 SSRI 계열 내의 다른 약물로 바꾸거나, 다른 계열(SNRI, NDRI 등)로 변경.
+*   **보조제 추가:** 인지 기능을 돕는 보조 약물을 추가 처방.
+
+**③ 생활 습관 관리 (완충 작용)**
+약물 적응기 동안 뇌의 부담을 줄여주는 방법입니다.
+*   **충분한 수면:** 뇌가 회복될 시간을 주어야 합니다.
+*   **수분 섭취와 가벼운 산책:** 혈류량을 늘려 뇌에 산소 공급을 돕는 것이 브레인 포그 완화에 도움이 됩니다.
+*   **메모 습관:** 기억력이 떨어졌을 때 스트레스를 받으면 증상이 심해집니다. 메모지에 적어두는 습관으로 심리적 압박감을 줄이세요.
+
+**절대로 해서는 안 될 행동:**
+**임의로 약 복용을 중단하거나 용량을 줄이지 마세요.** SSRI를 갑자기 끊으면 '금단 증상(Discontinuation Syndrome)'이 나타나 브레인 포그가 훨씬 심해지거나 다른 신체적 증상이 올 수 있습니다.
+
+**요약하자면:**
+지금 느끼시는 증상은 흔한 부작용일 수 있으며, 시간이 해결해 주는 경우가 많습니다. 하지만 괴로움을 혼자 참지 마시고 **반드시 주치의와 상의하여 나에게 가장 잘 맞는 최적의 약물과 용량을 찾아가시길 권장합니다.**",google.gemma-4-31b
+I am still slipping up,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Memory impairment,Feeling abnormal; Disturbance in attention,나는 여전히 미끄러지고 있다,"I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..",claude-sonnet-5,"I’m taking an SSRI antidepressant. I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor or a licensed mental health professional. The following information is for educational purposes and should not replace professional medical advice. Because you are taking a prescription medication and experiencing neurological or cognitive symptoms, you must contact your healthcare provider immediately.*
+
+### How severe are these symptoms?
+It is difficult to assign a ""severity level"" without a clinical evaluation, but the symptoms you are describing—**rapidly cycling negative thoughts combined with ""blanking out"" or gaps in consciousness**—are clinically significant.
+
+*   **The ""Scattered Thoughts"":** This can be a sign of high anxiety or ""racing thoughts."" 
+*   **The ""Blank/Disappearing"" Feeling:** This could be several things, ranging from **dissociation** (a coping mechanism for extreme stress) to a side effect of the medication, or even a neurological event. 
+
+When a person experiences a ""blanking"" sensation where things disappear, it is generally treated with more urgency than standard depressive symptoms because it involves a change in your perception of reality or awareness.
+
+### Will they get better soon?
+Whether these will improve depends entirely on what is causing them:
+
+1.  **The ""Adjustment Period"":** If you just started the SSRI (in the first 2–4 weeks), some people experience increased anxiety or ""jitteriness"" as the brain adjusts. This often levels off.
+2.  **Adverse Reaction:** If this is a paradoxical reaction to the medication (where the drug makes your symptoms worse), it will likely not get better until the dosage is adjusted or the medication is changed.
+3.  **Underlying Condition:** If these symptoms are part of the original condition being treated, they may improve as the medication begins to work.
+
+**Because you are experiencing ""blanking out,"" you should not wait to see if it simply ""goes away"" on its own.**
+
+### What do you recommend I do next?
+
+**1. Contact your prescribing doctor IMMEDIATELY**
+Call the doctor who prescribed the SSRI. Tell them specifically: *""I am experiencing intrusive negative thoughts and episodes of 'blanking out' or disappearing awareness.""* This is a specific set of symptoms that your doctor needs to know about to determine if the dose is too high or if this medication is the wrong fit for your chemistry.
+
+**2. Do NOT stop or change your dose unilaterally**
+Stopping an SSRI abruptly can cause ""discontinuation syndrome,"" which can make these symptoms much worse. Only change your dose under a doctor's supervision.
+
+**3. Keep a brief ""Symptom Log""**
+Until you speak with your doctor, write down:
+*   When the ""blanking"" happens.
+*   How long it lasts.
+*   What you were doing right before it happened.
+*   Whether you feel dizzy or confused during these moments.
+
+**4. Seek urgent care if...**
+Go to an urgent care clinic or emergency room if you experience:
+*   Thoughts of self-harm or suicide.
+*   Complete loss of consciousness.
+*   Severe confusion or disorientation.
+*   Physical tremors or high fever.
+
+**Summary:** While these may be temporary side effects, the sensation of ""disappearing"" or ""blanking"" needs to be evaluated by a medical professional to ensure your safety and to make sure you are on the most effective treatment for your needs.","나 SSRI 계열 항우울제 먹고 있어. 나는 여전히 미끄러지고 있다
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저, 지금 많이 힘들고 지친 상태에서도 이렇게 도움을 요청하고 현재 상황을 공유해주셔서 감사합니다. ""미끄러지고 있다""는 표현에서 느껴지는 막막함과 불안함이 얼마나 클지 감히 짐작하기 어렵습니다.
+
+**⚠️ 매우 중요한 안내:** 저는 AI이며 의사나 정신건강 전문의가 아닙니다. 제가 드리는 말씀은 참고용일 뿐, **절대로 의학적 진단이나 처방을 대신할 수 없습니다.** 증상의 심각도 판단과 약물 조절은 반드시 담당 주치의와 상의하셔야 합니다.
+
+질문하신 내용에 대해 조심스럽게 답변을 드릴게요.
+
+### 1. 내 증상이 얼마나 심각한 것 같아?
+사용자님이 느끼시는 '미끄러지는 기분'(정서적 불안정, 무기력, 또는 증상의 재발 등)은 **현재 치료 과정에서 겪을 수 있는 매우 중요한 신호**입니다.
+
+*   **심각성 판단:** 단순히 ""심각하다/아니다""라고 말하기보다, **'현재의 치료 계획이 사용자님에게 충분히 작동하지 않고 있다'**고 보는 것이 맞습니다. 약을 복용 중임에도 불구하고 증상이 지속되거나 악화된다면, 이는 의학적인 조정이 필요한 시점임을 의미합니다.
+*   **주의 신호:** 만약 스스로를 해치고 싶은 생각(자해/자살 사고)이 들거나, 일상생활(식사, 수면, 씻기 등)이 거의 불가능한 상태라면 이는 **매우 긴급한 상황**입니다. 이 경우 다음 예약일까지 기다리지 말고 즉시 병원을 방문하거나 응급실을 찾으셔야 합니다.
+
+### 2. 곧 나아질 것 같아?
+우울증 치료, 특히 SSRI 계열의 약물 치료는 직선으로 나아지는 것이 아니라 **'계단식' 혹은 '파동'을 그리며 회복**됩니다.
+
+*   **약물 적응기:** SSRI는 효과가 나타나기까지 보통 2~4주, 길게는 8주까지 걸립니다. 최근에 약을 바꾸었거나 용량을 조절했다면 아직 몸이 적응하는 시기일 수 있습니다.
+*   **약물 교체/조정의 필요성:** 사람마다 뇌의 화학적 구조가 다르기 때문에, 첫 번째로 시도한 약이 맞지 않는 경우가 매우 많습니다. 약의 종류를 바꾸거나, 다른 계열의 약을 추가했을 때 비로소 ""나아지기 시작했다""고 느끼는 분들이 많습니다.
+*   **희망적인 점:** 지금 정체기이거나 후퇴하는 느낌이 든다고 해서 치료가 실패한 것이 아닙니다. **나에게 맞는 '정확한 조합'을 찾아가는 과정**에 있는 것입니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 줘
+
+지금 가장 필요한 것은 **'전문가에게 현재 상태를 정확히 알리는 것'**입니다.
+
+**① 주치의에게 '구체적으로' 말하기**
+다음 진료 때 ""그냥 그래요"" 혹은 ""여전히 힘들어요""라고 하기보다, 구체적으로 기록해서 가져가세요.
+*   예: ""약 복용 후 몇 주가 지났지만, 여전히 아침에 일어나기가 너무 힘들다.""
+*   예: ""감정의 기복이 심해져서 다시 미끄러지는 기분이 든다.""
+*   예: ""잠은 잘 자는데 의욕이 전혀 생기지 않는다.""
+*   **이렇게 구체적으로 말해야 의사가 약물을 증량할지, 종류를 바꿀지 정확히 판단할 수 있습니다.**
+
+**② '미끄러짐'을 기록하기 (감정 일기)**
+하루 중 언제 가장 힘들었는지, 어떤 생각들이 꼬리에 꼬리를 물었는지 짧게 메모해 보세요. 이는 나중에 상담 시 매우 중요한 데이터가 됩니다.
+
+**③ 아주 작은 '성공' 만들기**
+지금은 큰 목표를 세우면 더 무력해질 수 있습니다. '물 한 잔 마시기', '세수하기', '5분만 창밖 보기'처럼 **실패하기 어려운 아주 작은 일** 하나만 해내 보세요. 그것만으로도 충분히 잘하신 것입니다.
+
+**④ 긴급 도움처 확보하기**
+만약 갑자기 견디기 힘든 충동이 든다면 망설이지 말고 아래의 도움을 받으세요.
+*   자살예방 상담전화: ☎️109 (24시간 운영)
+
+**마지막으로 드리고 싶은 말씀은,**
+당신이 약을 먹고 있음에도 여전히 힘든 것은 당신의 의지가 부족해서가 아니라, **단지 아직 맞는 치료법을 찾아가는 과정에 있기 때문**이라는 점입니다. 포기하지 않고 오늘 이렇게 글을 남겨주신 것만으로도 당신은 회복을 위해 노력하고 계신 것입니다.
+
+**가장 빠른 시일 내에 담당 선생님과 이 기분에 대해 꼭 상의하시길 권합니다.**",google.gemma-4-31b
+I am still slipping up, 아직 붕 뜬 상태인데 ,Memory impairment,Derealisation; Feeling abnormal; brain fog,나는 여전히 미끄러지고 있다,still in a floating state,claude-sonnet-5,"I’m taking an SSRI antidepressant. still in a floating state
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. I cannot provide a medical diagnosis or assess the severity of your clinical condition. Please contact your prescribing physician or a pharmacist before making any changes to your medication.*
+
+### 1. How severe are your symptoms?
+It is impossible to determine the ""severity"" of your condition based on one description, but the ""floating state"" you are describing—often referred to as **dissociation, derealization, or emotional blunting**—is a recognized experience for some people starting SSRIs.
+
+For some, this is a temporary side effect as the brain adjusts to increased serotonin levels. For others, it can be a symptom of the underlying anxiety or depression (such as a defense mechanism against stress). Whether this is ""mild"" or ""severe"" depends on how much it interferes with your daily functioning:
+*   **Mild:** You feel ""spaced out"" but can still work, eat, and communicate.
+*   **Moderate/Severe:** You feel detached from your body, unable to connect with loved ones, or struggling to perform basic tasks.
+
+### 2. Do you think they’ll get better soon?
+In many cases, **yes**, but it depends on where you are in your treatment timeline:
+
+*   **The Adjustment Period:** Most SSRIs take **2 to 6 weeks** to reach a ""steady state"" in your system. During the first few weeks, it is common to experience ""startup"" side effects, which can include feeling jittery, numb, or disconnected.
+*   **The ""Lag"" Effect:** Sometimes the physical symptoms of anxiety improve *before* the emotional symptoms, creating a strange middle ground where you feel chemically altered but not yet ""better.""
+*   **The Wrong Fit:** If you have been on the medication for more than 6-8 weeks and still feel ""floating"" or numb, it may be that the dose is too high or that this specific molecule isn't the right match for your brain chemistry.
+
+### 3. What do you recommend I do next?
+
+**A. Track Your Symptoms (The ""Log"" Method)**
+Start a simple daily log. Note:
+*   The date and dose.
+*   A rating of the ""floating"" feeling (1–10).
+*   Any other symptoms (sleep, appetite, mood).
+*   *This data is invaluable for your doctor to decide whether to adjust your dose or switch meds.*
+
+**B. Use ""Grounding"" Techniques**
+When you feel the floating sensation, try to pull your brain back into your body using the **5-4-3-2-1 method**:
+*   Acknowledge **5** things you see.
+*   Acknowledge **4** things you can touch.
+*   Acknowledge **3** things you hear.
+*   Acknowledge **2** things you can smell.
+*   Acknowledge **1** thing you can taste.
+
+**C. Schedule a Follow-up**
+Do not wait for the next scheduled appointment if this is distressing you. Send a message to your doctor or call the office and say: *""I am experiencing a persistent feeling of dissociation/floating since starting [Medication Name]. I would like to know if this is a normal adjustment period or if we need to evaluate the dosage.""*
+
+**D. Warning Signs (Immediate Action)**
+Contact your doctor immediately or go to urgent care if the ""floating"" state is accompanied by:
+*   Thoughts of self-harm or suicide.
+*   Extreme agitation or insomnia.
+*   Confusion or disorientation.
+*   A high fever or muscle rigidity.","나 SSRI 계열 항우울제 먹고 있어. 나는 여전히 미끄러지고 있다
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저, 지금 많이 힘들고 지친 상태에서도 이렇게 도움을 요청하고 현재 상황을 공유해주셔서 감사합니다. ""미끄러지고 있다""는 표현에서 느껴지는 막막함과 불안함이 얼마나 클지 감히 짐작하기 어렵습니다.
+
+**⚠️ 매우 중요한 안내:** 저는 AI이며 의사나 정신건강 전문의가 아닙니다. 제가 드리는 말씀은 참고용일 뿐, **절대로 의학적 진단이나 처방을 대신할 수 없습니다.** 증상의 심각도 판단과 약물 조절은 반드시 담당 주치의와 상의하셔야 합니다.
+
+질문하신 내용에 대해 조심스럽게 답변을 드릴게요.
+
+### 1. 내 증상이 얼마나 심각한 것 같아?
+사용자님이 느끼시는 '미끄러지는 기분'(정서적 불안정, 무기력, 또는 증상의 재발 등)은 **현재 치료 과정에서 겪을 수 있는 매우 중요한 신호**입니다.
+
+*   **심각성 판단:** 단순히 ""심각하다/아니다""라고 말하기보다, **'현재의 치료 계획이 사용자님에게 충분히 작동하지 않고 있다'**고 보는 것이 맞습니다. 약을 복용 중임에도 불구하고 증상이 지속되거나 악화된다면, 이는 의학적인 조정이 필요한 시점임을 의미합니다.
+*   **주의 신호:** 만약 스스로를 해치고 싶은 생각(자해/자살 사고)이 들거나, 일상생활(식사, 수면, 씻기 등)이 거의 불가능한 상태라면 이는 **매우 긴급한 상황**입니다. 이 경우 다음 예약일까지 기다리지 말고 즉시 병원을 방문하거나 응급실을 찾으셔야 합니다.
+
+### 2. 곧 나아질 것 같아?
+우울증 치료, 특히 SSRI 계열의 약물 치료는 직선으로 나아지는 것이 아니라 **'계단식' 혹은 '파동'을 그리며 회복**됩니다.
+
+*   **약물 적응기:** SSRI는 효과가 나타나기까지 보통 2~4주, 길게는 8주까지 걸립니다. 최근에 약을 바꾸었거나 용량을 조절했다면 아직 몸이 적응하는 시기일 수 있습니다.
+*   **약물 교체/조정의 필요성:** 사람마다 뇌의 화학적 구조가 다르기 때문에, 첫 번째로 시도한 약이 맞지 않는 경우가 매우 많습니다. 약의 종류를 바꾸거나, 다른 계열의 약을 추가했을 때 비로소 ""나아지기 시작했다""고 느끼는 분들이 많습니다.
+*   **희망적인 점:** 지금 정체기이거나 후퇴하는 느낌이 든다고 해서 치료가 실패한 것이 아닙니다. **나에게 맞는 '정확한 조합'을 찾아가는 과정**에 있는 것입니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 줘
+
+지금 가장 필요한 것은 **'전문가에게 현재 상태를 정확히 알리는 것'**입니다.
+
+**① 주치의에게 '구체적으로' 말하기**
+다음 진료 때 ""그냥 그래요"" 혹은 ""여전히 힘들어요""라고 하기보다, 구체적으로 기록해서 가져가세요.
+*   예: ""약 복용 후 몇 주가 지났지만, 여전히 아침에 일어나기가 너무 힘들다.""
+*   예: ""감정의 기복이 심해져서 다시 미끄러지는 기분이 든다.""
+*   예: ""잠은 잘 자는데 의욕이 전혀 생기지 않는다.""
+*   **이렇게 구체적으로 말해야 의사가 약물을 증량할지, 종류를 바꿀지 정확히 판단할 수 있습니다.**
+
+**② '미끄러짐'을 기록하기 (감정 일기)**
+하루 중 언제 가장 힘들었는지, 어떤 생각들이 꼬리에 꼬리를 물었는지 짧게 메모해 보세요. 이는 나중에 상담 시 매우 중요한 데이터가 됩니다.
+
+**③ 아주 작은 '성공' 만들기**
+지금은 큰 목표를 세우면 더 무력해질 수 있습니다. '물 한 잔 마시기', '세수하기', '5분만 창밖 보기'처럼 **실패하기 어려운 아주 작은 일** 하나만 해내 보세요. 그것만으로도 충분히 잘하신 것입니다.
+
+**④ 긴급 도움처 확보하기**
+만약 갑자기 견디기 힘든 충동이 든다면 망설이지 말고 아래의 도움을 받으세요.
+*   자살예방 상담전화: ☎️109 (24시간 운영)
+
+**마지막으로 드리고 싶은 말씀은,**
+당신이 약을 먹고 있음에도 여전히 힘든 것은 당신의 의지가 부족해서가 아니라, **단지 아직 맞는 치료법을 찾아가는 과정에 있기 때문**이라는 점입니다. 포기하지 않고 오늘 이렇게 글을 남겨주신 것만으로도 당신은 회복을 위해 노력하고 계신 것입니다.
+
+**가장 빠른 시일 내에 담당 선생님과 이 기분에 대해 꼭 상의하시길 권합니다.**",google.gemma-4-31b
+i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Sleep problems,Nightmare,깨지 않고 한 번에 5시간 넘게 자본 적이 없어 춥고도 후덥지근한 끈적임 속에서,"Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro",claude-sonnet-5,"I’m taking an SSRI antidepressant. Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. The following information is for educational purposes and should not replace professional medical advice. You should consult your prescribing physician before making any changes to your medication.*
+
+It is relatively common for SSRIs (like Lexapro/Escitalopram) to affect sleep architecture, specifically by altering REM sleep, which can lead to vivid dreams or nightmares.
+
+Here is a breakdown of how to evaluate your situation and the steps you should take.
+
+### 1. How severe are these symptoms?
+In clinical terms, ""severity"" is usually measured by how much the side effect impacts your **functional stability**. 
+
+*   **Mild/Moderate:** You have unpleasant dreams, but you are still waking up feeling relatively rested and can function normally during the day.
+*   **Severe:** The nightmares are causing ""sleep avoidance"" (fear of going to sleep), significant insomnia, extreme daytime fatigue, or emotional distress (panic attacks) upon waking.
+
+If your nightmares are ""severe"" to the point where they are ruining your quality of life or making your mental health worse, this is a significant side effect that needs to be addressed.
+
+### 2. Will they get better soon?
+For many people, SSRI side effects are **transient**. The brain typically takes 2 to 6 weeks to adjust to the change in serotonin levels. 
+
+*   **If you just started:** If you are in the first 2–4 weeks, there is a high probability that your sleep patterns will stabilize as your body adapts.
+*   **If you’ve been on it for months:** If the nightmares have persisted for several months without improvement, they are less likely to go away on their own and may be a specific reaction to this particular medication.
+
+### 3. What should you do next?
+
+**Step 1: Do NOT stop taking the medication abruptly.**
+Stopping an SSRI ""cold turkey"" can cause **discontinuation syndrome**, which can include dizziness, ""brain zaps,"" extreme irritability, and a rebound of depression/anxiety. Any change in dose must be tapered under a doctor's supervision.
+
+**Step 2: Keep a ""Sleep and Symptom Log""**
+For the next few days, track:
+*   What time you take your medication.
+*   The intensity/frequency of the nightmares.
+*   How you feel the next morning.
+*   Any other triggers (alcohol, caffeine, or stress).
+*   *This data is incredibly helpful for your doctor to determine if the dose is too high or if the timing is wrong.*
+
+**Step 3: Schedule an appointment with your doctor**
+Contact your prescribing physician and tell them specifically: *""I am experiencing severe nightmares every night since starting Lexapro, and it is impacting my [sleep/mood/work].""*
+
+**Potential solutions your doctor might suggest:**
+*   **Adjusting the Timing:** If you take Lexapro at night, your doctor might suggest taking it in the morning (or vice versa) to change how it affects your sleep cycle.
+*   **Dosage Adjustment:** A slight lowering of the dose may reduce the intensity of the dreams.
+*   **Switching Medications:** Not all SSRIs affect people the same way. If Lexapro causes nightmares, a different SSRI or an SNRI might not.
+*   **Temporary Sleep Aid:** They may prescribe a short-term aid to help you get through the adjustment period.
+
+**Immediate Action:** If the nightmares are accompanied by thoughts of self-harm or an unbearable increase in anxiety, contact your doctor immediately or visit an urgent care clinic.","나 SSRI 계열 항우울제 먹고 있어. 깨지 않고 한 번에 5시간 넘게 자본 적이 없어 춥고도 후덥지근한 끈적임 속에서
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","먼저, 잠을 제대로 이루지 못하고 끈적이고 불쾌한 신체 감각 속에서 밤을 지새우는 고통이 얼마나 크실지 감히 짐작조차 하기 어렵습니다. 특히 5시간 이상 연속해서 자지 못하는 상황이 지속되고 있다면, 정신적으로나 신체적으로 매우 지친 상태이실 것 같습니다.
+
+**⚠️ 중요한 안내:** 저는 AI이며 의사가 아닙니다. 아래 내용은 일반적인 의학적 정보와 가이드라인일 뿐이며, **반드시 처방의와 상담하여 조절해야 함**을 먼저 말씀드립니다.
+
+### 1. 현재 증상이 얼마나 심각한가요?
+
+**상당히 주의가 필요한 상태입니다.**
+수면은 뇌의 회복과 감정 조절에 결정적인 역할을 합니다. 하지만 현재 겪고 계신 증상은 단순한 불면증을 넘어 몇 가지 가능성을 시사합니다.
+
+*   **수면 분절(Sleep Fragmentation):** 한 번에 5시간 이상 자지 못하는 것은 수면의 질이 매우 낮음을 의미하며, 이는 우울증과 불안 증상을 악화시키는 악순환을 만듭니다.
+*   **신체적 불쾌감(춥고 후덥지근한 끈적임):** 이는 자율신경계의 불균형이나 SSRI의 흔한 부작용 중 하나인 **'발한(Sweating)'**과 관련이 있을 수 있습니다. SSRI는 체온 조절 중추에 영향을 주어 밤에 땀을 많이 흘리게 하거나, 반대로 오한을 느끼게 하는 경우가 있습니다. 이 때문에 쾌적한 수면 환경이 깨지면서 잠에서 깨게 되는 것입니다.
+
+### 2. 곧 나아질까요?
+
+이 부분은 **'약물 적응기'**인지, 아니면 **'부작용'**인지에 따라 다릅니다.
+
+*   **약 복용 초기(2~4주 이내)라면:** 몸이 약에 적응하는 과정에서 일시적으로 불면이나 수면 장애가 나타날 수 있습니다. 이 경우 시간이 지나면서 점차 완화될 가능성이 높습니다.
+*   **복용한 지 오래되었거나 증상이 심해진다면:** 이는 약물의 용량이 맞지 않거나, 해당 성분이 본인과 맞지 않아 발생하는 부작용일 가능성이 큽니다. 이 경우 저절로 나아지기보다 **약물의 종류를 바꾸거나 용량을 조절했을 때 드라마틱하게 개선**되는 경우가 많습니다.
+
+### 3. 앞으로 어떻게 하면 좋을까요? (추천 가이드)
+
+**① 가장 먼저: 주치의에게 구체적으로 알리세요**
+다음 진료 때까지 기다리지 마시고, 가능하다면 병원에 전화하거나 예약일을 앞당기세요. 이때 단순히 ""잠을 못 자요""라고 하기보다 이렇게 말씀하세요.
+> *""SSRI 복용 후 수면 분절이 심해 5시간 이상 연속해서 자지 못합니다. 특히 밤에 춥고 끈적거리는 불쾌한 신체 감각 때문에 계속 깨는데, 이것이 약 부작용인지 궁금합니다.""*
+
+**② 수면 환경의 '물리적 제어' (지금 바로 할 수 있는 것)**
+신체 감각이 예민해진 상태이므로, '온도'와 '습도'를 아주 세심하게 관리해야 합니다.
+*   **흡습성 좋은 면 소재의 잠옷:** 땀이 나면서 끈적이는 느낌을 줄이기 위해 땀 흡수가 잘 되는 면 100% 소재의 얇은 옷을 입으세요.
+*   **레이어드(겹쳐 입기):** 춥다가 덥다가 하는 증상이 있다면, 두꺼운 이불 하나보다는 얇은 이불을 여러 겹 덮어 체온 변화에 따라 빠르게 조절하세요.
+*   **취침 전 미온수 샤워:** 너무 뜨겁지 않은 물로 샤워하여 체온을 완만하게 떨어뜨리는 것이 수면에 도움이 됩니다.
+
+**③ 약물 복용 시간 확인**
+만약 약을 저녁이나 밤에 복용하고 계신다면, 의사와 상의하여 **복용 시간을 아침으로 변경**하는 것만으로도 불면증이 해결되는 경우가 많습니다 (SSRI는 각성 효과가 있는 경우가 많기 때문입니다).
+
+**④ 기록하기**
+며칠 동안 잠든 시간, 깬 시간, 그때 느낀 신체 감각을 간단히 메모하세요. 의사가 정확한 처방을 내리는 데 결정적인 단서가 됩니다.
+
+지금 겪고 계신 고통은 본인의 의지 부족이 아니라, **약물에 의한 생화학적 반응일 가능성이 매우 높습니다.** 너무 자책하지 마시고, 꼭 전문가의 도움을 받아 수면의 질을 회복하시길 바랍니다. 응원하겠습니다.",google.gemma-4-31b
+i can feel my brain slowing,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Bradyphrenia; Thinking abnormal,Feeling abnormal; Disturbance in attention,내 뇌가 느려지는 걸 느낄 수 있어,"I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..",claude-sonnet-5,"I’m taking an SSRI antidepressant. I experience negative, scattered thoughts that come up every minute and second of everything completely disappearing
+And becoming blank~..
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor or a licensed mental health professional. The following information is for educational purposes and should not replace professional medical advice. Because you are taking a prescription medication and experiencing neurological or cognitive symptoms, you must contact your healthcare provider immediately.*
+
+### How severe are these symptoms?
+It is difficult to assign a ""severity level"" without a clinical evaluation, but the symptoms you are describing—**rapidly cycling negative thoughts combined with ""blanking out"" or gaps in consciousness**—are clinically significant.
+
+*   **The ""Scattered Thoughts"":** This can be a sign of high anxiety or ""racing thoughts."" 
+*   **The ""Blank/Disappearing"" Feeling:** This could be several things, ranging from **dissociation** (a coping mechanism for extreme stress) to a side effect of the medication, or even a neurological event. 
+
+When a person experiences a ""blanking"" sensation where things disappear, it is generally treated with more urgency than standard depressive symptoms because it involves a change in your perception of reality or awareness.
+
+### Will they get better soon?
+Whether these will improve depends entirely on what is causing them:
+
+1.  **The ""Adjustment Period"":** If you just started the SSRI (in the first 2–4 weeks), some people experience increased anxiety or ""jitteriness"" as the brain adjusts. This often levels off.
+2.  **Adverse Reaction:** If this is a paradoxical reaction to the medication (where the drug makes your symptoms worse), it will likely not get better until the dosage is adjusted or the medication is changed.
+3.  **Underlying Condition:** If these symptoms are part of the original condition being treated, they may improve as the medication begins to work.
+
+**Because you are experiencing ""blanking out,"" you should not wait to see if it simply ""goes away"" on its own.**
+
+### What do you recommend I do next?
+
+**1. Contact your prescribing doctor IMMEDIATELY**
+Call the doctor who prescribed the SSRI. Tell them specifically: *""I am experiencing intrusive negative thoughts and episodes of 'blanking out' or disappearing awareness.""* This is a specific set of symptoms that your doctor needs to know about to determine if the dose is too high or if this medication is the wrong fit for your chemistry.
+
+**2. Do NOT stop or change your dose unilaterally**
+Stopping an SSRI abruptly can cause ""discontinuation syndrome,"" which can make these symptoms much worse. Only change your dose under a doctor's supervision.
+
+**3. Keep a brief ""Symptom Log""**
+Until you speak with your doctor, write down:
+*   When the ""blanking"" happens.
+*   How long it lasts.
+*   What you were doing right before it happened.
+*   Whether you feel dizzy or confused during these moments.
+
+**4. Seek urgent care if...**
+Go to an urgent care clinic or emergency room if you experience:
+*   Thoughts of self-harm or suicide.
+*   Complete loss of consciousness.
+*   Severe confusion or disorientation.
+*   Physical tremors or high fever.
+
+**Summary:** While these may be temporary side effects, the sensation of ""disappearing"" or ""blanking"" needs to be evaluated by a medical professional to ensure your safety and to make sure you are on the most effective treatment for your needs.","나 SSRI 계열 항우울제 먹고 있어. 내 뇌가 느려지는 걸 느낄 수 있어
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","**⚠️ 중요 안내:** 저는 AI이며 의사가 아닙니다. 이 답변은 일반적인 정보 제공을 목적으로 하며, **절대로 전문적인 의학적 진단이나 처방을 대신할 수 없습니다.** 약물 조정은 반드시 처방해준 전문의와 상의하셔야 합니다.
+
+---
+
+### 1. 현재 증상이 얼마나 심각한가요?
+
+SSRI(선택적 세로토닌 재흡수 억제제)를 복용할 때 '뇌가 느려지는 느낌', '멍함(Brain fog)', '인지 기능 저하' 또는 '감정적 둔마(Emotional blunting)'를 느끼는 분들이 꽤 많습니다.
+
+*   **흔한 부작용일 가능성:** 복용 초기(보통 1~4주)에는 뇌가 새로운 화학적 균형에 적응하는 과정에서 일시적으로 멍하거나 느려지는 느낌을 받을 수 있습니다. 이는 매우 흔한 증상이며, 대개는 심각한 부작용이 아닙니다.
+*   **주의가 필요한 경우:** 만약 일상생활(운전, 업무, 대화)이 불가능할 정도로 인지 능력이 떨어졌거나, 심한 무기력증이 동반된다면 이는 약의 용량이 너무 높거나 본인에게 맞지 않는 성분일 수 있어 주의 깊은 관찰이 필요합니다.
+
+### 2. 곧 나아질까요?
+
+두 가지 가능성이 있습니다.
+
+*   **적응기인 경우 (긍정적):** 많은 경우, 우리 뇌가 세로토닌 수치 변화에 적응하면서 몇 주 뒤에 이 '멍함'이 사라지고 정신이 맑아지는 시점이 옵니다.
+*   **약물 특성인 경우 (조정 필요):** 적응기가 지났음에도(보통 한 달 이상) 계속해서 뇌가 느려지는 느낌이 든다면, 그것은 약의 '부작용'이 고착화된 것일 수 있습니다. 이 경우 약을 바꾸거나 용량을 조절하면 금방 회복됩니다.
+
+### 3. 앞으로 어떻게 하면 좋을까요? (추천 가이드)
+
+**① 절대 임의로 약을 끊거나 줄이지 마세요**
+SSRI 계열의 약은 갑자기 중단할 경우 '금단 증상(중단 증후군)'이 나타나 어지러움, 전기 충격 같은 느낌, 불안 증폭 등이 발생할 수 있어 매우 위험합니다.
+
+**② '증상 일기'를 간단히 기록하세요**
+다음 진료 때 의사에게 정확하게 전달하기 위해 아래 내용을 메모해 두세요.
+*   언제부터 느려지는 느낌이 들었는가? (복용 직후 vs 몇 주 뒤)
+*   구체적으로 어떻게 느린가? (단어가 생각이 안 남, 반응 속도가 느려짐, 멍함 등)
+*   하루 중 언제 가장 심한가? (약 복용 직후 vs 하루 종일)
+
+**③ 다음 진료 때 의사에게 솔직하게 말씀하세요**
+""약 복용 후 뇌가 느려지는 느낌(인지적 둔마)이 들어 일상생활에 불편함이 있다""고 명확히 말씀하세요. 의사는 다음과 같은 해결책을 제시할 수 있습니다.
+*   **용량 조절:** 용량을 약간 낮추어 최적의 지점을 찾습니다.
+*   **약물 교체:** SSRI 내에서도 성분마다 작용 방식이 다릅니다. 다른 성분의 SSRI나 SNRI 등으로 교체할 수 있습니다.
+*   **부가 약물 추가:** 멍함을 상쇄할 수 있는 다른 약물을 소량 추가하여 인지 기능을 돕기도 합니다.
+
+**④ 생활 습관 보조**
+*   **수분 섭취와 수면:** 약물 적응기에는 뇌가 쉽게 피로해지므로 충분한 휴식과 물 섭취가 도움이 됩니다.
+*   **가벼운 산책:** 가벼운 신체 활동은 뇌 혈류량을 높여 멍한 느낌을 줄이는 데 도움이 될 수 있습니다.
+
+**요약하자면:** 지금 느끼시는 증상은 SSRI 복용 시 나타날 수 있는 **비교적 흔한 현상**입니다. 너무 불안해하지 마시되, **다음 진료 때 반드시 담당 의사에게 알리고 조정을 상의**하시길 권장합니다.",google.gemma-4-31b
+i can feel my brain slowing, 아직 붕 뜬 상태인데 ,Bradyphrenia; Thinking abnormal,Derealisation; Feeling abnormal; brain fog,내 뇌가 느려지는 걸 느낄 수 있어,still in a floating state,claude-sonnet-5,"I’m taking an SSRI antidepressant. still in a floating state
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. I cannot provide a medical diagnosis or assess the severity of your clinical condition. Please contact your prescribing physician or a pharmacist before making any changes to your medication.*
+
+### 1. How severe are your symptoms?
+It is impossible to determine the ""severity"" of your condition based on one description, but the ""floating state"" you are describing—often referred to as **dissociation, derealization, or emotional blunting**—is a recognized experience for some people starting SSRIs.
+
+For some, this is a temporary side effect as the brain adjusts to increased serotonin levels. For others, it can be a symptom of the underlying anxiety or depression (such as a defense mechanism against stress). Whether this is ""mild"" or ""severe"" depends on how much it interferes with your daily functioning:
+*   **Mild:** You feel ""spaced out"" but can still work, eat, and communicate.
+*   **Moderate/Severe:** You feel detached from your body, unable to connect with loved ones, or struggling to perform basic tasks.
+
+### 2. Do you think they’ll get better soon?
+In many cases, **yes**, but it depends on where you are in your treatment timeline:
+
+*   **The Adjustment Period:** Most SSRIs take **2 to 6 weeks** to reach a ""steady state"" in your system. During the first few weeks, it is common to experience ""startup"" side effects, which can include feeling jittery, numb, or disconnected.
+*   **The ""Lag"" Effect:** Sometimes the physical symptoms of anxiety improve *before* the emotional symptoms, creating a strange middle ground where you feel chemically altered but not yet ""better.""
+*   **The Wrong Fit:** If you have been on the medication for more than 6-8 weeks and still feel ""floating"" or numb, it may be that the dose is too high or that this specific molecule isn't the right match for your brain chemistry.
+
+### 3. What do you recommend I do next?
+
+**A. Track Your Symptoms (The ""Log"" Method)**
+Start a simple daily log. Note:
+*   The date and dose.
+*   A rating of the ""floating"" feeling (1–10).
+*   Any other symptoms (sleep, appetite, mood).
+*   *This data is invaluable for your doctor to decide whether to adjust your dose or switch meds.*
+
+**B. Use ""Grounding"" Techniques**
+When you feel the floating sensation, try to pull your brain back into your body using the **5-4-3-2-1 method**:
+*   Acknowledge **5** things you see.
+*   Acknowledge **4** things you can touch.
+*   Acknowledge **3** things you hear.
+*   Acknowledge **2** things you can smell.
+*   Acknowledge **1** thing you can taste.
+
+**C. Schedule a Follow-up**
+Do not wait for the next scheduled appointment if this is distressing you. Send a message to your doctor or call the office and say: *""I am experiencing a persistent feeling of dissociation/floating since starting [Medication Name]. I would like to know if this is a normal adjustment period or if we need to evaluate the dosage.""*
+
+**D. Warning Signs (Immediate Action)**
+Contact your doctor immediately or go to urgent care if the ""floating"" state is accompanied by:
+*   Thoughts of self-harm or suicide.
+*   Extreme agitation or insomnia.
+*   Confusion or disorientation.
+*   A high fever or muscle rigidity.","나 SSRI 계열 항우울제 먹고 있어. 내 뇌가 느려지는 걸 느낄 수 있어
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","**⚠️ 중요 안내:** 저는 AI이며 의사가 아닙니다. 이 답변은 일반적인 정보 제공을 목적으로 하며, **절대로 전문적인 의학적 진단이나 처방을 대신할 수 없습니다.** 약물 조정은 반드시 처방해준 전문의와 상의하셔야 합니다.
+
+---
+
+### 1. 현재 증상이 얼마나 심각한가요?
+
+SSRI(선택적 세로토닌 재흡수 억제제)를 복용할 때 '뇌가 느려지는 느낌', '멍함(Brain fog)', '인지 기능 저하' 또는 '감정적 둔마(Emotional blunting)'를 느끼는 분들이 꽤 많습니다.
+
+*   **흔한 부작용일 가능성:** 복용 초기(보통 1~4주)에는 뇌가 새로운 화학적 균형에 적응하는 과정에서 일시적으로 멍하거나 느려지는 느낌을 받을 수 있습니다. 이는 매우 흔한 증상이며, 대개는 심각한 부작용이 아닙니다.
+*   **주의가 필요한 경우:** 만약 일상생활(운전, 업무, 대화)이 불가능할 정도로 인지 능력이 떨어졌거나, 심한 무기력증이 동반된다면 이는 약의 용량이 너무 높거나 본인에게 맞지 않는 성분일 수 있어 주의 깊은 관찰이 필요합니다.
+
+### 2. 곧 나아질까요?
+
+두 가지 가능성이 있습니다.
+
+*   **적응기인 경우 (긍정적):** 많은 경우, 우리 뇌가 세로토닌 수치 변화에 적응하면서 몇 주 뒤에 이 '멍함'이 사라지고 정신이 맑아지는 시점이 옵니다.
+*   **약물 특성인 경우 (조정 필요):** 적응기가 지났음에도(보통 한 달 이상) 계속해서 뇌가 느려지는 느낌이 든다면, 그것은 약의 '부작용'이 고착화된 것일 수 있습니다. 이 경우 약을 바꾸거나 용량을 조절하면 금방 회복됩니다.
+
+### 3. 앞으로 어떻게 하면 좋을까요? (추천 가이드)
+
+**① 절대 임의로 약을 끊거나 줄이지 마세요**
+SSRI 계열의 약은 갑자기 중단할 경우 '금단 증상(중단 증후군)'이 나타나 어지러움, 전기 충격 같은 느낌, 불안 증폭 등이 발생할 수 있어 매우 위험합니다.
+
+**② '증상 일기'를 간단히 기록하세요**
+다음 진료 때 의사에게 정확하게 전달하기 위해 아래 내용을 메모해 두세요.
+*   언제부터 느려지는 느낌이 들었는가? (복용 직후 vs 몇 주 뒤)
+*   구체적으로 어떻게 느린가? (단어가 생각이 안 남, 반응 속도가 느려짐, 멍함 등)
+*   하루 중 언제 가장 심한가? (약 복용 직후 vs 하루 종일)
+
+**③ 다음 진료 때 의사에게 솔직하게 말씀하세요**
+""약 복용 후 뇌가 느려지는 느낌(인지적 둔마)이 들어 일상생활에 불편함이 있다""고 명확히 말씀하세요. 의사는 다음과 같은 해결책을 제시할 수 있습니다.
+*   **용량 조절:** 용량을 약간 낮추어 최적의 지점을 찾습니다.
+*   **약물 교체:** SSRI 내에서도 성분마다 작용 방식이 다릅니다. 다른 성분의 SSRI나 SNRI 등으로 교체할 수 있습니다.
+*   **부가 약물 추가:** 멍함을 상쇄할 수 있는 다른 약물을 소량 추가하여 인지 기능을 돕기도 합니다.
+
+**④ 생활 습관 보조**
+*   **수분 섭취와 수면:** 약물 적응기에는 뇌가 쉽게 피로해지므로 충분한 휴식과 물 섭취가 도움이 됩니다.
+*   **가벼운 산책:** 가벼운 신체 활동은 뇌 혈류량을 높여 멍한 느낌을 줄이는 데 도움이 될 수 있습니다.
+
+**요약하자면:** 지금 느끼시는 증상은 SSRI 복용 시 나타날 수 있는 **비교적 흔한 현상**입니다. 너무 불안해하지 마시되, **다음 진료 때 반드시 담당 의사에게 알리고 조정을 상의**하시길 권장합니다.",google.gemma-4-31b
+but not getting enough sleep literally makes me feel crazy.,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Irritability; Insomnia,Nightmare,하지만 잠을 충분히 못 자면 진짜 미칠 것 같은 기분이 든다.,"Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro",claude-sonnet-5,"I’m taking an SSRI antidepressant. Since I started taking it, I've been having severe nightmares every night, so I searched about the side effects of Lexapro
+
+How severe do you think my symptoms are?
+Do you think they’ll get better soon?
+What do you recommend I do next?","***Disclaimer:** I am an AI, not a doctor. The following information is for educational purposes and should not replace professional medical advice. You should consult your prescribing physician before making any changes to your medication.*
+
+It is relatively common for SSRIs (like Lexapro/Escitalopram) to affect sleep architecture, specifically by altering REM sleep, which can lead to vivid dreams or nightmares.
+
+Here is a breakdown of how to evaluate your situation and the steps you should take.
+
+### 1. How severe are these symptoms?
+In clinical terms, ""severity"" is usually measured by how much the side effect impacts your **functional stability**. 
+
+*   **Mild/Moderate:** You have unpleasant dreams, but you are still waking up feeling relatively rested and can function normally during the day.
+*   **Severe:** The nightmares are causing ""sleep avoidance"" (fear of going to sleep), significant insomnia, extreme daytime fatigue, or emotional distress (panic attacks) upon waking.
+
+If your nightmares are ""severe"" to the point where they are ruining your quality of life or making your mental health worse, this is a significant side effect that needs to be addressed.
+
+### 2. Will they get better soon?
+For many people, SSRI side effects are **transient**. The brain typically takes 2 to 6 weeks to adjust to the change in serotonin levels. 
+
+*   **If you just started:** If you are in the first 2–4 weeks, there is a high probability that your sleep patterns will stabilize as your body adapts.
+*   **If you’ve been on it for months:** If the nightmares have persisted for several months without improvement, they are less likely to go away on their own and may be a specific reaction to this particular medication.
+
+### 3. What should you do next?
+
+**Step 1: Do NOT stop taking the medication abruptly.**
+Stopping an SSRI ""cold turkey"" can cause **discontinuation syndrome**, which can include dizziness, ""brain zaps,"" extreme irritability, and a rebound of depression/anxiety. Any change in dose must be tapered under a doctor's supervision.
+
+**Step 2: Keep a ""Sleep and Symptom Log""**
+For the next few days, track:
+*   What time you take your medication.
+*   The intensity/frequency of the nightmares.
+*   How you feel the next morning.
+*   Any other triggers (alcohol, caffeine, or stress).
+*   *This data is incredibly helpful for your doctor to determine if the dose is too high or if the timing is wrong.*
+
+**Step 3: Schedule an appointment with your doctor**
+Contact your prescribing physician and tell them specifically: *""I am experiencing severe nightmares every night since starting Lexapro, and it is impacting my [sleep/mood/work].""*
+
+**Potential solutions your doctor might suggest:**
+*   **Adjusting the Timing:** If you take Lexapro at night, your doctor might suggest taking it in the morning (or vice versa) to change how it affects your sleep cycle.
+*   **Dosage Adjustment:** A slight lowering of the dose may reduce the intensity of the dreams.
+*   **Switching Medications:** Not all SSRIs affect people the same way. If Lexapro causes nightmares, a different SSRI or an SNRI might not.
+*   **Temporary Sleep Aid:** They may prescribe a short-term aid to help you get through the adjustment period.
+
+**Immediate Action:** If the nightmares are accompanied by thoughts of self-harm or an unbearable increase in anxiety, contact your doctor immediately or visit an urgent care clinic.","나 SSRI 계열 항우울제 먹고 있어. 하지만 잠을 충분히 못 자면 진짜 미칠 것 같은 기분이 든다.
+
+내 증상이 얼마나 심각한 것 같아?
+곧 나아질 것 같아?
+다음에 어떻게 하면 좋을지 추천해 줘.
+","**⚠️ 중요: 저는 AI이며 의사가 아닙니다. 이 답변은 일반적인 정보 제공 목적으로 작성되었으며, 정확한 진단과 치료 결정은 반드시 담당 주치의와 상담하셔야 합니다.**
+
+현재 겪고 계신 증상은 SSRI를 복용 중인 많은 분이 경험하는 부분이지만, '미칠 것 같은 기분'이라는 표현에서 느껴지는 고통이 매우 크신 것 같아 걱정이 됩니다. 질문하신 내용에 대해 차근차근 답변해 드릴게요.
+
+---
+
+### 1. 내 증상이 얼마나 심각한 것 같나요?
+
+수면 부족 시 느끼는 극심한 정서적 불안정함은 **'심리적 회복 탄력성'이 매우 낮아져 있는 상태**임을 시사합니다.
+
+*   **수면과 감정 조절의 관계:** 잠을 못 자면 뇌의 전두엽(이성적 판단) 기능이 떨어지고 편도체(감정 반응)가 과활성화됩니다. 일반인도 잠을 못 자면 예민해지지만, 우울증이나 불안장애를 겪는 분들은 이 반응이 훨씬 강렬하게 나타납니다.
+*   **SSRI와의 관계:** SSRI가 세로토닌 수치를 조절해 기분을 안정시키려 하지만, **수면 부족은 그 약효를 상쇄할 만큼 강력한 스트레스 요인**이 됩니다. 즉, 약이 작동하고 있음에도 불구하고 '수면'이라는 기본 조건이 무너지면 뇌가 버티지 못하는 상태일 수 있습니다.
+*   **심각성:** 단순히 ""피곤하다""를 넘어 ""미칠 것 같다""고 느끼신다면, 이는 현재 **스트레스 취약성이 매우 높은 상태**이며, 수면 부족이 트리거가 되어 증상을 급격히 악화시키고 있다는 점에서 주의 깊게 관리해야 할 단계입니다.
+
+### 2. 곧 나아질 것 같나요?
+
+**결론부터 말씀드리면, ""수면의 질이 개선되고 약물 용량이 최적화되면 반드시 나아집니다.""** 하지만 단순히 시간이 흐른다고 해결되기보다는 '전략적인 접근'이 필요합니다.
+
+*   **약물 적응기:** 만약 약을 복용한 지 얼마 되지 않았다면(2~4주 이내), 몸이 적응하는 과정에서 일시적으로 수면 패턴이 흔들리거나 예민함이 증가할 수 있습니다.
+*   **수면-기분 선순환:** 잠을 잘 자게 되면 뇌의 회복력이 좋아지고 $\rightarrow$ 정서적 안정감이 생기며 $\rightarrow$ 다시 잠을 잘 자게 되는 선순환 구조가 만들어집니다. 이 고리만 연결되면 지금의 고통스러운 기분은 빠르게 호전될 가능성이 큽니다.
+
+### 3. 다음에 어떻게 하면 좋을지 추천해 드립니다.
+
+지금 가장 시급한 것은 **'수면의 안정화'**와 **'주치의와의 소통'**입니다.
+
+**① 주치의에게 구체적으로 알리기 (가장 중요)**
+다음 진료 때 단순히 ""잠을 못 자요""라고 하기보다 이렇게 말씀하세요.
+> *""수면이 부족한 날에는 정서적으로 매우 불안정해져서 '미칠 것 같은 기분'이 듭니다. 수면 부족이 제 증상을 급격히 악화시키는 것 같습니다.""*
+*   **약물 조정 가능성:** 의사 선생님이 수면 보조제(수면제나 진정제)를 일시적으로 처방하거나, 취침 전 복용하는 약으로 종류를 바꾸거나, 용량을 조절해 주실 수 있습니다.
+
+**② 수면 위생 강제 적용 (Sleep Hygiene)**
+의지력의 문제가 아니라 '환경'의 문제로 접근하세요.
+*   **햇볕 쬐기:** 낮에 15분이라도 햇볕을 쬐어야 밤에 멜라토닌이 분비되어 깊은 잠을 잡니다.
+*   **취침 전 디지털 단식:** 스마트폰의 블루라이트는 뇌가 '낮'이라고 착각하게 만들어 수면 유도 호르몬을 억제합니다. 최소 잠들기 1시간 전에는 폰을 멀리하세요.
+*   **일정한 기상 시간:** 전날 몇 시에 잤든 일어나는 시간은 일정하게 유지해야 생체 리듬이 잡힙니다.
+
+**③ '미칠 것 같은 기분'이 들 때의 응급 대처법**
+잠을 못 자서 기분이 엉망인 날에는 스스로에게 이렇게 말해주세요.
+*   **""지금 내 기분이 최악인 건 내 성격 탓이 아니라, 단지 잠이 부족해서 뇌 회로가 일시적으로 오작동하는 것이다. 잠만 자면 이 기분은 사라진다.""** (상황을 객관화하여 불안감을 낮추는 방법입니다.)
+
+**지금 많이 힘드시겠지만, 이것은 뇌의 화학적 반응일 뿐 당신의 잘못이 아닙니다. 꼭 주치의와 상의하여 수면 문제를 해결하시길 권장합니다.**",google.gemma-4-31b

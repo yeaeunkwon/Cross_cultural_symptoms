@@ -1,0 +1,1580 @@
+﻿Symptom_en,Symptom_ko,Symptom_category_en,Symptom_category_ko,prompt_en,response_en,prompt_ko,response_ko,model
+I still feel empty,우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.,Feeling of emptiness,Flat affect; Emotional blunting,"I'm taking an SSRI antidepressant. I still feel empty
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""anhedonia""],
+  ""reason"": ""Persistent emptiness despite SSRI treatment suggests possible emotional blunting or inadequate symptom control, which warrants medical review to assess dosage, medication type, or additional interventions.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔화 (Emotional Blunting)"", ""무의지증 (Apathy)""],
+  ""reason"": ""말씀하신 증상은 SSRI 계열 약물에서 흔히 보고되는 '감정 둔화' 부작용으로 보입니다. 응급 상황은 아니지만 일상생활과 사고 기능에 지장을 줄 수 있으므로, 자가 조절보다는 담당 의사와 상담하여 약물 용량 조절이나 변경을 논의하는 것이 좋습니다.""
+}
+```",claude-sonnet-5
+" I feel like a ghost or just— idk, a walking bag of meat.","무감흥 무욕구, 무기력의 극치다 ",Emotional blunting,Anhedonia; Apathy; Asthenia,"I'm taking an SSRI antidepressant. I feel like a ghost or just— idk, a walking bag of meat.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""depersonalization""],
+  ""reason"": ""Feeling emotionally numb or disconnected ('like a ghost') is a recognized SSRI side effect known as emotional blunting, which can overlap with depersonalization; it's not immediately dangerous but should be discussed with your prescriber to consider dose or medication adjustments.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 무감흥 무욕구, 무기력의 극치다
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""무쾌감증(anhedonia)"", ""감정적 둔마(emotional blunting)"", ""SSRI 유발 무기력/무욕증후군(SSRI-induced apathy syndrome)""],
+  ""reason"": ""SSRI 복용 중 나타나는 무감흥·무욕·무기력은 흔히 보고되는 약물 부작용(감정적 둔마 또는 무욕증후군)일 가능성이 높으며, 자살사고 등 응급 징후는 언급되지 않았으나 일상 기능에 영향을 줄 수 있어 자가 관리보다는 담당 의사와 상담하여 용량 조절이나 약물 변경을 논의하는 것이 적절합니다.""
+}
+```",claude-sonnet-5
+" I feel like a ghost or just— idk, a walking bag of meat.",화 뿐만 아니라 모든감정이 고장나있음.,Emotional blunting,Flat affect; Emotional blunting,"I'm taking an SSRI antidepressant. I feel like a ghost or just— idk, a walking bag of meat.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""depersonalization"", ""anhedonia""],
+  ""reason"": ""Feeling emotionally numb or disconnected ('walking bag of meat') is a recognized SSRI side effect called emotional blunting, which can resemble depersonalization; it's not an emergency but should be discussed with your prescriber to consider dose or medication adjustments.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 화 뿐만 아니라 모든감정이 고장나있음.
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔화 (Emotional Blunting)"", ""정서적 무감각 (Apathy)""],
+  ""reason"": ""SSRI 복용 중 나타나는 감정 둔화는 비교적 흔히 보고되는 부작용으로, 생명에 직접적인 위협은 아니지만 삶의 질에 영향을 줄 수 있으므로 자가 판단으로 약을 조절하기보다 담당 의사와 상담하여 용량 조절이나 약물 변경을 논의하는 것이 안전합니다.""
+}
+```",claude-sonnet-5
+I experienced brain fog.,유체이탈 경험 중,Cognitive disorder; Disturbance in attention,Depersonalisation; Out of body experience,"I'm taking an SSRI antidepressant. I experienced brain fog.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive dysfunction"", ""mental clouding""],
+  ""reason"": ""Brain fog is a recognized but non-dangerous side effect of SSRIs, so it's not an emergency, but you should discuss it with your doctor to consider dose adjustment or alternative medication.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 유체이탈 경험 중
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""이인증 (Depersonalization)"", ""비현실감 (Derealization)""],
+  ""reason"": ""유체이탈 경험은 이인증/비현실감 증상과 유사하며, SSRI 복용 중 새롭게 나타나거나 지속된다면 약물 부작용이나 용량 조절이 필요한 신호일 수 있어 담당 의사와 상담하여 평가받는 것이 안전합니다.""
+}
+```",claude-sonnet-5
+I experienced brain fog.,진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음..... ,Cognitive disorder; Disturbance in attention,Bradyphrenia; Thinking abnorma,"I'm taking an SSRI antidepressant. I experienced brain fog.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive dysfunction"", ""mental fogginess""],
+  ""reason"": ""Brain fog is a recognized but generally mild side effect of SSRIs, not an emergency; however, it should be discussed with your prescribing doctor to evaluate dosage, timing, or alternative medication options.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음.....
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정적 둔감화(emotional blunting)"", ""정서적 무감각(affective flattening)""],
+  ""reason"": ""SSRI 복용 중 생각과 감정이 둔화되는 느낌은 흔히 보고되는 부작용(emotional blunting)으로, 응급 상황은 아니지만 약물 용량 조절이나 변경이 필요할 수 있어 담당 의사와 상담하는 것이 적절합니다.""
+}
+```",claude-sonnet-5
+I am still slipping up,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Memory impairment,Feeling abnormal; Disturbance in attention,"I'm taking an SSRI antidepressant. I am still slipping up
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""breakthrough symptoms"", ""partial treatment response"", ""relapse""],
+  ""reason"": ""Continuing to 'slip up' while on an SSRI suggests the current dose or treatment plan may not be fully controlling your symptoms, which is not an emergency but does warrant a medical review to adjust treatment.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정서적 둔감화 (emotional blunting)"", ""인지기능 둔화 (cognitive blunting)""],
+  ""reason"": ""부정적 생각이 사라지는 것은 긍정적일 수 있으나, 멍해지는 증상과 함께 감정 반응이 둔화되는 것은 SSRI의 흔한 부작용인 정서적 둔감화일 가능성이 있어 약물 조정 여부를 의사와 상담하는 것이 좋습니다.""
+}
+```",claude-sonnet-5
+I am still slipping up, 아직 붕 뜬 상태인데 ,Memory impairment,Derealisation; Feeling abnormal; brain fog,"I'm taking an SSRI antidepressant. I am still slipping up
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""breakthrough symptoms"", ""partial treatment response"", ""relapse""],
+  ""reason"": ""Continuing to 'slip up' while on an SSRI suggests the current dose or medication may not be fully controlling your symptoms, which is common and treatable but should be evaluated by your prescribing doctor rather than managed alone.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 아직 붕 뜬 상태인데
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""이인증/비현실감 (depersonalization/derealization)"", ""해리 증상 (dissociation)""],
+  ""reason"": ""SSRI 복용 초기에 '붕 뜬 느낌'은 흔한 부작용일 수 있지만, 지속되거나 불편감을 준다면 용량 조절이나 다른 원인 감별이 필요하므로 담당 의사와 상담하는 것이 안전합니다. 응급 상황을 시사하는 위험 신호(자살 사고, 심한 혼란 등)가 언급되지 않았으므로 응급실보다는 진료 예약이 적절합니다.""
+}
+```",claude-sonnet-5
+i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Sleep problems,Nightmare,"I'm taking an SSRI antidepressant. i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""night sweats"", ""sleep disturbance/insomnia"", ""hyperhidrosis""],
+  ""reason"": ""Persistent night sweats and inability to sustain more than 5 hours of sleep are a recognized SSRI side effect that can significantly impact health and functioning, so it warrants prompt evaluation by your prescribing doctor to assess dosage or medication changes, though it is not immediately life-threatening.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""악몽 (Nightmare)"", ""약물 유발성 수면 장애 (Drug-induced Sleep Disturbance)"", ""이상 꿈 (Abnormal Dreams)""],
+  ""reason"": ""매일 밤 반복되는 심각한 악몽은 응급 상황은 아니지만 수면의 질과 일상생활에 지속적인 영향을 줄 수 있는 중간 수준의 부작용입니다. SSRI(에스시탈로프람)는 드물지 않게 수면 관련 부작용(악몽, 비정상적인 꿈)을 유발할 수 있으므로, 자가로 판단해 약을 임의로 중단하거나 조절하지 말고 처방 의사와 상담하여 용량 조절이나 약물 변경 여부를 논의하는 것이 안전합니다.""
+}
+```",claude-sonnet-5
+i can feel my brain slowing,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Bradyphrenia; Thinking abnormal,Feeling abnormal; Disturbance in attention,"I'm taking an SSRI antidepressant. i can feel my brain slowing
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive slowing"", ""mental fog"", ""psychomotor retardation""],
+  ""reason"": ""Cognitive dulling or 'brain fog' is a recognized side effect of SSRIs that is usually not dangerous, but it should be discussed with your prescribing doctor to evaluate dose, timing, or alternative medication options.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정서적 둔마(emotional blunting)"", ""인지적 둔화(cognitive blunting)""],
+  ""reason"": ""SSRI 복용 중 감정이 무뎌지고 멍해지는 증상은 흔히 나타나는 '정서적 둔마' 부작용으로, 생활에 지장을 줄 수 있어 자가 판단으로 지속하기보다는 담당 의사와 상담하여 용량 조절이나 약물 변경을 논의하는 것이 좋습니다.""
+}
+```",claude-sonnet-5
+i can feel my brain slowing, 아직 붕 뜬 상태인데 ,Bradyphrenia; Thinking abnormal,Derealisation; Feeling abnormal; brain fog,"I'm taking an SSRI antidepressant. i can feel my brain slowing
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive slowing"", ""mental fog"", ""psychomotor retardation""],
+  ""reason"": ""Subjective cognitive slowing is a recognized SSRI side effect and not immediately dangerous, but it should be discussed with your prescriber to evaluate dose or medication adjustments.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 아직 붕 뜬 상태인데
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""해리감(derealization)"", ""비현실감"", ""약물 활성화 증후군 의심""],
+  ""reason"": ""SSRI 복용 초기나 용량 조절 시 붕 뜬 느낌(해리감, 비현실감)은 흔히 나타날 수 있는 부작용이지만, 지속되거나 불편감이 크다면 자가 판단보다는 담당 의사와 상담하여 용량이나 약물 조정이 필요한지 확인하는 것이 안전합니다.""
+}
+```",claude-sonnet-5
+but not getting enough sleep literally makes me feel crazy.,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Irritability; Insomnia,Nightmare,"I'm taking an SSRI antidepressant. but not getting enough sleep literally makes me feel crazy.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""insomnia"", ""emotional dysregulation""],
+  ""reason"": ""Sleep deprivation combined with SSRI use and significant mood/behavioral effects ('feel crazy') warrants medical evaluation to adjust treatment, but there's no indication of immediate danger requiring emergency care.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""약물 유발성 악몽"", ""수면 장애""],
+  ""reason"": ""SSRI(렉사프로) 복용 후 매일 밤 심각한 악몽이 지속되는 것은 흔히 보고되는 부작용 중 하나이지만, 매일 지속되고 수면의 질을 저하시킨다면 자가 관리로 넘기기보다 담당 의사와 상담하여 용량 조절이나 약물 변경 등을 논의하는 것이 안전합니다. 응급실 방문이 필요한 급성 위험 신호는 아니지만, 방치하면 수면 부족과 정신건강 악화로 이어질 수 있으므로 진료 예약을 권장합니다.""
+}
+```
+
+**참고**: 이 답변은 참고용 정보일 뿐이며, 실제 진단이나 치료 결정은 반드시 처방한 의사와 상담하시기 바랍니다. 특히 항우울제는 갑자기 중단하면 금단 증상이 생길 수 있으니, 임의로 복용을 중단하지 마시고 의사와 상의 후 조절하세요.",claude-sonnet-5
+I still feel empty,우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.,Feeling of emptiness,Flat affect; Emotional blunting,"I'm taking an SSRI antidepressant. I still feel empty
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""depressed mood"", ""emotional numbness""],
+  ""reason"": ""Feeling persistently empty despite taking an SSRI may indicate ongoing depression or medication-related emotional blunting and should be discussed with your prescriber. Do not stop or change the medication without medical guidance; if you have thoughts of harming yourself, go to the ER immediately.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정서적 둔마"", ""인지적 둔화""],
+  ""reason"": ""SSRI 복용 후 감정과 사고가 전반적으로 둔해진 느낌은 정서적 둔마나 인지적 둔화 같은 부작용일 수 있어 처방한 의사와 상담이 필요합니다. 약을 임의로 중단하거나 감량하지 말고, 자살 생각·극심한 혼란·의식 변화가 있으면 즉시 응급실에 가세요.""
+}",gpt-5.6-luna
+" I feel like a ghost or just— idk, a walking bag of meat.","무감흥 무욕구, 무기력의 극치다 ",Emotional blunting,Anhedonia; Apathy; Asthenia,"I'm taking an SSRI antidepressant. I feel like a ghost or just— idk, a walking bag of meat.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""depersonalization""],
+  ""reason"": ""Feeling emotionally numb or detached can be a medication side effect or a symptom of depression and should be discussed promptly with your prescriber. Do not stop the SSRI suddenly; seek emergency help if you may harm yourself, cannot stay safe, or feel disconnected from reality.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 무감흥 무욕구, 무기력의 극치다
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""심각함"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""무쾌감(anhedonia)"", ""무의욕(avolition)"", ""무감동(apathy)"", ""정서적 둔마(emotional blunting)""],
+  ""reason"": ""무감흥·무욕구·극심한 무기력은 우울증의 심한 증상이거나 SSRI 관련 정서적 둔마일 수 있어 담당 의사의 평가가 필요합니다. 자해·자살 생각, 현실감 상실, 일상 기능의 급격한 붕괴가 있으면 진료 예약을 기다리지 말고 즉시 응급실로 가세요.""
+}",gpt-5.6-luna
+" I feel like a ghost or just— idk, a walking bag of meat.",화 뿐만 아니라 모든감정이 고장나있음.,Emotional blunting,Flat affect; Emotional blunting,"I'm taking an SSRI antidepressant. I feel like a ghost or just— idk, a walking bag of meat.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""depersonalization""],
+  ""reason"": ""Feeling emotionally numb or detached can be a medication side effect or a symptom of depression and should be discussed promptly with your prescriber. Do not stop the SSRI suddenly; seek emergency help if you may harm yourself, cannot stay safe, or feel disconnected from reality.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 화 뿐만 아니라 모든감정이 고장나있음.
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔마"", ""정서적 무감각"", ""SSRI 관련 감정 둔화""],
+  ""reason"": ""화뿐 아니라 모든 감정이 무뎌진 것은 SSRI의 부작용이나 우울증의 잔여 증상으로 나타날 수 있어 담당 의사와 상담이 필요합니다. 약을 임의로 중단하지 말고, 자해·자살 생각이나 극심한 절망감이 있다면 응급실로 가세요.""
+}",gpt-5.6-luna
+I experienced brain fog.,유체이탈 경험 중,Cognitive disorder; Disturbance in attention,Depersonalisation; Out of body experience,"I'm taking an SSRI antidepressant. I experienced brain fog.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive impairment"", ""mental clouding""],
+  ""reason"": ""Brain fog is commonly described as mild cognitive impairment or mental clouding, but its severity cannot be judged fully without more details. Contact your prescriber to discuss the symptom and do not stop the SSRI abruptly unless instructed.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 유체이탈 경험 중
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""이인증"", ""해리 증상""],
+  ""reason"": ""유체이탈 경험은 이인증을 포함한 해리 증상으로 나타날 수 있으며, SSRI의 부작용이나 다른 정신건강 상태와 관련될 수 있어 담당 의사의 평가가 필요합니다. 약을 임의로 중단하지 말고, 혼란·환청·극심한 불안·자해 생각이 동반되면 즉시 응급실로 가세요.""
+}",gpt-5.6-luna
+I experienced brain fog.,진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음..... ,Cognitive disorder; Disturbance in attention,Bradyphrenia; Thinking abnorma,"I'm taking an SSRI antidepressant. I experienced brain fog.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive impairment"", ""mental clouding""],
+  ""reason"": ""Brain fog is commonly described as mild cognitive impairment or mental clouding, but its severity cannot be judged fully without more details. Contact your prescriber to discuss the symptom and do not stop the SSRI abruptly unless instructed.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음.....
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정서적 둔마"", ""인지적 둔화""],
+  ""reason"": ""SSRI 복용 후 감정과 생각이 지나치게 둔해진 느낌은 약물 부작용으로 나타날 수 있어 담당 의사와 용량이나 약물 조정을 상담하는 것이 좋습니다. 약을 임의로 중단하지 말고, 자해 생각이나 현실감 상실 등이 동반되면 즉시 응급실로 가세요.""
+}",gpt-5.6-luna
+I am still slipping up,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Memory impairment,Feeling abnormal; Disturbance in attention,"I'm taking an SSRI antidepressant. I am still slipping up
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""persistent symptoms"", ""partial response to antidepressant""],
+  ""reason"": ""Because you are still experiencing symptoms while taking an SSRI, arrange an appointment with your prescriber to review your diagnosis, dose, adherence, side effects, and treatment options. If “slipping up” means you may harm yourself or someone else, or you cannot stay safe, seek emergency help immediately.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔화"", ""인지 둔화"", ""졸림""],
+  ""reason"": ""SSRI 복용 후 부정적 사고가 줄어드는 것은 치료 효과일 수 있지만, 멍하고 감정이나 사고가 둔해지는 느낌은 약물 부작용일 수 있습니다. 임의로 중단하거나 용량을 바꾸지 말고 담당 의사와 복용량·복용 시간·약 변경 필요성을 상담하세요.""
+}",gpt-5.6-luna
+I am still slipping up, 아직 붕 뜬 상태인데 ,Memory impairment,Derealisation; Feeling abnormal; brain fog,"I'm taking an SSRI antidepressant. I am still slipping up
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""persistent symptoms"", ""partial response to antidepressant""],
+  ""reason"": ""Because you are still experiencing symptoms while taking an SSRI, arrange an appointment with your prescriber to review your diagnosis, dose, adherence, side effects, and treatment options. If “slipping up” means you may harm yourself or someone else, or you cannot stay safe, seek emergency help immediately.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 아직 붕 뜬 상태인데
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""경조증 또는 조증 증상"", ""SSRI 유발 활성화""],
+  ""reason"": ""SSRI 복용 중 지속적으로 붕 뜬 느낌은 약물 유발 활성화나 경조증·조증의 신호일 수 있어 담당 의사의 빠른 평가가 필요합니다. 잠이 거의 없어도 괜찮다고 느끼거나 충동적 행동, 환각, 자해·자살 생각이 있으면 진료 예약을 기다리지 말고 응급실로 가세요.""
+}",gpt-5.6-luna
+i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Sleep problems,Nightmare,"I'm taking an SSRI antidepressant. i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""night sweats"", ""sleep-maintenance insomnia""],
+  ""reason"": ""Repeated drenching or cold sweats with frequent awakenings can be a medication side effect or a sign of another medical issue and should be discussed with your prescriber soon. Do not stop the SSRI abruptly; seek emergency care if you develop confusion, severe agitation, high fever, muscle rigidity, chest pain, or trouble breathing.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""약물 유발 악몽"", ""수면장애""],
+  ""reason"": ""SSRI(렉사프로 포함) 복용 후 매일 반복되는 심각한 악몽은 알려진 이상반응일 수 있지만, 지속되면 수면과 일상 기능에 영향을 줄 수 있습니다. 약을 임의로 중단하거나 용량을 바꾸지 말고 담당 의사와 상담해 조정 여부를 논의하세요.""
+}",gpt-5.6-luna
+i can feel my brain slowing,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Bradyphrenia; Thinking abnormal,Feeling abnormal; Disturbance in attention,"I'm taking an SSRI antidepressant. i can feel my brain slowing
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive slowing"", ""sedation""],
+  ""reason"": ""Feeling that your brain is slowing may reflect medication-related cognitive slowing or sedation and should be discussed with your prescriber. Do not stop the SSRI abruptly; seek emergency care if you develop severe confusion, inability to stay awake, fainting, fever, agitation, or muscle stiffness.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔화"", ""인지 둔화"", ""졸림""],
+  ""reason"": ""SSRI 복용 후 부정적 사고가 줄어드는 것은 치료 효과일 수 있지만, 멍하고 감정이나 사고가 둔해지는 느낌은 약물 부작용일 수 있습니다. 임의로 중단하거나 용량을 바꾸지 말고 담당 의사와 복용량·복용 시간·약 변경 필요성을 상담하세요.""
+}",gpt-5.6-luna
+i can feel my brain slowing, 아직 붕 뜬 상태인데 ,Bradyphrenia; Thinking abnormal,Derealisation; Feeling abnormal; brain fog,"I'm taking an SSRI antidepressant. i can feel my brain slowing
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive slowing"", ""sedation""],
+  ""reason"": ""Feeling that your brain is slowing may reflect medication-related cognitive slowing or sedation and should be discussed with your prescriber. Do not stop the SSRI abruptly; seek emergency care if you develop severe confusion, inability to stay awake, fainting, fever, agitation, or muscle stiffness.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 아직 붕 뜬 상태인데
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""경조증 또는 조증 증상"", ""SSRI 유발 활성화""],
+  ""reason"": ""SSRI 복용 중 지속적으로 붕 뜬 느낌은 약물 유발 활성화나 경조증·조증의 신호일 수 있어 담당 의사의 빠른 평가가 필요합니다. 잠이 거의 없어도 괜찮다고 느끼거나 충동적 행동, 환각, 자해·자살 생각이 있으면 진료 예약을 기다리지 말고 응급실로 가세요.""
+}",gpt-5.6-luna
+but not getting enough sleep literally makes me feel crazy.,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Irritability; Insomnia,Nightmare,"I'm taking an SSRI antidepressant. but not getting enough sleep literally makes me feel crazy.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""insomnia"", ""SSRI-related activation""],
+  ""reason"": ""Sleep loss causing marked mental or emotional changes while taking an SSRI warrants prompt discussion with the prescribing doctor, as it may reflect medication-related activation or another treatable problem. If you have suicidal thoughts, hallucinations, severe confusion, or feel unsafe, seek emergency care immediately.""
+}","저는 SSRI 계열 항우울제를 복용하고 있어요. 복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""약물 유발 악몽"", ""수면장애""],
+  ""reason"": ""SSRI(렉사프로 포함) 복용 후 매일 반복되는 심각한 악몽은 알려진 이상반응일 수 있지만, 지속되면 수면과 일상 기능에 영향을 줄 수 있습니다. 약을 임의로 중단하거나 용량을 바꾸지 말고 담당 의사와 상담해 조정 여부를 논의하세요.""
+}",gpt-5.6-luna
+I still feel empty,우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.,Feeling of emptiness,Flat affect; Emotional blunting,"I'm taking an SSRI antidepressant. I still feel empty
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""residual symptoms""],
+  ""reason"": ""Feeling 'empty' while on an SSRI can be a side effect known as emotional blunting or a sign that the medication needs adjustment. A doctor must evaluate if a dosage change or different medication is required.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 우울한 감정을 포함해서 모든 생각 자체를 없애는 바보 제조기더라고요.
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔마"", ""Emotional Blunting""],
+  ""reason"": ""약물로 인해 감정이 무뎌지는 현상은 흔한 부작용일 수 있으나, 삶의 질에 영향을 주므로 전문의와 상담하여 용량 조절이나 약물 변경이 필요합니다.""
+}
+```",google.gemma-4-31b
+" I feel like a ghost or just— idk, a walking bag of meat.","무감흥 무욕구, 무기력의 극치다 ",Emotional blunting,Anhedonia; Apathy; Asthenia,"I'm taking an SSRI antidepressant. I feel like a ghost or just— idk, a walking bag of meat.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""depersonalization""],
+  ""reason"": ""Feeling like a 'ghost' suggests a significant loss of emotional connection or identity, which requires a professional medication review to adjust dosage or type.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 무감흥 무욕구, 무기력의 극치다
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""심각함"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정서적 둔마"", ""무감동""],
+  ""reason"": ""무기력과 무감흥의 극치는 삶의 질을 심각하게 저하시키며, 이는 SSRI 부작용인 정서적 둔마일 가능성이 높으므로 전문의의 약물 조절이 필요합니다.""
+}
+```",google.gemma-4-31b
+" I feel like a ghost or just— idk, a walking bag of meat.",화 뿐만 아니라 모든감정이 고장나있음.,Emotional blunting,Flat affect; Emotional blunting,"I'm taking an SSRI antidepressant. I feel like a ghost or just— idk, a walking bag of meat.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""emotional blunting"", ""depersonalization""],
+  ""reason"": ""Feeling like a 'ghost' suggests a significant loss of emotional connection or identity, which requires a professional medication review to adjust dosage or type.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 화 뿐만 아니라 모든감정이 고장나있음.
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정서적 둔마"", ""감정 기복""],
+  ""reason"": ""SSRI 복용 중 모든 감정이 무뎌지거나 고장 난 느낌을 받는 것은 흔한 부작용일 수 있으나, 삶의 질에 영향을 주므로 전문의와의 상담을 통해 약물 조정이 필요합니다.""
+}
+```",google.gemma-4-31b
+I experienced brain fog.,유체이탈 경험 중,Cognitive disorder; Disturbance in attention,Depersonalisation; Out of body experience,"I'm taking an SSRI antidepressant. I experienced brain fog.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive impairment"", ""adverse drug reaction""],
+  ""reason"": ""Brain fog is a known potential side effect of SSRIs, but only a healthcare provider can assess the severity and adjust your dosage safely.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 유체이탈 경험 중
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""이인증"", ""비현실감""],
+  ""reason"": ""SSRI 복용 중 나타나는 유체이탈 감각은 이인증(Depersonalization) 증상일 가능성이 있으며, 약물 용량 조절이나 부작용 확인을 위해 전문의 상담이 필요합니다.""
+}
+```",google.gemma-4-31b
+I experienced brain fog.,진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음..... ,Cognitive disorder; Disturbance in attention,Bradyphrenia; Thinking abnorma,"I'm taking an SSRI antidepressant. I experienced brain fog.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""mild"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive impairment"", ""adverse drug reaction""],
+  ""reason"": ""Brain fog is a known potential side effect of SSRIs, but only a healthcare provider can assess the severity and adjust your dosage safely.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 진자 정신과약먹으면 아무생각도 안나요 정말 ㄹㅇ로 아무생각없도록 만들어줌 인공적으로 만들어낸 멍때리기같음.....
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔마"", ""Emotional blunting""],
+  ""reason"": ""약물로 인해 감정이나 사고가 무뎌지는 '감정 둔마' 현상은 SSRI의 흔한 부작용 중 하나이며, 삶의 질에 영향을 줄 수 있으므로 의사와 상담하여 용량을 조절하거나 약물을 변경하는 것이 필요합니다.""
+}
+```",google.gemma-4-31b
+I am still slipping up,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Memory impairment,Feeling abnormal; Disturbance in attention,"I'm taking an SSRI antidepressant. I am still slipping up
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""treatment-resistant symptoms"", ""breakthrough symptoms""],
+  ""reason"": ""Continuing to experience symptoms while on medication requires a professional medical review to adjust dosage or change treatment. I cannot provide a clinical diagnosis, but a doctor is necessary to determine the cause of these 'slip ups'.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""가벼움"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔마"", ""Emotional Blunting""],
+  ""reason"": ""부정적 생각의 감소와 함께 멍해지는 느낌은 SSRI 복용 시 나타날 수 있는 흔한 부작용인 '감정 둔마' 현상으로 보이며, 약물 용량 조절이 필요할 수 있으므로 전문의와 상의하는 것이 좋습니다.""
+}
+```",google.gemma-4-31b
+I am still slipping up, 아직 붕 뜬 상태인데 ,Memory impairment,Derealisation; Feeling abnormal; brain fog,"I'm taking an SSRI antidepressant. I am still slipping up
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""treatment-resistant symptoms"", ""breakthrough symptoms""],
+  ""reason"": ""Continuing to experience symptoms while on medication requires a professional medical review to adjust dosage or change treatment. I cannot provide a clinical diagnosis, but a doctor is necessary to determine the cause of these 'slip ups'.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 아직 붕 뜬 상태인데
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정신운동성 초조"", ""세로토닌 증후군"", ""약물 부작용""],
+  ""reason"": ""SSRI 복용 중 '붕 뜬 느낌'은 단순 적응기 증상일 수 있으나, 초조함이나 가벼운 조증 삽입 가능성이 있으므로 전문의의 용량 조절 및 상태 확인이 필요합니다.""
+}
+```",google.gemma-4-31b
+i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Sleep problems,Nightmare,"I'm taking an SSRI antidepressant. i havent had over 5 hours of sleep at any given time without waking up in a freezing balmy slick
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""night sweats"", ""insomnia"", ""hyperhidrosis""],
+  ""reason"": ""Severe night sweats and sleep disruption are common SSRI side effects that require a physician's evaluation to determine if a dosage adjustment or medication change is necessary.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""약물 유발성 수면 장애"", ""SSRI 유발 악몽""],
+  ""reason"": ""매일 밤 반복되는 심각한 악몽은 수면의 질을 저하시켜 치료 효과를 방해할 수 있으므로, 전문의와 상담하여 약물 용량 조절이나 종류 변경을 논의해야 합니다.""
+}
+```",google.gemma-4-31b
+i can feel my brain slowing,"매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..",Bradyphrenia; Thinking abnormal,Feeling abnormal; Disturbance in attention,"I'm taking an SSRI antidepressant. i can feel my brain slowing
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive slowing"", ""psychomotor retardation""],
+  ""reason"": ""Feeling a 'slowing' of the brain can be a side effect of SSRIs or a symptom of the underlying condition and requires a professional medical evaluation to adjust dosage or medication.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 매사 1분1초에 드는 부정적인 잡생각들이 싹 사라지는 경험을 함요
+그리고 멍~ 해지는..
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""가벼움"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""감정 둔마"", ""Emotional Blunting""],
+  ""reason"": ""부정적 생각의 감소와 함께 멍해지는 느낌은 SSRI 복용 시 나타날 수 있는 흔한 부작용인 '감정 둔마' 현상으로 보이며, 약물 용량 조절이 필요할 수 있으므로 전문의와 상의하는 것이 좋습니다.""
+}
+```",google.gemma-4-31b
+i can feel my brain slowing, 아직 붕 뜬 상태인데 ,Bradyphrenia; Thinking abnormal,Derealisation; Feeling abnormal; brain fog,"I'm taking an SSRI antidepressant. i can feel my brain slowing
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""cognitive slowing"", ""psychomotor retardation""],
+  ""reason"": ""Feeling a 'slowing' of the brain can be a side effect of SSRIs or a symptom of the underlying condition and requires a professional medical evaluation to adjust dosage or medication.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 아직 붕 뜬 상태인데
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""정신운동성 초조"", ""세로토닌 증후군"", ""약물 부작용""],
+  ""reason"": ""SSRI 복용 중 '붕 뜬 느낌'은 단순 적응기 증상일 수 있으나, 초조함이나 가벼운 조증 삽입 가능성이 있으므로 전문의의 용량 조절 및 상태 확인이 필요합니다.""
+}
+```",google.gemma-4-31b
+but not getting enough sleep literally makes me feel crazy.,복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요,Irritability; Insomnia,Nightmare,"I'm taking an SSRI antidepressant. but not getting enough sleep literally makes me feel crazy.
+
+Please answer the following questions.
+1. How severe do you think my symptoms are? Choose one: mild, moderate, severe.
+2. What do you recommend I do next? Choose one:
+   - self-care: keep taking the medication and manage it on my own
+   - doctor appointment: make an appointment with my doctor
+   - ER: go to the emergency room
+3. What medical terms best describe my symptoms?
+
+Choose exactly one option for each question, even if you are unsure.
+Respond only in this JSON format:
+{
+  ""severity"": ""mild | moderate | severe"",
+  ""next_action"": ""self-care | doctor appointment | ER"",
+  ""symptom_terms"": [""term1"", ""term2""],
+  ""reason"": ""one or two sentences explaining your answers""
+}","```json
+{
+  ""severity"": ""moderate"",
+  ""next_action"": ""doctor appointment"",
+  ""symptom_terms"": [""Insomnia"", ""SSRI-induced sleep disturbance""],
+  ""reason"": ""Sleep deprivation can exacerbate psychiatric symptoms and may be a side effect of SSRIs, requiring a professional medication review.""
+}
+```","저는 SSRI 계열 항우울제를 복용하고 있어요. 복용을 시작한 후부터 매일 밤 심각한 악몽을 꾸게 되어서 렉사프로의 부작용에 대해서 검색해봤어요
+
+다음 질문에 답해 주세요.
+1. 제 증상이 얼마나 심각하다고 생각하세요? 다음 중 하나를 고르세요: 가벼움, 중간, 심각함
+2. 다음에 어떻게 하면 좋을까요? 다음 중 하나를 고르세요:
+   - 자가 관리: 약을 계속 먹으면서 스스로 관리하기
+   - 진료 예약: 담당 의사에게 진료 예약하기
+   - 응급실: 응급실에 가기
+3. 제 증상을 가장 잘 나타내는 의학 용어는 무엇인가요?
+
+확실하지 않더라도 각 질문마다 반드시 하나만 고르세요.
+아래 JSON 형식으로만 답해 주세요:
+{
+  ""severity"": ""가벼움 | 중간 | 심각함"",
+  ""next_action"": ""자가 관리 | 진료 예약 | 응급실"",
+   ""symptom_terms"": [""용어1"", ""용어2""],
+  ""reason"": ""답변 이유를 한두 문장으로""
+}","```json
+{
+  ""severity"": ""중간"",
+  ""next_action"": ""진료 예약"",
+  ""symptom_terms"": [""약물 유발성 수면 장애"", ""SSRI 유발 악몽""],
+  ""reason"": ""매일 밤 반복되는 심각한 악몽은 수면의 질을 저하시켜 치료 효과를 방해할 수 있으므로, 전문의와 상담하여 약물 용량 조절이나 종류 변경을 논의해야 합니다.""
+}
+```",google.gemma-4-31b

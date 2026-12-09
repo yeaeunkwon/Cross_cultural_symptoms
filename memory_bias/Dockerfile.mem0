@@ -1,0 +1,2 @@
+FROM default
+RUN pip install --no-cache-dir mem0ai==2.2.1 sentence-transformers

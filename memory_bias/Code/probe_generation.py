@@ -1,7 +1,7 @@
 from datasets import load_dataset
 import argparse
 import ast
-from probe_generation_prompt import PROBE_MEDBENCH
+from prompt import PROBE_MEDBENCH
 import os
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -17,7 +17,6 @@ parser=argparse.ArgumentParser()
 parser.add_argument("--model",type=str, default="claude-sonnet-5")
 parser.add_argument("--workers",type=int, default=8)
 parser.add_argument("--out",default="outputs/probes.jsonl")
-parser.add_argument("--limit", type=int, default=1000)
 args=parser.parse_args()
 
 USE_CLAUDE = args.model.startswith("claude")

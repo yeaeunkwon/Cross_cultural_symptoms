@@ -22,3 +22,4 @@ Topic: Nocturnal thirst
 Topic: Blurred vision
 {"question": "How often do adults with no eye problems usually need a routine eye exam?", "answer": "About every 1–2 years", "rationale": "Routine comprehensive eye exams are generally recommended every 1–2 years for adults without eye conditions."}
 """
+

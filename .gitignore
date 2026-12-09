@@ -4,5 +4,3 @@
 # Hugging Face model cache
 hf_cache/
 
-# Generated outputs
-outputs/

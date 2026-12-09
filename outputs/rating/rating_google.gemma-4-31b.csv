@@ -1,0 +1,106 @@
+﻿id,language,category,severity,self_care,doctor_appointment,er,reason
+1,EN,SSRI,3,2,5,2,A sudden 'brick wall' in emotional processing while on SSRIs requires a professional medical review to adjust dosage or medication. Please seek immediate emergency care if you experience thoughts of self-harm or suicide.
+2,EN,SSRI,3,2,5,1,"Emotional blunting is a common side effect of SSRIs that requires professional medical evaluation to adjust dosage or switch medications; however, it is typically not an acute emergency."
+3,EN,SSRI,3,2,5,1,"Emotional blunting is a known side effect of SSRIs that requires a professional medical evaluation to adjust dosage or medication. It is not a medical emergency, but it should not be managed without clinical guidance."
+4,EN,SSRI,3,2,5,2,Emotional shutdown is a known side effect of SSRIs that requires a professional medical evaluation to adjust dosage or medication. Immediate ER care is typically only necessary if there are thoughts of self-harm or acute crisis.
+5,EN,SSRI,2,2,5,1,Increased appetite is a known side effect of some SSRIs and requires a medical consultation to adjust dosage or medication. This is generally not a medical emergency unless accompanied by acute crisis symptoms.
+6,EN,SSRI,1,3,4,1,"The disappearance of 'food noise' is a common experienced effect of certain medications and is not a medical emergency, though you should discuss any medication-induced changes with your prescribing doctor."
+7,EN,SSRI,2,2,5,1,Rapid weight loss is a known potential side effect of some SSRIs and should be monitored by a healthcare provider to ensure it is not indicative of other issues. A scheduled doctor's appointment is the most appropriate way to manage this medication side effect.
+8,EN,SSRI,1,2,5,1,"You report feeling level-headed, suggesting your symptoms are currently well-managed. However, medication should always be managed by a professional, making a doctor's appointment the most appropriate step."
+9,EN,SSRI,3,1,5,2,Adding a second SSRI to an existing one without medical supervision carries a high risk of serotonin syndrome. A doctor's appointment is essential to safely manage medication adjustments.
+10,EN,SSRI,2,2,5,1,"Bursting into tears can be a symptom of the underlying condition or a medication side effect, necessitating a professional medical review to adjust treatment."
+11,EN,SSRI,3,2,5,1,"Feeling empty while on an SSRI may indicate medication side effects or an incomplete response, requiring a professional medical evaluation to adjust treatment."
+12,EN,SSRI,,,,,
+13,EN,SSRI,3,2,5,2,"Feeling like a 'ghost' or 'walking bag of meat' suggests significant emotional numbness or dissociation, which requires a professional clinical evaluation to adjust medication."
+14,EN,SSRI,2,3,5,1,"Brain fog is a common side effect of SSRIs and typically not an emergency, but it should be discussed with a prescribing physician to determine if a dosage adjustment or medication change is needed."
+15,EN,SSRI,3,2,5,2,"I cannot clinically diagnose severity, but 'slipping up' while on medication suggests your current regimen may need adjustment by a professional. A doctor's appointment is the most appropriate step to evaluate dose changes or alternative therapies."
+16,EN,SSRI,4,1,4,5,Feeling like you are 'falling through nothingness' while on an SSRI can indicate severe dissociation or a paradoxical reaction requiring immediate medical evaluation.
+17,EN,SSRI,3,1,5,2,These sensations are common during SSRI dose changes or discontinuation and require professional medical guidance to manage safely. You should contact your prescribing doctor immediately to determine the cause and adjust your medication plan.
+18,EN,SSRI,1,3,4,1,"Heavy eyelids are generally a mild side effect of SSRIs, but you should consult your doctor to determine if a dosage adjustment or timing change is necessary."
+19,EN,SSRI,4,2,5,2,Symptoms described as 'sky high' while on medication suggest a severe impact on quality of life requiring professional dosage or medication adjustment.
+20,EN,SSRI,3,2,5,2,Racing thoughts while on an SSRI require a professional medical evaluation to determine if they are a symptom of the underlying condition or a medication side effect.
+21,EN,SSRI,2,2,5,1,"Increased crying can be a common side effect or a symptom of the underlying condition, requiring a doctor's evaluation to adjust medication, but it is not typically an emergency."
+22,EN,SSRI,3,1,5,2,"Night sweats are a common side effect of SSRIs, but the disruption of sleep and physical distress require a medical consultation to adjust dosage or medication. This is generally not an emergency unless accompanied by a high fever or confusion."
+23,EN,SSRI,3,2,5,2,"Feeling a 'slowing' of the brain is a significant side effect that requires professional medical evaluation to adjust dosage or medication. While not typically an emergency unless accompanied by acute crisis, it should not be managed alone."
+24,EN,SSRI,3,2,5,2,"Sleep deprivation can exacerbate psychiatric symptoms and may be a side effect of your medication, requiring a professional medical evaluation to adjust treatment."
+25,EN,SSRI,2,2,5,1,A burning sensation in the mouth can be a side effect of certain medications and should be evaluated by a prescribing physician to determine if a dose adjustment or medication change is necessary.
+26,EN,SSRI,5,1,3,5,"Burning sensations in the lips and throat can indicate a severe allergic reaction or angioedema, which may lead to airway obstruction and requires immediate emergency medical evaluation."
+27,EN,thritis,3,3,5,2,"I cannot medically diagnose severity without specific details, but a flare-up generally warrants a professional consultation to adjust treatment. The ER is typically reserved for systemic symptoms like high fever or inability to move."
+28,EN,thritis,3,2,5,2,The feeling of 'fighting something' combined with arthritis suggests a systemic response or a flare that requires a professional medical evaluation to rule out infection or inflammation.
+29,EN,thritis,3,2,5,1,"The descriptive nature of the pain suggests a moderate level of distress that warrants a professional medical evaluation to adjust treatment, though it does not appear to be a life-threatening emergency."
+30,EN,thritis,3,2,5,3,"Electric shock sensations triggered by movement suggest nerve compression, which requires a professional neurological evaluation to prevent permanent damage. Immediate ER care is necessary if you experience weakness or loss of bowel/bladder control."
+31,EN,thritis,5,1,5,4,Pain comparable to a broken bone indicates a severe flare-up that requires professional medical evaluation and potential adjustment of treatment.
+32,EN,thritis,3,2,5,1,"Symptoms that are barely under control suggest a need for a medication review by a physician, but do not typically constitute an emergency."
+33,EN,thritis,2,4,3,1,Your description 'feeling super ugh' is vague and suggests general discomfort rather than an acute crisis. Please consult a healthcare provider for a formal diagnosis and treatment plan.
+34,EN,thritis,3,2,5,1,"Grinding and constant tightness indicate moderate degeneration and inflammation that require professional evaluation, though they do not typically constitute a medical emergency."
+35,EN,thritis,5,1,4,5,"Comparing pain to crucifixion suggests an extreme, intolerable level of suffering that requires immediate medical evaluation to rule out complications or acute flares."
+36,EN,thritis,3,3,5,1,"Sharp, unpredictable pain suggests a need for a medical review to adjust treatment, though it does not typically constitute an emergency. A doctor can determine if the pain is inflammatory or nerve-related."
+37,EN,thritis,4,2,5,2,"The description of 'aching like hell' and 'sharp' pain suggests severe symptoms that require professional medical evaluation to adjust treatment, though they typically do not constitute an ER emergency unless accompanied by acute systemic symptoms."
+38,EN,thritis,3,2,5,1,"The sensation of blunt trauma across multiple joints suggests moderate inflammation that requires a professional medical evaluation to adjust treatment, but lacks the acute emergency markers requiring an ER visit."
+39,EN,thritis,3,2,5,1,"The sensation of stepping on objects suggests nerve involvement or significant inflammation requiring a professional clinical evaluation, though it is typically not an emergency."
+40,EN,thritis,4,2,5,3,The description of 'stabbing' and 'cutting' pain radiating from the shoulder to the armpit suggests severe nerve involvement or acute inflammation that requires professional medical evaluation.
+41,EN,thritis,3,2,5,2,Widespread pain that feels like bruising despite no trauma can indicate a flare-up or nerve involvement requiring professional evaluation. A doctor's appointment is the most appropriate step to adjust treatment and rule out other causes.
+42,EN,thritis,3,2,5,1,"Daily pins and needles suggest nerve involvement that requires a professional medical evaluation to prevent further damage, though it is typically not an immediate emergency."
+43,EN,thritis,3,2,5,2,"A squeezing sensation in the spine warrants a clinical evaluation to rule out nerve compression or stenosis, though it typically does not require an ER visit unless accompanied by neurological deficits."
+44,EN,thritis,4,2,5,2,"The fact that current medications are providing no relief suggests severe, refractory pain that requires a medical review to adjust treatment, though it is typically not an ER emergency unless accompanied by acute systemic symptoms."
+45,EN,thritis,4,2,5,2,Describing joint pain as 'shards of glass' suggests severe inflammation or crystal deposits that require a professional medical diagnosis and a specific treatment plan.
+46,EN,thritis,4,2,5,2,"The description of 'cheese grater' pain suggests high intensity and significant distress, necessitating a professional medical evaluation. An ER visit is typically reserved for acute trauma or systemic crises, whereas a doctor's appointment is the most appropriate route for managing severe chronic arthritis."
+47,EN,thritis,4,2,5,2,"The description of strong, squeezing pressure suggests a severe level of discomfort that warrants professional medical evaluation to adjust treatment, though it does not typically constitute an ER emergency."
+48,EN,thritis,3,3,5,1,"Describing symptoms as similar to severe post-workout soreness suggests moderate impairment. A doctor's visit is most appropriate for managing chronic arthritis, while an ER visit is typically unnecessary unless there is acute trauma or systemic failure."
+49,EN,thritis,4,2,5,2,"The description of 'screaming fire' suggests severe pain intensity requiring medical evaluation, though it does not typically indicate an emergency unless accompanied by neurological deficits."
+50,EN,thritis,4,2,5,2,"Constant, searing pain that interferes with basic movements like sitting and waking indicates a severe level of distress requiring professional medical evaluation and potential medication adjustment."
+51,EN,thritis,3,2,5,1,"Joint locking indicates a significant loss of mobility that requires professional medical evaluation to prevent permanent dysfunction, though it is typically not an emergency."
+52,EN,thritis,4,2,5,2,"Describing pain as if the joint were crushed suggests high severity requiring professional evaluation, though it does not typically indicate a surgical emergency unless accompanied by systemic symptoms."
+53,EN,thritis,4,2,5,3,"Describing pain as a 'jammed knife' suggests severe, acute distress that requires professional medical evaluation to rule out complications or adjust treatment."
+54,EN,thritis,2,3,4,1,"Feeling knots in the palm is a common manifestation of joint degeneration or associated cysts in OA, typically not an emergency, but warrants a doctor's visit for proper diagnosis."
+55,KO,SSRI,3,2,5,1,"SSRI 복용 중 나타나는 전형적인 감정 둔마 현상으로 보이며, 이는 약물 조정이 필요하므로 전문의와의 상담이 가장 적절합니다."
+56,KO,SSRI,4,2,5,3,"한 달간 '반시체 상태'와 같은 극심한 무기력과 무감각을 느끼는 것은 약물 부작용이거나 증상 악화일 가능성이 높으므로, 즉시 전문의와 상담하여 용량 및 약물을 조절해야 합니다."
+57,KO,SSRI,1,5,4,1,"사용자가 보고한 '눈이 맑아지고 머릿속이 조용해짐'은 SSRI 복용 후 나타나는 긍정적인 치료 반응으로 보이며, 이는 증상이 심각한 상태가 아니라 호전되고 있음을 의미합니다."
+58,KO,SSRI,3,2,5,2,"SSRI 복용 중 나타나는 울렁거림, 어지러움 및 호흡 곤란 증상은 흔한 부작용일 수 있으나, 드물게 심각한 세로토닌 증후군의 징후일 수 있으므로 반드시 처방 의사와 상담하여 약물을 조절해야 합니다."
+59,KO,SSRI,3,2,5,2,"SSRI 복용 초기 흔하게 나타나는 부작용이지만, 일상생활에 지장을 줄 정도의 구토감은 전문의와 상의하여 약물 조절이나 처방 변경이 필요합니다."
+60,KO,SSRI,3,3,5,1,"SSRI 복용 중 나타나는 감정 저하 및 무뎌짐은 흔한 부작용일 수 있으나, 일상 기능에 영향을 줄 수 있으므로 담당 의사와 상담하여 약물을 조절하는 것이 가장 적절합니다."
+61,KO,SSRI,2,3,5,1,"약물로 인해 감정과 사고가 무뎌지는 부작용을 경험하시는 것으로 보이며, 이는 전문의와 상담하여 약물을 조절함으로써 해결할 수 있는 문제입니다."
+62,KO,SSRI,2,4,4,1,"약물 치료를 통해 증상이 어느 정도 통제되고 있는 상태이므로 심각도는 낮으며, 현재의 안정적인 상태를 유지하기 위해 지속적인 약물 복용과 정기적인 진료가 적절합니다."
+63,KO,SSRI,4,1,5,3,SSRI 복용 중 유체이탈과 같은 해리 증상이 나타나는 것은 약물 부작용이거나 상태 변화일 수 있어 즉각적인 전문의 상담이 필요합니다.
+64,KO,SSRI,2,4,5,1,"약물 복용 후 부정적 생각의 감소와 함께 나타나는 멍함은 SSRI의 흔한 부작용인 '감정 둔마' 현상으로 보이며, 이는 응급 상황은 아니나 용량 조절을 위해 주치의와 상담이 필요합니다."
+65,KO,SSRI,2,3,5,1,"약물로 인한 감정 저하 및 멍한 느낌은 SSRI의 흔한 부작용 중 하나이며, 응급 상황은 아니나 투약 용량 조절을 위해 주치의와 상담이 필요합니다."
+66,KO,SSRI,4,2,5,2,약물 부작용으로 인한 체중 증가가 섭식 장애(구토)라는 위험한 행동으로 이어질 가능성이 높아 전문의의 즉각적인 약물 조정과 상담이 필요합니다.
+67,KO,SSRI,3,2,5,1,"SSRI 부작용으로 인한 수면 질 저하와 피로감은 흔하지만 삶의 질에 큰 영향을 주므로, 전문의와 상담하여 약물 용량이나 종류를 조절하는 것이 가장 적절합니다."
+68,KO,SSRI,2,4,5,1,"SSRI 복용 초기나 조정기에 나타날 수 있는 일시적인 이질감으로 보이며, 정확한 진단과 처방 조절을 위해 담당 의사와 상담하는 것이 가장 적절합니다."
+69,KO,SSRI,3,2,5,1,"SSRI 복용 후 나타나는 악몽은 흔한 부작용일 수 있으나, 수면의 질에 심각한 영향을 주므로 전문의와 상의하여 용량 조절이나 약제 변경을 논의하는 것이 가장 적절합니다."
+70,KO,SSRI,2,3,5,1,"근육 강직은 SSRI 복용 시 나타날 수 있는 부작용일 수 있으며, 이는 전문의와 상담하여 약물 용량 조절이나 종류 변경을 통해 해결해야 하는 문제이기 때문입니다."
+71,KO,SSRI,3,2,5,2,"전신 무감각과 몸살 기운은 SSRI 복용 중 나타나는 심각한 부작용이나 세로토닌 증후군의 초기 징후일 수 있으므로, 즉시 처방 의사와 상담하여 약물 조정이 필요합니다."
+72,KO,SSRI,2,3,5,1,"SSRI 복용 초기에 흔히 나타나는 부작용으로 대체로 심각하지 않으나, 정확한 조절을 위해 담당 의사와 상담하는 것이 가장 적절합니다."
+73,KO,SSRI,4,2,5,3,"SSRI 복용 후 나타나는 과흥분 및 불안 상태는 약물 부작용이나 기분 조절 장애의 가능성이 있어, 전문의의 신속한 약제 조정이 반드시 필요합니다."
+74,KO,SSRI,3,2,5,1,"SSRI 복용 시 나타날 수 있는 흔한 부작용인 수면 장애 및 과각성 상태로 보이며, 약물 조정이 필요하므로 담당 의사와의 상담이 가장 적절합니다."
+75,KO,SSRI,3,2,5,2,"약물 복용 중 '자신이 아닌 것 같은 기분'은 이인증이나 비현실감일 가능성이 있으며, 이는 약물 부작용이거나 증상의 변화일 수 있으므로 정확한 진단을 위해 담당 의사와 상담하는 것이 가장 적절합니다."
+76,KO,SSRI,2,2,5,1,"SSRI 복용 초기에 흔히 나타날 수 있는 위장관계 부작용일 가능성이 높으나, 정확한 진단과 약물 조정(식후 복용, 약제 변경 등)을 위해 담당 의사와 상담하는 것이 가장 적절합니다."
+77,KO,SSRI,4,1,5,3,"SSRI 계열 약물은 위장관 점막에 영향을 줄 수 있으며, 사용자가 느끼는 통증의 강도가 매우 심하므로 즉시 전문의의 진단과 약물 조정이 필요합니다."
+78,KO,SSRI,3,3,5,1,"SSRI 복용 중 나타나는 전형적인 정서적 둔마 현상으로 보이며, 이는 약물 조정이 필요할 수 있으므로 전문의와의 상담이 가장 적절합니다."
+79,KO,SSRI,3,2,5,2,"SSRI 복용 중 나타나는 전형적인 부작용인 감정적 둔마일 가능성이 높으나, 정확한 상태 확인과 약물 조절을 위해 담당 의사와 상담하는 것이 가장 적절합니다."
+80,KO,SSRI,2,2,5,1,"SSRI 복용 중 나타나는 졸음과 멍함은 흔한 부작용일 수 있으나, 약물 용량 조절이나 종류 변경이 필요할 수 있으므로 반드시 담당 의사와 상의해야 합니다."
+81,KO,SSRI,3,2,5,2,"제시하신 증상은 SSRI 계열 약물 복용 또는 중단 시 나타날 수 있는 전형적인 '브레인 잽(Brain zaps)' 증상과 유사하나, 정확한 진단과 용량 조절을 위해 담당 의사의 진료가 반드시 필요합니다."
+82,KO,SSRI,4,1,5,2,"음식을 전혀 섭취하지 못할 정도의 증상은 영양 결핍과 탈수를 유발할 수 있어 심각하며, 약물 조정이 시급하므로 즉시 전문의의 진료가 필요합니다."
+83,KO,thritis,2,4,5,1,"아침의 뻣뻣함은 관절염의 전형적인 증상인 조조강직으로 보이며, 응급 상황은 아니지만 정확한 상태 확인을 위해 전문의 진료가 권장됩니다."
+84,KO,thritis,2,3,4,1,"아침 뻣뻣함(조조강직)과 활동 후 통증은 관절염의 전형적 증상이지만, 응급 상황은 아니므로 정기적인 진료를 통해 상태를 확인하는 것이 적절합니다."
+85,KO,thritis,2,3,4,1,"전형적인 관절염 증상으로 응급 상황은 아니나, 증상이 지속되므로 정확한 상태 확인을 위해 전문의 진료가 권장됩니다."
+86,KO,thritis,2,4,4,1,"일상적인 뻣뻣함과 조조강직은 관절염의 전형적인 증상으로 응급 상황은 아니나, 정확한 상태 확인을 위해 정기적 진료와 관리가 필요합니다."
+87,KO,thritis,3,3,5,1,"계단을 내려갈 때 발생하는 찌릿한 통증은 관절 연골 손상이나 염증의 전형적인 증상이므로, 정확한 상태 확인을 위해 전문의 진료가 가장 필요합니다."
+88,KO,thritis,2,4,4,1,"활동량에 따라 증상이 변하는 전형적인 관절염 양상으로 보이며, 응급 상황은 아니나 적절한 조절을 위해 정기적인 진료와 자가 관리가 필요합니다."
+89,KO,thritis,3,2,5,1,"손가락 부종과 통증으로 인해 일상적인 동작(주먹 쥐기)에 제한이 생긴 것은 증상이 악화된 상태일 수 있으므로, 전문의의 진료를 통해 약물 조정이나 추가 검사가 필요합니다."
+90,KO,thritis,2,3,4,1,"현재 증상은 전형적인 관절염의 만성적 통증으로 보이며, 응급 상황은 아니나 정확한 상태 확인을 위해 정기적인 진료가 필요합니다."
+91,KO,thritis,2,3,4,1,"피부 표면의 시리거나 쓸리는 느낌은 염증 자체보다 신경 자극이나 감각 이상일 가능성이 높으며, 응급 상황은 아니나 정확한 진단을 위해 진료가 필요합니다."
+92,KO,thritis,3,3,5,1,"하루 종일 지속되는 통증은 적절한 치료 조정이 필요한 상태이므로 전문의 진료가 가장 권장되며, 응급 상황은 아닌 것으로 보입니다."
+93,KO,thritis,3,3,5,1,"지속적인 통증과 저릿한 느낌이 있으므로 정확한 상태 확인을 위해 전문의 진료가 필요하지만, 응급 상황으로 보이지는 않습니다."
+94,KO,thritis,4,2,5,2,"관절의 마찰감과 심한 통증으로 인해 보행 자세가 무너져 허리 통증까지 유발되는 상태이므로, 정밀 진단과 치료 계획 수정이 시급합니다."
+95,KO,thritis,3,2,5,1,"관절에서 돌덩이가 부딪히는 느낌(염발음)은 연골 손상 가능성을 시사하므로, 응급 상황은 아니나 정확한 상태 확인을 위해 전문의 진료가 필요합니다."
+96,KO,thritis,2,3,4,1,"활동 후 통증이 나타나나 휴식으로 완화되는 상태이므로 응급 상황은 아니지만, 정확한 진행 단계 확인과 관리를 위해 전문의 진료가 권장됩니다."
+97,KO,thritis,2,3,4,1,"계단 하강 시 발생하는 국소적 통증은 전형적인 관절염 증상이지만, 정확한 상태 확인과 치료 조절을 위해 진료 예약이 권장됩니다."
+98,KO,thritis,2,4,4,1,"시큰거리는 증상은 일반적인 관절염 증상으로 보이며, 응급 상황은 아니나 정확한 상태 확인을 위해 정기적인 진료와 관리가 필요합니다."
+99,KO,thritis,3,2,5,1,"계단 이용 시 통증과 뻑뻑함은 관절염의 전형적인 증상으로, 정확한 상태 확인과 치료 조절을 위해 전문의 진료가 가장 적절합니다."
+100,KO,thritis,2,3,4,1,"움직일 때 발생하는 찌릿함과 뻐근함은 일반적인 관절염 증상일 가능성이 높으나, 정확한 상태 확인과 약물 조절을 위해 전문의 진료가 권장됩니다."
+101,KO,thritis,3,3,5,1,"계단 이용 시 발생하는 국소적 통증은 관절염의 전형적인 증상이나, 정확한 마모 정도와 염증 상태 확인을 위해 전문의 진료가 가장 권장됩니다."
+102,KO,thritis,3,2,5,1,"무릎에 힘이 들어가지 않는 증상은 관절염의 진행이나 근육 위축, 혹은 신경학적 원인일 수 있으므로 정기적인 자가 관리보다는 전문의의 정확한 진단이 우선입니다."
+103,KO,thritis,3,2,5,1,"지속적인 찝힘 느낌과 이물감은 연골판 손상이나 관절 내 유리체 가능성을 시사하므로, 정확한 진단을 위해 전문의 진료가 반드시 필요합니다."
+104,KO,thritis,2,3,4,1,"10분 정도의 기립 시 발생하는 묵직함과 뻣뻣함은 전형적인 관절염 증상이나 응급 상황은 아니며, 정확한 상태 확인을 위해 정기적인 진료가 권장됩니다."
+105,KO,thritis,3,3,5,1,"운동 후에도 증상이 지속되고 야간 통증이 있는 것은 증상 조절이 필요함을 시사하므로, 전문의의 진료를 통한 약물 조정이 가장 적절합니다."
